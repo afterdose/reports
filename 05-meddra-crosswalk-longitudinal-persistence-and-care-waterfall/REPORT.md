@@ -6,7 +6,7 @@
 
 - **Coding.** Of 5,315 person–term pairs without an exact active MedDRA match, 5,295 had an active code on a survey containing the strict mention. The data cannot establish which phrase a coder was responding to.
 - **Follow-up.** At three months after Dose 2, 48,371 people said they believed their health problems might be related to vaccination. Of the 34,633 with an eligible six-month survey, 14,613 answered Yes again and 18,685 had a blank response field. At all three waves, 4,930 answered Yes, including 851 who also reported being unable to work, attend school or perform normal activities at every wave.
-- **Care.** Of 10,094,310 registrants, 797,396 (7.90%) checked that they sought care at least once in the main structured file. Of these, 679,277 (6.73%) specified a visit type. The difference is 118,119 people whose type of care is unknown.
+- **Care.** Of 10,094,310 registrants, 797,396 (7.90%) reported seeking care at least once in the main structured file. Among those reporting care, 679,277 (85.19% of care reporters, 6.73% of all registrants) specified a visit type. The remaining 118,119 never specified one.
 
 These are descriptive counts from self-reports. They cannot establish clinical diagnoses, incidence or vaccine causality. Each section uses a different denominator.
 
@@ -70,7 +70,7 @@ For example, 117 of the 253 myocarditis gaps included Carditis and 21 included M
 
 We use the exact standard `vsafe-3-month-dose2`, `vsafe-6-month-dose2` and `vsafe-12-month-dose2` forms. We exclude separate dependent and under-three forms. Eligibility requires numeric days since vaccination in the inclusive ranges 80–120, 160–210 and 330–400 respectively. We exclude a person's wave if there is more than one in-window row. This affects 30 people at three months, 56 at six and 14 at twelve before restricting to the baseline cohort. We require an eligible three-month baseline and strictly increasing survey dates. People can return at twelve months after missing six months.
 
-The CDC v-safe questionnaire asks respondents who report worse health at the three-, six- and twelve-month check-ins whether they believe their health problems might be related to their COVID-19 vaccination (CDC v-safe protocol v3, pp. 52–53). The field `VACCINE_CAUSED_HEALTH_ISSUES` records their answer.
+The CDC v-safe questionnaire asks respondents who report worse health at the three-, six- and twelve-month check-ins whether they believe their health problems might be related to their COVID-19 vaccination ([CDC v-safe protocol v3, pp. 52–53](https://www.cdc.gov/vaccine-safety-systems/media/pdfs/v-safe-protocol-v3-508.pdf)). The field `VACCINE_CAUSED_HEALTH_ISSUES` records their answer.
 
 **Yes** and **No** are recorded responses. **Blank** means the survey exists but this field is empty, potentially because of questionnaire branching. **Missing** means there is no unique eligible survey in sequence. Neither absence establishes recovery. We can follow the recorded answers over time, but the released forms do not let us verify who reported worse health or who saw the question.
 
