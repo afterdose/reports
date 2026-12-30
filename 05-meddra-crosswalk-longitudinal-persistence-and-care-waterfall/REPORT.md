@@ -5,7 +5,7 @@
 ## Findings
 
 - **Coding.** Of 5,315 person–term pairs without an exact active MedDRA match, 5,295 had an active code on a survey containing the strict mention. The data cannot establish which phrase a coder was responding to.
-- **Follow-up.** Of 48,371 people who attributed health issues to vaccination at three months after Dose 2, 34,633 had an eligible six-month survey. Of those, 14,613 answered Yes again and 18,685 had a blank attribution field. At all three waves, 4,930 answered Yes, including 851 who also reported inability to work or perform normal activities at every wave.
+- **Follow-up.** At three months after Dose 2, 48,371 people said they believed their health problems might be related to vaccination. Of the 34,633 with an eligible six-month survey, 14,613 answered Yes again and 18,685 had a blank response field. At all three waves, 4,930 answered Yes, including 851 who also reported being unable to work, attend school or perform normal activities at every wave.
 - **Care.** Of 10,094,310 registrants, 797,396 (7.90%) checked that they sought care at least once in the main structured file. Of these, 679,277 (6.73%) specified a visit type. The difference is 118,119 people whose type of care is unknown.
 
 These are descriptive counts from self-reports. They cannot establish clinical diagnoses, incidence or vaccine causality. Each section uses a different denominator.
@@ -66,11 +66,13 @@ Stillbirth in miscarriage, Seizure like phenomena in seizure, and broad terms su
 
 For example, 117 of the 253 myocarditis gaps included Carditis and 21 included Myopericarditis. For Guillain–Barré, 68 of 88 gaps included Pre-existing disease. These patterns warrant different interpretations. A broader code may capture related information, and a historical condition may be unrelated to a new event. The model can also misclassify the mention. Neither a coding omission nor a new diagnosis can be inferred from disagreement alone.
 
-## 2. How often did attribution recur after Dose 2?
+## 2. How often did people report a possible link to vaccination after Dose 2?
 
 We use the exact standard `vsafe-3-month-dose2`, `vsafe-6-month-dose2` and `vsafe-12-month-dose2` forms. We exclude separate dependent and under-three forms. Eligibility requires numeric days since vaccination in the inclusive ranges 80–120, 160–210 and 330–400 respectively. We exclude a person's wave if there is more than one in-window row. This affects 30 people at three months, 56 at six and 14 at twelve before restricting to the baseline cohort. We require an eligible three-month baseline and strictly increasing survey dates. People can return at twelve months after missing six months.
 
-**Yes** and **No** are recorded answers to `VACCINE_CAUSED_HEALTH_ISSUES`. **Blank** means the survey exists but the attribution field is empty, potentially because of questionnaire branching. **Missing** means there is no unique eligible survey in sequence. Neither absence establishes recovery. We cannot directly verify worsening from these forms. This analysis therefore follows recorded attribution, without attempting to reproduce estimates that require an explicit worsening response.
+The CDC v-safe questionnaire asks respondents who report worse health at the three-, six- and twelve-month check-ins whether they believe their health problems might be related to their COVID-19 vaccination. The field `VACCINE_CAUSED_HEALTH_ISSUES` records their answer.
+
+**Yes** and **No** are recorded responses. **Blank** means the survey exists but this field is empty, potentially because of questionnaire branching. **Missing** means there is no unique eligible survey in sequence. Neither absence establishes recovery. We can follow the recorded answers over time, but the released forms do not let us verify who reported worse health or who saw the question.
 
 ### What can we see about branching?
 
@@ -137,7 +139,7 @@ The wider windows leave both repeat-Yes counts unchanged. Even with the full 400
 
 ### Repeated functional impact and care
 
-Each measure requires a positive report at **every** included wave among people answering Yes at every wave. The three-month and six-month comparison includes everyone with two Yes answers, regardless of what happened at twelve months. Inability includes work, school or normal daily activities. Care uses the Get care selection in `HEALTH_IMPACT`. A specified visit requires a populated `HEALTHCARE_VISITS` field. The measures can overlap and empty fields contribute no positive report.
+Each measure requires a positive report at **every** included wave among people answering Yes at every wave. The three-month and six-month comparison includes everyone with two Yes answers, regardless of what happened at twelve months. We count anyone who reported being unable to work, attend school or perform normal daily activities. The combined work-or-school response does not distinguish between the two. Care uses the Get care selection in `HEALTH_IMPACT`. A specified visit requires a populated `HEALTHCARE_VISITS` field. The measures can overlap and empty fields contribute no positive report.
 
 | Yes at every wave | People | Unable every time | Care every time | Visit type every time |
 | --- | ---: | ---: | ---: | ---: |
@@ -162,7 +164,7 @@ Below, denominators are repeat-Yes people within each group. Each stratification
 
 Manufacturer is the recorded Dose-2 product. Sex comes from registration. The registrant file has no general age field. We use vaccination ages from the two published call-center files, accepting integers 0–115 only when all valid ages for a person fall in one band. Missing and conflicting bands stay together. This selected subset is strongly associated with reporting care. Age comparisons cannot represent all enrollees. Small groups, particularly Janssen, are unstable.
 
-Repeated attribution describes discrete survey responses. Symptoms could have resolved and recurred, and different events could underlie different responses. Retention and survey routing can select respondents. This analysis does not measure continuous illness or establish its cause.
+Each Yes answer records a belief at the time of that survey. Symptoms could have resolved and recurred, and different events could underlie different responses. Retention and survey routing can select respondents. This analysis does not measure continuous illness or establish its cause.
 
 ## 3. What does the medical-care percentage count?
 
@@ -216,7 +218,7 @@ The monthly forms account for 546,027 (51.50%) of all care rows. Counts of peopl
 
 ### How many people reported care more than once?
 
-Of the 797,396 people reporting care, 625,204 selected it on one check-in and 172,192 (21.59%) on at least two. Multiple types on a single check-in count once. Repeat responses may describe the same visit.
+Of the 797,396 people reporting care, 625,204 selected it on one check-in and 172,192 (21.59%) on at least two. Multiple types on a single check-in count once. Repeat responses may describe the same visit. Removing 35 duplicate care-positive rows that match exactly across all 31 released columns reduces the repeat count from 172,192 to 172,175 (still 21.59%).
 
 The manufacturer breakdown uses a single recorded Dose-1 manufacturer to classify the person across all later surveys. Other products and ambiguous or absent labels are pooled. This does not assign individual encounters to a vaccine. Age bands use the selected call-center subset described above.
 

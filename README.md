@@ -30,7 +30,7 @@ All reports, code, and documentation produced by Afterdose are MIT-licensed; ups
 
 5. **[05-meddra-crosswalk-longitudinal-persistence-and-care-waterfall](05-meddra-crosswalk-longitudinal-persistence-and-care-waterfall/REPORT.md)** — *What v-safe recorded about diagnoses, repeated health concerns and medical care*
    - Checks alternative active coding for all 13 events in Report 02. Of 5,315 person–term pairs without an exact match, 5,295 had an active code on a matching survey.
-   - Separates blank attribution fields from missed surveys at 3, 6 and 12 months after Dose 2. Among 4,930 people answering Yes at every wave, 851 also reported inability to work or perform normal activities at every wave.
+   - Distinguishes blank answers from missed surveys at 3, 6 and 12 months after Dose 2. At all three check-ins, 4,930 people said they believed their health problems might be related to vaccination. Of these, 851 also reported being unable to work, attend school or perform normal activities at every check-in.
    - Distinguishes 797,396 care reporters (7.90% of registrants) from 679,277 who specified a visit type (6.73%). The [aggregate tables](tables/report05_complements_summary.json) include timing, repeat reports and a sensitivity analysis adding under-three forms.
 
 ## Data documentation and tables
