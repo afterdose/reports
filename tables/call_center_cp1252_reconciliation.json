@@ -1,0 +1,93 @@
+{
+  "encoding": "cp1252",
+  "sources": {
+    "foia_23_00926": {
+      "url": "https://fcdcproductions.s3.us-east-2.amazonaws.com/vsafe-followup-call-center-data/vsafe_call_center_data_12142020_05212023_foia_23_00926.csv",
+      "bytes": 315474708,
+      "sha256": "7b0470d5fe5115ee3c8af4991c880df08b8c843deb7d31b54fc0d3aace6b4b29",
+      "parser1_csv_cp1252_rows": 1606548,
+      "parser2_pandas_cp1252_rows": 1606548,
+      "non_utf8_diagnostics": {
+        "non_utf8_lines": 15,
+        "high_byte_counts": {
+          "0xf1": 15
+        }
+      },
+      "parquet_sha256": "928020864a3144d47590db99bfccd78abbe1a153b48ab16240a410802a24cea9",
+      "old_vs_new": {
+        "new": {
+          "total_rows": 1606548,
+          "distinct_people": 1129874,
+          "numeric_age_rows": 871904,
+          "min_age": 0,
+          "max_age": 108,
+          "malformed_zip_rows": 32,
+          "short_numeric_zip_rows": 17
+        },
+        "old": {
+          "total_rows": 1606533,
+          "distinct_people": 1129863,
+          "numeric_age_rows": 871889,
+          "min_age": 0,
+          "max_age": 108,
+          "malformed_zip_rows": 32,
+          "short_numeric_zip_rows": 17
+        }
+      }
+    },
+    "foia_23_00925": {
+      "url": "https://fcdcproductions.s3.us-east-2.amazonaws.com/vsafe-followup-call-center-data/vsafe_gdit_call_center_data_12142020_06182023_foia_23_00925.csv",
+      "bytes": 224575410,
+      "sha256": "a55bc48cd4021cec0248c7a8fc8583cc33cbe9091e7afa14027911ff7573a984",
+      "parser1_csv_cp1252_rows": 1605019,
+      "parser2_pandas_cp1252_rows": 1605019,
+      "non_utf8_diagnostics": {
+        "non_utf8_lines": 101081,
+        "high_byte_counts": {
+          "0x96": 101081
+        }
+      },
+      "parquet_sha256": "447e44affa7a575229c948d26e02885c691e841bc28e0eca509be6b1e7a962bc",
+      "exact_funnel_old_vs_new": {
+        "new": {
+          "total_cases": 1605019,
+          "distinct_people": 1127849,
+          "blank_outcomes": 1092087,
+          "blank_unsucc": 748816,
+          "blank_prio": 342036,
+          "blank_succ": 1235,
+          "blank_with_call1date": 660961,
+          "phone_cases": 50670,
+          "phone_people": 35292,
+          "online_ref": 109535,
+          "self_prior": 17053,
+          "not_applicable_all": 261296,
+          "na_not_related_declined": 101081,
+          "declined_direct": 67913,
+          "final_successful": 508938,
+          "final_unsuccessful": 754036,
+          "final_priority23": 342045
+        },
+        "old": {
+          "total_cases": 1503919,
+          "distinct_people": 1069189,
+          "blank_outcomes": 1092087,
+          "blank_unsucc": 748816,
+          "blank_prio": 342036,
+          "blank_succ": 1235,
+          "blank_with_call1date": 660961,
+          "phone_cases": 50663,
+          "phone_people": 35289,
+          "online_ref": 109527,
+          "self_prior": 17052,
+          "not_applicable_all": 160213,
+          "na_not_related_declined": 0,
+          "declined_direct": 67912,
+          "final_successful": 408112,
+          "final_unsuccessful": 753762,
+          "final_priority23": 342045
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,731 @@
+{
+  "generated_at": "2026-12-30T15:37:51Z",
+  "source": "Czech Ministry of Health (MZ CR) / UZIS CR Open Data \u2014 Otevrena-data-NR-26-30-COVID-19-prehled-populace-2024-01.csv (NZIP 2135-covid-19-prehled-populace, CC BY 4.0; person-level filter: Infekce IS NULL OR Infekce = 1)",
+  "overview": {
+    "total_raw_rows": 12597668,
+    "never_positive_rows": 7800263,
+    "first_infection_rows": 4325706,
+    "duplicate_reinfection_rows_excluded": 471699,
+    "duplicate_reinfection_vax_rows_excluded": 284298,
+    "duplicate_reinfection_death_rows_excluded": 6698,
+    "umrti_on_excluded_reinfection_rows": 85,
+    "person_level_records": 12125969,
+    "any_dose1_vaccinated": 6982399,
+    "unvaccinated_records": 5143570,
+    "unvaccinated_missing_sex": 1619804,
+    "vaccinated_missing_sex": 0,
+    "persons_with_known_sex": 10506165,
+    "total_all_cause_deaths": 556076,
+    "total_retained_umrti_marker_rows": 43548,
+    "retained_umrti_without_lpz_death": 827,
+    "retained_umrti_lpz_week_differs": 353,
+    "retained_umrti_lpz_missing_or_differs": 1180,
+    "min_dose1_week": "2020-52",
+    "max_dose1_week": "2024-41",
+    "min_death_week": "2020-10",
+    "max_death_week": "2024-41"
+  },
+  "dcci_timing_audit_mrna": [
+    {
+      "dcci_timing": "never_positive",
+      "n_people": 3746902,
+      "mean_dcci": 0.0,
+      "pct_ever_died": 4.18
+    },
+    {
+      "dcci_timing": "positive_after_dose1",
+      "n_people": 1341562,
+      "mean_dcci": 0.7776,
+      "pct_ever_died": 2.87
+    },
+    {
+      "dcci_timing": "positive_before_dose1",
+      "n_people": 1022003,
+      "mean_dcci": 0.7204,
+      "pct_ever_died": 2.8
+    },
+    {
+      "dcci_timing": "positive_same_week_dose1",
+      "n_people": 2651,
+      "mean_dcci": 0.7533,
+      "pct_ever_died": 7.32
+    }
+  ],
+  "baseline_by_product": [
+    {
+      "prod": "CO01",
+      "n_people": 5586684,
+      "mean_age": 48.2,
+      "pct_age_70plus": 13.5,
+      "pct_female_known_sex": 51.6,
+      "median_dose1_week": "2021-21",
+      "all_cause_deaths": 188857,
+      "retained_umrti_marker_rows": 5299
+    },
+    {
+      "prod": "UNVAX",
+      "n_people": 5143570,
+      "mean_age": 30.5,
+      "pct_age_70plus": 4.6,
+      "pct_female_known_sex": 49.7,
+      "median_dose1_week": null,
+      "all_cause_deaths": 268148,
+      "retained_umrti_marker_rows": 35119
+    },
+    {
+      "prod": "CO02",
+      "n_people": 526434,
+      "mean_age": 55.0,
+      "pct_age_70plus": 24.7,
+      "pct_female_known_sex": 52.7,
+      "median_dose1_week": "2021-20",
+      "all_cause_deaths": 35223,
+      "retained_umrti_marker_rows": 827
+    },
+    {
+      "prod": "CO03",
+      "n_people": 447432,
+      "mean_age": 68.5,
+      "pct_age_70plus": 50.2,
+      "pct_female_known_sex": 55.7,
+      "median_dose1_week": "2021-13",
+      "all_cause_deaths": 50012,
+      "retained_umrti_marker_rows": 1888
+    },
+    {
+      "prod": "CO04",
+      "n_people": 412304,
+      "mean_age": 46.3,
+      "pct_age_70plus": 8.5,
+      "pct_female_known_sex": 42.4,
+      "median_dose1_week": "2021-35",
+      "all_cause_deaths": 13626,
+      "retained_umrti_marker_rows": 414
+    },
+    {
+      "prod": "OTHER_VAX",
+      "n_people": 9545,
+      "mean_age": 44.7,
+      "pct_age_70plus": 11.6,
+      "pct_female_known_sex": 52.7,
+      "median_dose1_week": "2022-23",
+      "all_cause_deaths": 210,
+      "retained_umrti_marker_rows": 1
+    }
+  ],
+  "rollout_weekly_confounding": {
+    "Pfizer_CO01": {
+      "n_weeks_ge_1000_doses": 40,
+      "peak_deaths_52w_per_1000": 63.98,
+      "min_deaths_52w_per_1000": 2.01,
+      "raw_max_to_min_ratio": 31.8,
+      "raw_p90_to_p10_ratio": 21.65,
+      "age_structure_adjusted_p90_to_p10_ratio": 3.44,
+      "r2_explained_by_mean_age": 0.7181,
+      "r2_explained_by_age_structure": 0.8869
+    },
+    "Moderna_CO02": {
+      "n_weeks_ge_1000_doses": 39,
+      "peak_deaths_52w_per_1000": 114.58,
+      "min_deaths_52w_per_1000": 5.23,
+      "raw_max_to_min_ratio": 21.9,
+      "raw_p90_to_p10_ratio": 11.52,
+      "age_structure_adjusted_p90_to_p10_ratio": 2.44,
+      "r2_explained_by_mean_age": 0.7435,
+      "r2_explained_by_age_structure": 0.9087
+    },
+    "AstraZeneca_CO03": {
+      "n_weeks_ge_1000_doses": 18,
+      "peak_deaths_52w_per_1000": 75.58,
+      "min_deaths_52w_per_1000": 20.88,
+      "raw_max_to_min_ratio": 3.6,
+      "raw_p90_to_p10_ratio": 2.24,
+      "age_structure_adjusted_p90_to_p10_ratio": 1.42,
+      "r2_explained_by_mean_age": 0.2525,
+      "r2_explained_by_age_structure": 0.8819
+    },
+    "Janssen_CO04": {
+      "n_weeks_ge_1000_doses": 24,
+      "peak_deaths_52w_per_1000": 24.73,
+      "min_deaths_52w_per_1000": 8.46,
+      "raw_max_to_min_ratio": 2.9,
+      "raw_p90_to_p10_ratio": 2.42,
+      "age_structure_adjusted_p90_to_p10_ratio": 1.23,
+      "r2_explained_by_mean_age": 0.7642,
+      "r2_explained_by_age_structure": 0.9316
+    }
+  },
+  "rollout_phases_mrna": [
+    {
+      "product": "CO01",
+      "phase": "Phase 1A (2021-W01..W08)",
+      "n_people": 352911,
+      "mean_age": 66.5,
+      "deaths_52w": 16645,
+      "deaths_52w_per_1000": 47.16
+    },
+    {
+      "product": "CO01",
+      "phase": "Phase 1B (2021-W09..W16)",
+      "n_people": 993236,
+      "mean_age": 64.7,
+      "deaths_52w": 17024,
+      "deaths_52w_per_1000": 17.14
+    },
+    {
+      "product": "CO01",
+      "phase": "Phase 2 (2021-W17..W24)",
+      "n_people": 2538359,
+      "mean_age": 49.3,
+      "deaths_52w": 10677,
+      "deaths_52w_per_1000": 4.21
+    },
+    {
+      "product": "CO01",
+      "phase": "Phase 3 (2021-W25..W40)",
+      "n_people": 1065186,
+      "mean_age": 32.8,
+      "deaths_52w": 3612,
+      "deaths_52w_per_1000": 3.39
+    },
+    {
+      "product": "CO02",
+      "phase": "Phase 1A (2021-W01..W08)",
+      "n_people": 31513,
+      "mean_age": 71.8,
+      "deaths_52w": 2621,
+      "deaths_52w_per_1000": 83.17
+    },
+    {
+      "product": "CO02",
+      "phase": "Phase 1B (2021-W09..W16)",
+      "n_people": 164590,
+      "mean_age": 66.0,
+      "deaths_52w": 4039,
+      "deaths_52w_per_1000": 24.54
+    },
+    {
+      "product": "CO02",
+      "phase": "Phase 2 (2021-W17..W24)",
+      "n_people": 207799,
+      "mean_age": 51.6,
+      "deaths_52w": 2273,
+      "deaths_52w_per_1000": 10.94
+    },
+    {
+      "product": "CO02",
+      "phase": "Phase 3 (2021-W25..W40)",
+      "n_people": 67973,
+      "mean_age": 41.6,
+      "deaths_52w": 580,
+      "deaths_52w_per_1000": 8.53
+    }
+  ],
+  "dose1_survivorship": {
+    "landmarks": {
+      "W6": {
+        "ever_d2_future_informed_acm": {
+          "exposed_n": 69409,
+          "exposed_deaths": 2548,
+          "ref_n": 5963410,
+          "ref_deaths": 52686,
+          "n_matched_strata": 2067,
+          "crude_rr": 4.1551,
+          "mh_adjusted_rr": 4.7864,
+          "ci95_low": 4.6235,
+          "ci95_high": 4.9551
+        },
+        "strict_zero_lookahead_acm": {
+          "exposed_n": 235301,
+          "exposed_deaths": 4392,
+          "ref_n": 5835644,
+          "ref_deaths": 51656,
+          "n_matched_strata": 2216,
+          "crude_rr": 2.1087,
+          "mh_adjusted_rr": 2.6124,
+          "ci95_low": 2.5381,
+          "ci95_high": 2.689
+        }
+      },
+      "W8": {
+        "ever_d2_future_informed_acm": {
+          "exposed_n": 68905,
+          "exposed_deaths": 2045,
+          "ref_n": 5959928,
+          "ref_deaths": 51003,
+          "n_matched_strata": 2051,
+          "crude_rr": 3.4681,
+          "mh_adjusted_rr": 4.2142,
+          "ci95_low": 4.0507,
+          "ci95_high": 4.3844
+        },
+        "strict_zero_lookahead_acm": {
+          "exposed_n": 134677,
+          "exposed_deaths": 2946,
+          "ref_n": 5933159,
+          "ref_deaths": 50942,
+          "n_matched_strata": 2180,
+          "crude_rr": 2.5477,
+          "mh_adjusted_rr": 2.6325,
+          "ci95_low": 2.5426,
+          "ci95_high": 2.7256
+        }
+      },
+      "W12": {
+        "ever_d2_future_informed_acm": {
+          "exposed_n": 68348,
+          "exposed_deaths": 1488,
+          "ref_n": 5949853,
+          "ref_deaths": 47162,
+          "n_matched_strata": 2028,
+          "crude_rr": 2.7466,
+          "mh_adjusted_rr": 3.5565,
+          "ci95_low": 3.3906,
+          "ci95_high": 3.7306
+        },
+        "strict_zero_lookahead_acm": {
+          "exposed_n": 101117,
+          "exposed_deaths": 1922,
+          "ref_n": 5961298,
+          "ref_deaths": 47757,
+          "n_matched_strata": 2152,
+          "crude_rr": 2.3726,
+          "mh_adjusted_rr": 2.3932,
+          "ci95_low": 2.2919,
+          "ci95_high": 2.499
+        }
+      }
+    },
+    "strict_w8_stratified": {
+      "by_retained_umrti_marker": {
+        "with_retained_umrti_marker": {
+          "exposed_n": 134677,
+          "exposed_deaths": 108,
+          "ref_n": 5933159,
+          "ref_deaths": 2507,
+          "n_matched_strata": 2180,
+          "crude_rr": 1.8979,
+          "mh_adjusted_rr": 2.1799,
+          "ci95_low": 1.794,
+          "ci95_high": 2.6489
+        },
+        "without_retained_umrti_marker": {
+          "exposed_n": 134677,
+          "exposed_deaths": 2838,
+          "ref_n": 5933159,
+          "ref_deaths": 48435,
+          "n_matched_strata": 2180,
+          "crude_rr": 2.5813,
+          "mh_adjusted_rr": 2.6535,
+          "ci95_low": 2.5608,
+          "ci95_high": 2.7495
+        }
+      },
+      "by_product": {
+        "CO01": {
+          "exposed_n": 121168,
+          "exposed_deaths": 2449,
+          "ref_n": 5423149,
+          "ref_deaths": 42659,
+          "n_matched_strata": 2164,
+          "crude_rr": 2.5695,
+          "mh_adjusted_rr": 2.659,
+          "ci95_low": 2.5594,
+          "ci95_high": 2.7625
+        },
+        "CO02": {
+          "exposed_n": 13490,
+          "exposed_deaths": 496,
+          "ref_n": 502316,
+          "ref_deaths": 7856,
+          "n_matched_strata": 1738,
+          "crude_rr": 2.351,
+          "mh_adjusted_rr": 2.5281,
+          "ci95_low": 2.3204,
+          "ci95_high": 2.7543
+        }
+      },
+      "by_age_group": {
+        "<50": {
+          "exposed_n": 94188,
+          "exposed_deaths": 186,
+          "ref_n": 3271110,
+          "ref_deaths": 2167,
+          "n_matched_strata": 1052,
+          "crude_rr": 2.9809,
+          "mh_adjusted_rr": 2.9743,
+          "ci95_low": 2.5501,
+          "ci95_high": 3.4691
+        },
+        "50-69": {
+          "exposed_n": 26133,
+          "exposed_deaths": 784,
+          "ref_n": 1799936,
+          "ref_deaths": 12360,
+          "n_matched_strata": 511,
+          "crude_rr": 4.3688,
+          "mh_adjusted_rr": 3.5156,
+          "ci95_low": 3.2715,
+          "ci95_high": 3.7778
+        },
+        "70-79": {
+          "exposed_n": 9233,
+          "exposed_deaths": 950,
+          "ref_n": 625258,
+          "ref_deaths": 16017,
+          "n_matched_strata": 251,
+          "crude_rr": 4.0166,
+          "mh_adjusted_rr": 3.2198,
+          "ci95_low": 3.0253,
+          "ci95_high": 3.4268
+        },
+        "80+": {
+          "exposed_n": 5123,
+          "exposed_deaths": 1026,
+          "ref_n": 236855,
+          "ref_deaths": 20398,
+          "n_matched_strata": 366,
+          "crude_rr": 2.3255,
+          "mh_adjusted_rr": 1.899,
+          "ci95_low": 1.796,
+          "ci95_high": 2.0079
+        }
+      }
+    }
+  },
+  "moderna_vs_pfizer": {
+    "dose1_disjoint_intervals_conditional": {
+      "W0_W4_acm": {
+        "exposed_n": 525504,
+        "exposed_deaths": 672,
+        "ref_n": 5503227,
+        "ref_deaths": 3493,
+        "n_matched_strata": 2420,
+        "crude_rr": 2.0147,
+        "mh_adjusted_rr": 1.2391,
+        "ci95_low": 1.1365,
+        "ci95_high": 1.3509
+      },
+      "W5_W12_acm": {
+        "exposed_n": 524832,
+        "exposed_deaths": 1367,
+        "ref_n": 5499733,
+        "ref_deaths": 6779,
+        "n_matched_strata": 2419,
+        "crude_rr": 2.1131,
+        "mh_adjusted_rr": 1.2678,
+        "ci95_low": 1.1939,
+        "ci95_high": 1.3463
+      },
+      "W13_W52_acm": {
+        "exposed_n": 523465,
+        "exposed_deaths": 8123,
+        "ref_n": 5492929,
+        "ref_deaths": 41617,
+        "n_matched_strata": 2415,
+        "crude_rr": 2.0482,
+        "mh_adjusted_rr": 1.2238,
+        "ci95_low": 1.1949,
+        "ci95_high": 1.2534
+      },
+      "W53_W104_acm": {
+        "exposed_n": 515336,
+        "exposed_deaths": 11322,
+        "ref_n": 5451189,
+        "ref_deaths": 58209,
+        "n_matched_strata": 2391,
+        "crude_rr": 2.0575,
+        "mh_adjusted_rr": 1.2649,
+        "ci95_low": 1.2399,
+        "ci95_high": 1.2905
+      },
+      "W0_W4_without_umrti_marker": {
+        "exposed_n": 525504,
+        "exposed_deaths": 557,
+        "ref_n": 5503227,
+        "ref_deaths": 2733,
+        "n_matched_strata": 2420,
+        "crude_rr": 2.1343,
+        "mh_adjusted_rr": 1.2963,
+        "ci95_low": 1.1784,
+        "ci95_high": 1.4259
+      },
+      "W5_W12_without_umrti_marker": {
+        "exposed_n": 524832,
+        "exposed_deaths": 1331,
+        "ref_n": 5499733,
+        "ref_deaths": 6369,
+        "n_matched_strata": 2419,
+        "crude_rr": 2.1899,
+        "mh_adjusted_rr": 1.304,
+        "ci95_low": 1.2268,
+        "ci95_high": 1.3861
+      },
+      "W13_W52_without_umrti_marker": {
+        "exposed_n": 523465,
+        "exposed_deaths": 7782,
+        "ref_n": 5492929,
+        "ref_deaths": 39458,
+        "n_matched_strata": 2415,
+        "crude_rr": 2.0695,
+        "mh_adjusted_rr": 1.2416,
+        "ci95_low": 1.2117,
+        "ci95_high": 1.2723
+      },
+      "W53_W104_without_umrti_marker": {
+        "exposed_n": 515336,
+        "exposed_deaths": 11091,
+        "ref_n": 5451189,
+        "ref_deaths": 56943,
+        "n_matched_strata": 2391,
+        "crude_rr": 2.0603,
+        "mh_adjusted_rr": 1.266,
+        "ci95_low": 1.2407,
+        "ci95_high": 1.2919
+      }
+    },
+    "dose1_cumulative_windows": {
+      "0_52w_acm": {
+        "exposed_n": 525504,
+        "exposed_deaths": 10162,
+        "ref_n": 5503227,
+        "ref_deaths": 51898,
+        "n_matched_strata": 2420,
+        "crude_rr": 2.0505,
+        "mh_adjusted_rr": 1.2273,
+        "ci95_low": 1.2016,
+        "ci95_high": 1.2535
+      },
+      "0_104w_acm": {
+        "exposed_n": 525504,
+        "exposed_deaths": 21486,
+        "ref_n": 5503227,
+        "ref_deaths": 110150,
+        "n_matched_strata": 2420,
+        "crude_rr": 2.0427,
+        "mh_adjusted_rr": 1.237,
+        "ci95_low": 1.2199,
+        "ci95_high": 1.2543
+      },
+      "0_52w_with_umrti_marker": {
+        "exposed_n": 525504,
+        "exposed_deaths": 492,
+        "ref_n": 5503227,
+        "ref_deaths": 3330,
+        "n_matched_strata": 2420,
+        "crude_rr": 1.5473,
+        "mh_adjusted_rr": 0.9051,
+        "ci95_low": 0.8198,
+        "ci95_high": 0.9994
+      },
+      "0_52w_without_umrti_marker": {
+        "exposed_n": 525504,
+        "exposed_deaths": 9670,
+        "ref_n": 5503227,
+        "ref_deaths": 48568,
+        "n_matched_strata": 2420,
+        "crude_rr": 2.0851,
+        "mh_adjusted_rr": 1.2495,
+        "ci95_low": 1.2226,
+        "ci95_high": 1.277
+      }
+    },
+    "dose1_52w_by_age_group": {
+      "<50": {
+        "exposed_n": 228250,
+        "exposed_deaths": 288,
+        "ref_n": 3097155,
+        "ref_deaths": 2393,
+        "n_matched_strata": 1213,
+        "crude_rr": 1.6331,
+        "mh_adjusted_rr": 1.284,
+        "ci95_low": 1.1324,
+        "ci95_high": 1.4558
+      },
+      "50-64": {
+        "exposed_n": 116001,
+        "exposed_deaths": 1022,
+        "ref_n": 1245424,
+        "ref_deaths": 6954,
+        "n_matched_strata": 422,
+        "crude_rr": 1.5779,
+        "mh_adjusted_rr": 1.2429,
+        "ci95_low": 1.1619,
+        "ci95_high": 1.3295
+      },
+      "65-74": {
+        "exposed_n": 108866,
+        "exposed_deaths": 2688,
+        "ref_n": 736148,
+        "ref_deaths": 13370,
+        "n_matched_strata": 257,
+        "crude_rr": 1.3595,
+        "mh_adjusted_rr": 1.2266,
+        "ci95_low": 1.1761,
+        "ci95_high": 1.2793
+      },
+      "75-84": {
+        "exposed_n": 56762,
+        "exposed_deaths": 3394,
+        "ref_n": 338721,
+        "ref_deaths": 16656,
+        "n_matched_strata": 245,
+        "crude_rr": 1.216,
+        "mh_adjusted_rr": 1.2587,
+        "ci95_low": 1.2134,
+        "ci95_high": 1.3058
+      },
+      "85+": {
+        "exposed_n": 15625,
+        "exposed_deaths": 2770,
+        "ref_n": 85779,
+        "ref_deaths": 12525,
+        "n_matched_strata": 283,
+        "crude_rr": 1.2141,
+        "mh_adjusted_rr": 1.1768,
+        "ci95_low": 1.1318,
+        "ci95_high": 1.2237
+      }
+    },
+    "dose1_52w_by_wave": {
+      "Wave 1 Early (2021-W01..W12)": {
+        "exposed_n": 113645,
+        "exposed_deaths": 4747,
+        "ref_n": 788612,
+        "ref_deaths": 25596,
+        "n_matched_strata": 402,
+        "crude_rr": 1.2869,
+        "mh_adjusted_rr": 1.3201,
+        "ci95_low": 1.2807,
+        "ci95_high": 1.3606
+      },
+      "Wave 2 Mass (2021-W13..W26)": {
+        "exposed_n": 313359,
+        "exposed_deaths": 4390,
+        "ref_n": 3376769,
+        "ref_deaths": 18983,
+        "n_matched_strata": 486,
+        "crude_rr": 2.4921,
+        "mh_adjusted_rr": 1.1896,
+        "ci95_low": 1.1504,
+        "ci95_high": 1.2301
+      },
+      "Wave 3 Late (2021-W27..2022-W26)": {
+        "exposed_n": 98500,
+        "exposed_deaths": 1025,
+        "ref_n": 1337846,
+        "ref_deaths": 7319,
+        "n_matched_strata": 1532,
+        "crude_rr": 1.9021,
+        "mh_adjusted_rr": 1.0317,
+        "ci95_low": 0.9692,
+        "ci95_high": 1.0982
+      }
+    },
+    "prevax_positive_dcci_sensitivity": {
+      "overall_0_52w_acm_matched_with_prevax_dcci": {
+        "exposed_n": 84557,
+        "exposed_deaths": 1618,
+        "ref_n": 903217,
+        "ref_deaths": 6841,
+        "n_matched_strata": 6124,
+        "crude_rr": 2.5264,
+        "mh_adjusted_rr": 1.1837,
+        "ci95_low": 1.1226,
+        "ci95_high": 1.2481
+      },
+      "by_prevax_dcci": {
+        "DCCI_0": {
+          "exposed_n": 45676,
+          "exposed_deaths": 65,
+          "ref_n": 573093,
+          "ref_deaths": 419,
+          "n_matched_strata": 1851,
+          "crude_rr": 1.9464,
+          "mh_adjusted_rr": 1.2965,
+          "ci95_low": 0.975,
+          "ci95_high": 1.7239
+        },
+        "DCCI_1": {
+          "exposed_n": 17815,
+          "exposed_deaths": 141,
+          "ref_n": 181283,
+          "ref_deaths": 573,
+          "n_matched_strata": 1650,
+          "crude_rr": 2.504,
+          "mh_adjusted_rr": 1.3389,
+          "ci95_low": 1.1042,
+          "ci95_high": 1.6235
+        },
+        "DCCI_2": {
+          "exposed_n": 9047,
+          "exposed_deaths": 219,
+          "ref_n": 73829,
+          "ref_deaths": 876,
+          "n_matched_strata": 1321,
+          "crude_rr": 2.0402,
+          "mh_adjusted_rr": 1.2076,
+          "ci95_low": 1.0403,
+          "ci95_high": 1.4017
+        },
+        "DCCI_3": {
+          "exposed_n": 12019,
+          "exposed_deaths": 1193,
+          "ref_n": 75012,
+          "ref_deaths": 4973,
+          "n_matched_strata": 1302,
+          "crude_rr": 1.4972,
+          "mh_adjusted_rr": 1.1585,
+          "ci95_low": 1.0905,
+          "ci95_high": 1.2309
+        }
+      }
+    },
+    "dose3_booster": {
+      "overall_0_52w_acm": {
+        "exposed_n": 560593,
+        "exposed_deaths": 9799,
+        "ref_n": 3673177,
+        "ref_deaths": 50622,
+        "n_matched_strata": 4417,
+        "crude_rr": 1.2683,
+        "mh_adjusted_rr": 1.056,
+        "ci95_low": 1.0317,
+        "ci95_high": 1.0808
+      },
+      "overall_0_4w_acm": {
+        "exposed_n": 560593,
+        "exposed_deaths": 546,
+        "ref_n": 3673177,
+        "ref_deaths": 2789,
+        "n_matched_strata": 4417,
+        "crude_rr": 1.2827,
+        "mh_adjusted_rr": 1.0644,
+        "ci95_low": 0.9642,
+        "ci95_high": 1.175
+      },
+      "prior_pfizer_d1_0_52w_acm": {
+        "exposed_n": 249846,
+        "exposed_deaths": 2627,
+        "ref_n": 3115231,
+        "ref_deaths": 36964,
+        "n_matched_strata": 1300,
+        "crude_rr": 0.8861,
+        "mh_adjusted_rr": 1.1371,
+        "ci95_low": 1.0945,
+        "ci95_high": 1.1813
+      },
+      "prior_moderna_d1_0_52w_acm": {
+        "exposed_n": 191133,
+        "exposed_deaths": 4155,
+        "ref_n": 148410,
+        "ref_deaths": 3499,
+        "n_matched_strata": 1210,
+        "crude_rr": 0.9221,
+        "mh_adjusted_rr": 0.9806,
+        "ci95_low": 0.9385,
+        "ci95_high": 1.0246
+      }
+    }
+  }
+}

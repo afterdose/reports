@@ -1,0 +1,8 @@
+.env
+*.env
+*.parquet
+*.jsonl
+*.zip
+*.xlsx
+__pycache__/
+.DS_Store

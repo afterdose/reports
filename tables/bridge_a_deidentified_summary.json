@@ -1,0 +1,234 @@
+{
+  "linkage_tiers": [
+    {
+      "age_tier": "age_missing_in_vsafe",
+      "mfr_norm": "JANSSEN",
+      "linked_pairs": 480,
+      "linked_people": 480,
+      "linked_people_with_lot": 378,
+      "distinct_lots": 33
+    },
+    {
+      "age_tier": "age_missing_in_vsafe",
+      "mfr_norm": "MODERNA",
+      "linked_pairs": 1279,
+      "linked_people": 1267,
+      "linked_people_with_lot": 848,
+      "distinct_lots": 113
+    },
+    {
+      "age_tier": "age_missing_in_vsafe",
+      "mfr_norm": "PFIZER\\BIONTECH",
+      "linked_pairs": 1277,
+      "linked_people": 1265,
+      "linked_people_with_lot": 896,
+      "distinct_lots": 101
+    },
+    {
+      "age_tier": "exact_0yr",
+      "mfr_norm": "JANSSEN",
+      "linked_pairs": 931,
+      "linked_people": 930,
+      "linked_people_with_lot": 737,
+      "distinct_lots": 69
+    },
+    {
+      "age_tier": "exact_0yr",
+      "mfr_norm": "MODERNA",
+      "linked_pairs": 4477,
+      "linked_people": 4442,
+      "linked_people_with_lot": 3587,
+      "distinct_lots": 365
+    },
+    {
+      "age_tier": "exact_0yr",
+      "mfr_norm": "PFIZER\\BIONTECH",
+      "linked_pairs": 5085,
+      "linked_people": 5053,
+      "linked_people_with_lot": 4390,
+      "distinct_lots": 433
+    },
+    {
+      "age_tier": "within_1yr",
+      "mfr_norm": "JANSSEN",
+      "linked_pairs": 88,
+      "linked_people": 88,
+      "linked_people_with_lot": 69,
+      "distinct_lots": 35
+    },
+    {
+      "age_tier": "within_1yr",
+      "mfr_norm": "MODERNA",
+      "linked_pairs": 3096,
+      "linked_people": 3090,
+      "linked_people_with_lot": 2514,
+      "distinct_lots": 361
+    },
+    {
+      "age_tier": "within_1yr",
+      "mfr_norm": "PFIZER\\BIONTECH",
+      "linked_pairs": 3003,
+      "linked_people": 2998,
+      "linked_people_with_lot": 2631,
+      "distinct_lots": 391
+    }
+  ],
+  "followup_cohort_n": 13015,
+  "raw_all_tiers_correlations": {
+    "n": 13015,
+    "y_impact": {
+      "raw_r": 0.1118,
+      "raw_p": 1.8023070000909298e-37
+    },
+    "y_care": {
+      "raw_r": 0.0915,
+      "raw_p": 1.3756286600763534e-25
+    }
+  },
+  "lot_rate_definition": "leave_one_out_union_serious",
+  "followup_window_definition": "DATEDIFF(day, vax_date, STARTED_ON) BETWEEN 80 AND 400",
+  "partial_correlations": {
+    "all_with_exact_age_0_and_1yr": {
+      "n": 11367,
+      "y_impact": {
+        "raw_r": 0.0571,
+        "raw_p": 1.0785623774261631e-09,
+        "adj_r": -0.0005371567078329487,
+        "adj_p": 0.9543816546057134,
+        "df": 11342,
+        "rank": 24,
+        "beta": -0.00488764228816425,
+        "n_clusters": 434,
+        "cluster_se": 0.08790625135414346,
+        "cluster_p": 0.9556856143983314
+      },
+      "y_care": {
+        "raw_r": 0.0356,
+        "raw_p": 0.00014540643596575362,
+        "adj_r": -0.0017643387610330491,
+        "adj_p": 0.8509581691766118,
+        "df": 11342,
+        "rank": 24,
+        "beta": -0.018186744612488457,
+        "n_clusters": 434,
+        "cluster_se": 0.09757744653675808,
+        "cluster_p": 0.8522319732052552
+      }
+    },
+    "strict_exact_0yr_only": {
+      "n": 7662,
+      "y_impact": {
+        "raw_r": 0.0264,
+        "raw_p": 0.020971909194778836,
+        "adj_r": -0.006660907372643864,
+        "adj_p": 0.5604846780964746,
+        "df": 7638,
+        "rank": 23,
+        "beta": -0.059065172422506994,
+        "n_clusters": 404,
+        "cluster_se": 0.11823228996277976,
+        "cluster_p": 0.6176513044632632
+      },
+      "y_care": {
+        "raw_r": 0.0169,
+        "raw_p": 0.13986485069097565,
+        "adj_r": -0.001830823134893723,
+        "adj_p": 0.8728803820432491,
+        "df": 7638,
+        "rank": 23,
+        "beta": -0.019639830948063777,
+        "n_clusters": 404,
+        "cluster_se": 0.1323012059034438,
+        "cluster_p": 0.8820635807094082
+      }
+    },
+    "within_1yr_only": {
+      "n": 3705,
+      "y_impact": {
+        "raw_r": 0.0605,
+        "raw_p": 0.00023041290056554904,
+        "adj_r": -0.000569857300037973,
+        "adj_p": 0.9724213424852821,
+        "df": 3681,
+        "rank": 23,
+        "beta": -0.005848990549156028,
+        "n_clusters": 373,
+        "cluster_se": 0.1556489648375168,
+        "cluster_p": 0.9700442358165441
+      },
+      "y_care": {
+        "raw_r": 0.0312,
+        "raw_p": 0.05788623086128525,
+        "adj_r": -0.016706624113667697,
+        "adj_p": 0.31076717253386016,
+        "df": 3681,
+        "rank": 23,
+        "beta": -0.1749806242534087,
+        "n_clusters": 373,
+        "cluster_se": 0.15621226694617169,
+        "cluster_p": 0.26337399945899237
+      }
+    },
+    "age_missing_using_vaers_age": {
+      "n": 1639,
+      "y_impact": {
+        "raw_r": 0.0091,
+        "raw_p": 0.7125920054134871,
+        "adj_r": 0.0024928657781039705,
+        "adj_p": 0.9199424214878688,
+        "df": 1626,
+        "rank": 12,
+        "beta": 0.024391195720896396,
+        "n_clusters": 160,
+        "cluster_se": 0.2452235375262982,
+        "cluster_p": 0.920894252874559
+      },
+      "y_care": {
+        "raw_r": -0.0188,
+        "raw_p": 0.4460454025082511,
+        "adj_r": -0.011442144515970509,
+        "adj_p": 0.6445592397286654,
+        "df": 1626,
+        "rank": 12,
+        "beta": -0.06481310304750765,
+        "n_clusters": 160,
+        "cluster_se": 0.16096512255383372,
+        "cluster_p": 0.6877442937479858
+      }
+    }
+  },
+  "quartiles_all_tiers": [
+    {
+      "age_tier": "ALL_TIERS",
+      "quartile": 1,
+      "n_people": 3254,
+      "mean_lot_serious_rate": 0.09017582482849383,
+      "pct_3_12m_health_impact": 57.68,
+      "pct_3_12m_medical_care": 44.81
+    },
+    {
+      "age_tier": "ALL_TIERS",
+      "quartile": 2,
+      "n_people": 3254,
+      "mean_lot_serious_rate": 0.1348245087703684,
+      "pct_3_12m_health_impact": 66.47,
+      "pct_3_12m_medical_care": 52.3
+    },
+    {
+      "age_tier": "ALL_TIERS",
+      "quartile": 3,
+      "n_people": 3254,
+      "mean_lot_serious_rate": 0.17141332091152336,
+      "pct_3_12m_health_impact": 69.05,
+      "pct_3_12m_medical_care": 53.17
+    },
+    {
+      "age_tier": "ALL_TIERS",
+      "quartile": 4,
+      "n_people": 3253,
+      "mean_lot_serious_rate": 0.23247465273726753,
+      "pct_3_12m_health_impact": 72.24,
+      "pct_3_12m_medical_care": 57.02
+    }
+  ]
+}

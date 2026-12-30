@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Afterdose
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+Upstream Source Data Notice:
+All reports, code, derived tables, and documentation produced by Afterdose are
+licensed under the MIT License above. Upstream source datasets retain their
+original licenses/legal statuses:
+  - CDC v-safe FOIA releases and CDC/FDA VAERS: agency-created structured fields
+    and metadata are U.S. Federal Government Works — Public Domain (17 U.S.C. § 105).
+    Participant-submitted free-text narratives (v-safe check-in text and VAERS
+    SYMPTOM_TEXT) are third-party factual adverse-event reports already released
+    publicly via federal FOIA and CDC/FDA VAERS portals and are redistributed
+    strictly for scientific verification, reproducible epidemiology, and
+    public-interest pharmacovigilance auditing (17 U.S.C. § 107 / factual data
+    reporting), with targeted 44-row PII redaction documented in REDACTIONS.md.
+  - CDC FOIA federal lot-shipment tables (Pfizer 22-01962, Moderna 23-00086):
+    U.S. Federal Government Works — Public Domain (17 U.S.C. § 105).
+  - Czech Ministry of Health (MZ ČR) / ÚZIS ČR NR-26-30 population registry
+    by Šanca O., Jarkovský J., Klimeš D. et al., ÚZIS ČR / Ministerstvo
+    zdravotnictví ČR, NZIP (https://www.nzip.cz/data/2135-covid-19-prehled-populace).
+    Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+    Afterdose renamed columns in English and converted the CSV to Parquet.

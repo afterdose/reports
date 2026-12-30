@@ -1,0 +1,1141 @@
+{
+  "phase": "3_cdc_dqgu_gg5d_national_comparison",
+  "generated_utc": "2026-12-04T14:40:59.498990+00:00",
+  "dua_quarantine": "NATIONAL AGGREGATE ONLY \u2014 ZIP_CODE & TIME_ZONE dropped on ingest; zero subnational/Bridge A/B/C linkage; raw dqgu-gg5d rows NOT redistributed publicly.",
+  "upstream_source": {
+    "dataset_id": "dqgu-gg5d",
+    "url": "https://data.cdc.gov/api/views/dqgu-gg5d",
+    "zip_filename": "vsafe_covid19_data_20230630.zip",
+    "zip_bytes": 6404841391,
+    "zip_sha256": "4b8878d635acbf2884b1c085613c04ec7bfaacd4f48de5af6782074e9df859d2"
+  },
+  "national_benchmarks": {
+    "registrants_rows": 10147001,
+    "registrants_distinct": 10147001,
+    "registrants_date_range": [
+      "2020-12-13",
+      "2023-05-19"
+    ],
+    "vaccinations_rows": 21066361,
+    "vaccinations_distinct_people": 10147001,
+    "vaccinations_date_range": [
+      "2020-01-11",
+      "2023-05-19"
+    ],
+    "vaccinations_updated_date_nonnull_rows": 0,
+    "vaccinations_dose2_vax_le_2022_08_01_recorded_gt_2022_08_01": 54004,
+    "standard_checkins_rows": 151581805,
+    "standard_checkins_distinct_people": 9591734,
+    "standard_checkins_date_range": [
+      "2020-12-14",
+      "2023-06-30"
+    ],
+    "standard_checkins_le_2022_08_01": 144889806,
+    "standard_checkins_gt_2022_08_01": 6691999,
+    "u3_checkins_rows": 265347,
+    "u3_checkins_distinct_people": 17680,
+    "u3_checkins_date_range": [
+      "2022-06-20",
+      "2023-06-30"
+    ],
+    "u3_checkins_le_2022_08_01": 118622,
+    "u3_checkins_gt_2022_08_01": 146725,
+    "combined_checkins_rows": 151847152,
+    "combined_checkins_distinct_people": 9609282,
+    "cdc_published_benchmarks": {
+      "registrants": 10147001,
+      "vaccinations": 21066361,
+      "standard_checkins": 151581805,
+      "u3_checkins": 265347,
+      "combined_checkins": 151847152,
+      "distinct_checkin_participants": 9609282
+    }
+  },
+  "monthly_standard_checkins_reconciliation": {
+    "foia_total_rows": 144856043,
+    "cdc_total_rows": 151581805,
+    "months": [
+      {
+        "ym": "2020-12",
+        "cdc_rows": 3128495,
+        "foia_rows": 3128572,
+        "diff": -77
+      },
+      {
+        "ym": "2021-01",
+        "cdc_rows": 17908292,
+        "foia_rows": 17908456,
+        "diff": -164
+      },
+      {
+        "ym": "2021-02",
+        "cdc_rows": 22042049,
+        "foia_rows": 22042227,
+        "diff": -178
+      },
+      {
+        "ym": "2021-03",
+        "cdc_rows": 27519406,
+        "foia_rows": 27514722,
+        "diff": 4684
+      },
+      {
+        "ym": "2021-04",
+        "cdc_rows": 23960136,
+        "foia_rows": 23964934,
+        "diff": -4798
+      },
+      {
+        "ym": "2021-05",
+        "cdc_rows": 12720834,
+        "foia_rows": 12720918,
+        "diff": -84
+      },
+      {
+        "ym": "2021-06",
+        "cdc_rows": 4439184,
+        "foia_rows": 4439233,
+        "diff": -49
+      },
+      {
+        "ym": "2021-07",
+        "cdc_rows": 3161605,
+        "foia_rows": 3161634,
+        "diff": -29
+      },
+      {
+        "ym": "2021-08",
+        "cdc_rows": 2867969,
+        "foia_rows": 2866790,
+        "diff": 1179
+      },
+      {
+        "ym": "2021-09",
+        "cdc_rows": 2398055,
+        "foia_rows": 2398094,
+        "diff": -39
+      },
+      {
+        "ym": "2021-10",
+        "cdc_rows": 5394759,
+        "foia_rows": 5394814,
+        "diff": -55
+      },
+      {
+        "ym": "2021-11",
+        "cdc_rows": 4598658,
+        "foia_rows": 4581271,
+        "diff": 17387
+      },
+      {
+        "ym": "2021-12",
+        "cdc_rows": 2720873,
+        "foia_rows": 2720904,
+        "diff": -31
+      },
+      {
+        "ym": "2022-01",
+        "cdc_rows": 1985789,
+        "foia_rows": 1985807,
+        "diff": -18
+      },
+      {
+        "ym": "2022-02",
+        "cdc_rows": 1495143,
+        "foia_rows": 1495149,
+        "diff": -6
+      },
+      {
+        "ym": "2022-03",
+        "cdc_rows": 1295996,
+        "foia_rows": 1296011,
+        "diff": -15
+      },
+      {
+        "ym": "2022-04",
+        "cdc_rows": 2628861,
+        "foia_rows": 2628875,
+        "diff": -14
+      },
+      {
+        "ym": "2022-05",
+        "cdc_rows": 2655401,
+        "foia_rows": 2655420,
+        "diff": -19
+      },
+      {
+        "ym": "2022-06",
+        "cdc_rows": 1135946,
+        "foia_rows": 1135949,
+        "diff": -3
+      },
+      {
+        "ym": "2022-07",
+        "cdc_rows": 816195,
+        "foia_rows": 816197,
+        "diff": -2
+      },
+      {
+        "ym": "2022-08",
+        "cdc_rows": 375276,
+        "foia_rows": 66,
+        "diff": 375210
+      },
+      {
+        "ym": "2022-09",
+        "cdc_rows": 860699,
+        "foia_rows": 0,
+        "diff": 860699
+      },
+      {
+        "ym": "2022-10",
+        "cdc_rows": 2319832,
+        "foia_rows": 0,
+        "diff": 2319832
+      },
+      {
+        "ym": "2022-11",
+        "cdc_rows": 1173937,
+        "foia_rows": 0,
+        "diff": 1173937
+      },
+      {
+        "ym": "2022-12",
+        "cdc_rows": 676365,
+        "foia_rows": 0,
+        "diff": 676365
+      },
+      {
+        "ym": "2023-01",
+        "cdc_rows": 321816,
+        "foia_rows": 0,
+        "diff": 321816
+      },
+      {
+        "ym": "2023-02",
+        "cdc_rows": 93708,
+        "foia_rows": 0,
+        "diff": 93708
+      },
+      {
+        "ym": "2023-03",
+        "cdc_rows": 274352,
+        "foia_rows": 0,
+        "diff": 274352
+      },
+      {
+        "ym": "2023-04",
+        "cdc_rows": 371360,
+        "foia_rows": 0,
+        "diff": 371360
+      },
+      {
+        "ym": "2023-05",
+        "cdc_rows": 177630,
+        "foia_rows": 0,
+        "diff": 177630
+      },
+      {
+        "ym": "2023-06",
+        "cdc_rows": 63184,
+        "foia_rows": 0,
+        "diff": 63184
+      }
+    ]
+  },
+  "report01_four_track_comparison": {
+    "track1_frozen_foia_le_2022_08_01": {
+      "label": "1_frozen_foia_le_2022_08_01",
+      "vax_date_cutoff": null,
+      "recorded_date_cutoff": null,
+      "checkin_date_cutoff": null,
+      "elapsed_sec": 37.8,
+      "all_mrna_dose1_registrants": {
+        "total": 9579370,
+        "continued": 7323066,
+        "dropout": 2256304,
+        "dropout_pct": 23.554
+      },
+      "d07_analytic_cohort": {
+        "continued": {
+          "cohort": "continued",
+          "n_people": 5302747,
+          "n_hosp": 1095,
+          "n_er_hosp": 6230,
+          "n_any_care": 30830,
+          "n_severe": 234908,
+          "n_unable": 581312,
+          "n_poor": 239795,
+          "avg_checkins": 6.04
+        },
+        "dropout": {
+          "cohort": "dropout",
+          "n_people": 1836520,
+          "n_hosp": 996,
+          "n_er_hosp": 5754,
+          "n_any_care": 18673,
+          "n_severe": 129737,
+          "n_unable": 268823,
+          "n_poor": 141080,
+          "avg_checkins": 4.01
+        }
+      },
+      "risk_ratios_dropout_vs_continued": {
+        "hospitalization": {
+          "rr": 2.6263,
+          "ci_lo": 2.4104,
+          "ci_hi": 2.8616,
+          "rate_drop_pct": 0.0542,
+          "rate_cont_pct": 0.0206
+        },
+        "er_or_hospital": {
+          "rr": 2.6668,
+          "ci_lo": 2.573,
+          "ci_hi": 2.764,
+          "rate_drop_pct": 0.3133,
+          "rate_cont_pct": 0.1175
+        },
+        "any_care": {
+          "rr": 1.7488,
+          "ci_lo": 1.7175,
+          "ci_hi": 1.7808,
+          "rate_drop_pct": 1.0168,
+          "rate_cont_pct": 0.5814
+        },
+        "severe_symptom": {
+          "rr": 1.5947,
+          "ci_lo": 1.5842,
+          "ci_hi": 1.6052,
+          "rate_drop_pct": 7.0643,
+          "rate_cont_pct": 4.4299
+        },
+        "unable_activities": {
+          "rr": 1.3352,
+          "ci_lo": 1.3296,
+          "ci_hi": 1.3409,
+          "rate_drop_pct": 14.6376,
+          "rate_cont_pct": 10.9625
+        },
+        "felt_poor": {
+          "rr": 1.6988,
+          "ci_lo": 1.688,
+          "ci_hi": 1.7096,
+          "rate_drop_pct": 7.6819,
+          "rate_cont_pct": 4.5221
+        }
+      },
+      "active_dropout_confound": {
+        "groups": {
+          "disengaged_le21": {
+            "grp": "disengaged_le21",
+            "n_people": 1066670,
+            "n_hosp": 494,
+            "n_er_hosp": 2896,
+            "n_any_care": 9828
+          },
+          "continued": {
+            "grp": "continued",
+            "n_people": 5302747,
+            "n_hosp": 1095,
+            "n_er_hosp": 6230,
+            "n_any_care": 30830
+          },
+          "active_dropout_gt21": {
+            "grp": "active_dropout_gt21",
+            "n_people": 769850,
+            "n_hosp": 502,
+            "n_er_hosp": 2858,
+            "n_any_care": 8845
+          }
+        },
+        "active_dropout_gt21_vs_continued_hosp": {
+          "rr": 3.1578,
+          "ci_lo": 2.8413,
+          "ci_hi": 3.5096,
+          "rate_drop_pct": 0.0652,
+          "rate_cont_pct": 0.0206
+        },
+        "active_dropout_gt21_vs_continued_er_hosp": {
+          "rr": 3.1599,
+          "ci_lo": 3.0232,
+          "ci_hi": 3.3027,
+          "rate_drop_pct": 0.3712,
+          "rate_cont_pct": 0.1175
+        },
+        "disengaged_le21_vs_continued_hosp": {
+          "rr": 2.2428,
+          "ci_lo": 2.0168,
+          "ci_hi": 2.4941,
+          "rate_drop_pct": 0.0463,
+          "rate_cont_pct": 0.0206
+        }
+      },
+      "by_manufacturer": {
+        "Moderna": {
+          "continued": {
+            "n_people": 2522043,
+            "n_hosp": 524,
+            "n_er_hosp": 2930,
+            "n_any_care": 15349
+          },
+          "dropout": {
+            "n_people": 876924,
+            "n_hosp": 517,
+            "n_er_hosp": 2685,
+            "n_any_care": 9068
+          },
+          "hosp_rr": {
+            "rr": 2.8376,
+            "ci_lo": 2.513,
+            "ci_hi": 3.2041,
+            "rate_drop_pct": 0.059,
+            "rate_cont_pct": 0.0208
+          },
+          "er_hosp_rr": {
+            "rr": 2.6355,
+            "ci_lo": 2.5012,
+            "ci_hi": 2.777,
+            "rate_drop_pct": 0.3062,
+            "rate_cont_pct": 0.1162
+          }
+        },
+        "Pfizer-BioNTech": {
+          "continued": {
+            "n_people": 2780704,
+            "n_hosp": 571,
+            "n_er_hosp": 3300,
+            "n_any_care": 15481
+          },
+          "dropout": {
+            "n_people": 959596,
+            "n_hosp": 479,
+            "n_er_hosp": 3069,
+            "n_any_care": 9605
+          },
+          "hosp_rr": {
+            "rr": 2.4309,
+            "ci_lo": 2.153,
+            "ci_hi": 2.7447,
+            "rate_drop_pct": 0.0499,
+            "rate_cont_pct": 0.0205
+          },
+          "er_hosp_rr": {
+            "rr": 2.6949,
+            "ci_lo": 2.5658,
+            "ci_hi": 2.8306,
+            "rate_drop_pct": 0.3198,
+            "rate_cont_pct": 0.1187
+          }
+        }
+      }
+    },
+    "track2a_cdc_aug2022_vax_date_only_reconstruction": {
+      "label": "2a_cdc_aug2022_vax_date_only_reconstruction",
+      "vax_date_cutoff": "2022-08-01",
+      "recorded_date_cutoff": null,
+      "checkin_date_cutoff": "2022-08-01",
+      "elapsed_sec": 179.4,
+      "all_mrna_dose1_registrants": {
+        "total": 9619825,
+        "continued": 7370199,
+        "dropout": 2249626,
+        "dropout_pct": 23.385
+      },
+      "d07_analytic_cohort": {
+        "continued": {
+          "cohort": "continued",
+          "n_people": 5281826,
+          "n_hosp": 1057,
+          "n_er_hosp": 6121,
+          "n_any_care": 30473,
+          "n_severe": 235194,
+          "n_unable": 579884,
+          "n_poor": 238382,
+          "avg_checkins": 6.05
+        },
+        "dropout": {
+          "cohort": "dropout",
+          "n_people": 1829882,
+          "n_hosp": 991,
+          "n_er_hosp": 5731,
+          "n_any_care": 18583,
+          "n_severe": 129353,
+          "n_unable": 267826,
+          "n_poor": 140638,
+          "avg_checkins": 4.01
+        }
+      },
+      "risk_ratios_dropout_vs_continued": {
+        "hospitalization": {
+          "rr": 2.7062,
+          "ci_lo": 2.4816,
+          "ci_hi": 2.9511,
+          "rate_drop_pct": 0.0542,
+          "rate_cont_pct": 0.02
+        },
+        "er_or_hospital": {
+          "rr": 2.7025,
+          "ci_lo": 2.607,
+          "ci_hi": 2.8015,
+          "rate_drop_pct": 0.3132,
+          "rate_cont_pct": 0.1159
+        },
+        "any_care": {
+          "rr": 1.7602,
+          "ci_lo": 1.7285,
+          "ci_hi": 1.7925,
+          "rate_drop_pct": 1.0155,
+          "rate_cont_pct": 0.5769
+        },
+        "severe_symptom": {
+          "rr": 1.5875,
+          "ci_lo": 1.5771,
+          "ci_hi": 1.598,
+          "rate_drop_pct": 7.0689,
+          "rate_cont_pct": 4.4529
+        },
+        "unable_activities": {
+          "rr": 1.3331,
+          "ci_lo": 1.3275,
+          "ci_hi": 1.3388,
+          "rate_drop_pct": 14.6362,
+          "rate_cont_pct": 10.9789
+        },
+        "felt_poor": {
+          "rr": 1.7029,
+          "ci_lo": 1.6921,
+          "ci_hi": 1.7138,
+          "rate_drop_pct": 7.6856,
+          "rate_cont_pct": 4.5132
+        }
+      },
+      "active_dropout_confound": {
+        "groups": {
+          "continued": {
+            "grp": "continued",
+            "n_people": 5281826,
+            "n_hosp": 1057,
+            "n_er_hosp": 6121,
+            "n_any_care": 30473
+          },
+          "active_dropout_gt21": {
+            "grp": "active_dropout_gt21",
+            "n_people": 765002,
+            "n_hosp": 497,
+            "n_er_hosp": 2843,
+            "n_any_care": 8776
+          },
+          "disengaged_le21": {
+            "grp": "disengaged_le21",
+            "n_people": 1064880,
+            "n_hosp": 494,
+            "n_er_hosp": 2888,
+            "n_any_care": 9807
+          }
+        },
+        "active_dropout_gt21_vs_continued_hosp": {
+          "rr": 3.2464,
+          "ci_lo": 2.9182,
+          "ci_hi": 3.6115,
+          "rate_drop_pct": 0.065,
+          "rate_cont_pct": 0.02
+        },
+        "active_dropout_gt21_vs_continued_er_hosp": {
+          "rr": 3.2068,
+          "ci_lo": 3.0675,
+          "ci_hi": 3.3525,
+          "rate_drop_pct": 0.3716,
+          "rate_cont_pct": 0.1159
+        },
+        "disengaged_le21_vs_continued_hosp": {
+          "rr": 2.3181,
+          "ci_lo": 2.0833,
+          "ci_hi": 2.5794,
+          "rate_drop_pct": 0.0464,
+          "rate_cont_pct": 0.02
+        }
+      },
+      "by_manufacturer": {
+        "Pfizer-BioNTech": {
+          "continued": {
+            "n_people": 2767648,
+            "n_hosp": 556,
+            "n_er_hosp": 3247,
+            "n_any_care": 15290
+          },
+          "dropout": {
+            "n_people": 956497,
+            "n_hosp": 477,
+            "n_er_hosp": 3056,
+            "n_any_care": 9558
+          },
+          "hosp_rr": {
+            "rr": 2.4824,
+            "ci_lo": 2.1966,
+            "ci_hi": 2.8053,
+            "rate_drop_pct": 0.0499,
+            "rate_cont_pct": 0.0201
+          },
+          "er_hosp_rr": {
+            "rr": 2.7233,
+            "ci_lo": 2.5922,
+            "ci_hi": 2.8611,
+            "rate_drop_pct": 0.3195,
+            "rate_cont_pct": 0.1173
+          }
+        },
+        "Moderna": {
+          "continued": {
+            "n_people": 2514178,
+            "n_hosp": 501,
+            "n_er_hosp": 2874,
+            "n_any_care": 15183
+          },
+          "dropout": {
+            "n_people": 873385,
+            "n_hosp": 514,
+            "n_er_hosp": 2675,
+            "n_any_care": 9025
+          },
+          "hosp_rr": {
+            "rr": 2.9534,
+            "ci_lo": 2.6115,
+            "ci_hi": 3.34,
+            "rate_drop_pct": 0.0589,
+            "rate_cont_pct": 0.0199
+          },
+          "er_hosp_rr": {
+            "rr": 2.6793,
+            "ci_lo": 2.542,
+            "ci_hi": 2.824,
+            "rate_drop_pct": 0.3063,
+            "rate_cont_pct": 0.1143
+          }
+        }
+      }
+    },
+    "track2b_cdc_aug2022_vax_and_recorded_date_reconstruction": {
+      "label": "2b_cdc_aug2022_vax_and_recorded_date_reconstruction",
+      "vax_date_cutoff": "2022-08-01",
+      "recorded_date_cutoff": "2022-08-01",
+      "checkin_date_cutoff": "2022-08-01",
+      "elapsed_sec": 185.3,
+      "all_mrna_dose1_registrants": {
+        "total": 9578016,
+        "continued": 7323637,
+        "dropout": 2254379,
+        "dropout_pct": 23.537
+      },
+      "d07_analytic_cohort": {
+        "continued": {
+          "cohort": "continued",
+          "n_people": 5276102,
+          "n_hosp": 1053,
+          "n_er_hosp": 6101,
+          "n_any_care": 30391,
+          "n_severe": 234910,
+          "n_unable": 579147,
+          "n_poor": 238072,
+          "avg_checkins": 6.05
+        },
+        "dropout": {
+          "cohort": "dropout",
+          "n_people": 1835597,
+          "n_hosp": 995,
+          "n_er_hosp": 5751,
+          "n_any_care": 18665,
+          "n_severe": 129637,
+          "n_unable": 268562,
+          "n_poor": 140948,
+          "avg_checkins": 4.01
+        }
+      },
+      "risk_ratios_dropout_vs_continued": {
+        "hospitalization": {
+          "rr": 2.716,
+          "ci_lo": 2.4906,
+          "ci_hi": 2.9618,
+          "rate_drop_pct": 0.0542,
+          "rate_cont_pct": 0.02
+        },
+        "er_or_hospital": {
+          "rr": 2.7094,
+          "ci_lo": 2.6137,
+          "ci_hi": 2.8087,
+          "rate_drop_pct": 0.3133,
+          "rate_cont_pct": 0.1156
+        },
+        "any_care": {
+          "rr": 1.7653,
+          "ci_lo": 1.7336,
+          "ci_hi": 1.7976,
+          "rate_drop_pct": 1.0168,
+          "rate_cont_pct": 0.576
+        },
+        "severe_symptom": {
+          "rr": 1.5862,
+          "ci_lo": 1.5758,
+          "ci_hi": 1.5967,
+          "rate_drop_pct": 7.0624,
+          "rate_cont_pct": 4.4523
+        },
+        "unable_activities": {
+          "rr": 1.3329,
+          "ci_lo": 1.3272,
+          "ci_hi": 1.3386,
+          "rate_drop_pct": 14.6308,
+          "rate_cont_pct": 10.9768
+        },
+        "felt_poor": {
+          "rr": 1.7017,
+          "ci_lo": 1.6909,
+          "ci_hi": 1.7126,
+          "rate_drop_pct": 7.6786,
+          "rate_cont_pct": 4.5123
+        }
+      },
+      "active_dropout_confound": {
+        "groups": {
+          "continued": {
+            "grp": "continued",
+            "n_people": 5276102,
+            "n_hosp": 1053,
+            "n_er_hosp": 6101,
+            "n_any_care": 30391
+          },
+          "active_dropout_gt21": {
+            "grp": "active_dropout_gt21",
+            "n_people": 769629,
+            "n_hosp": 501,
+            "n_er_hosp": 2857,
+            "n_any_care": 8842
+          },
+          "disengaged_le21": {
+            "grp": "disengaged_le21",
+            "n_people": 1065968,
+            "n_hosp": 494,
+            "n_er_hosp": 2894,
+            "n_any_care": 9823
+          }
+        },
+        "active_dropout_gt21_vs_continued_hosp": {
+          "rr": 3.2617,
+          "ci_lo": 2.9326,
+          "ci_hi": 3.6277,
+          "rate_drop_pct": 0.0651,
+          "rate_cont_pct": 0.02
+        },
+        "active_dropout_gt21_vs_continued_er_hosp": {
+          "rr": 3.2103,
+          "ci_lo": 3.0709,
+          "ci_hi": 3.3559,
+          "rate_drop_pct": 0.3712,
+          "rate_cont_pct": 0.1156
+        },
+        "disengaged_le21_vs_continued_hosp": {
+          "rr": 2.322,
+          "ci_lo": 2.0867,
+          "ci_hi": 2.5839,
+          "rate_drop_pct": 0.0463,
+          "rate_cont_pct": 0.02
+        }
+      },
+      "by_manufacturer": {
+        "Pfizer-BioNTech": {
+          "continued": {
+            "n_people": 2764995,
+            "n_hosp": 555,
+            "n_er_hosp": 3236,
+            "n_any_care": 15246
+          },
+          "dropout": {
+            "n_people": 959147,
+            "n_hosp": 478,
+            "n_er_hosp": 3067,
+            "n_any_care": 9602
+          },
+          "hosp_rr": {
+            "rr": 2.4828,
+            "ci_lo": 2.197,
+            "ci_hi": 2.8058,
+            "rate_drop_pct": 0.0498,
+            "rate_cont_pct": 0.0201
+          },
+          "er_hosp_rr": {
+            "rr": 2.7322,
+            "ci_lo": 2.6007,
+            "ci_hi": 2.8704,
+            "rate_drop_pct": 0.3198,
+            "rate_cont_pct": 0.117
+          }
+        },
+        "Moderna": {
+          "continued": {
+            "n_people": 2511107,
+            "n_hosp": 498,
+            "n_er_hosp": 2865,
+            "n_any_care": 15145
+          },
+          "dropout": {
+            "n_people": 876450,
+            "n_hosp": 517,
+            "n_er_hosp": 2684,
+            "n_any_care": 9063
+          },
+          "hosp_rr": {
+            "rr": 2.9744,
+            "ci_lo": 2.63,
+            "ci_hi": 3.3638,
+            "rate_drop_pct": 0.059,
+            "rate_cont_pct": 0.0198
+          },
+          "er_hosp_rr": {
+            "rr": 2.6841,
+            "ci_lo": 2.5466,
+            "ci_hi": 2.829,
+            "rate_drop_pct": 0.3062,
+            "rate_cont_pct": 0.1141
+          }
+        }
+      }
+    },
+    "track3_cdc_full_2023_06_30": {
+      "label": "3_cdc_full_2023_06_30",
+      "vax_date_cutoff": null,
+      "recorded_date_cutoff": null,
+      "checkin_date_cutoff": null,
+      "elapsed_sec": 168.8,
+      "all_mrna_dose1_registrants": {
+        "total": 9626606,
+        "continued": 7381824,
+        "dropout": 2244782,
+        "dropout_pct": 23.319
+      },
+      "d07_analytic_cohort": {
+        "dropout": {
+          "cohort": "dropout",
+          "n_people": 1828884,
+          "n_hosp": 994,
+          "n_er_hosp": 5729,
+          "n_any_care": 18576,
+          "n_severe": 129495,
+          "n_unable": 267921,
+          "n_poor": 140753,
+          "avg_checkins": 4.01
+        },
+        "continued": {
+          "cohort": "continued",
+          "n_people": 5285269,
+          "n_hosp": 1057,
+          "n_er_hosp": 6135,
+          "n_any_care": 30525,
+          "n_severe": 235336,
+          "n_unable": 580356,
+          "n_poor": 238624,
+          "avg_checkins": 6.05
+        }
+      },
+      "risk_ratios_dropout_vs_continued": {
+        "hospitalization": {
+          "rr": 2.7176,
+          "ci_lo": 2.4922,
+          "ci_hi": 2.9634,
+          "rate_drop_pct": 0.0544,
+          "rate_cont_pct": 0.02
+        },
+        "er_or_hospital": {
+          "rr": 2.6986,
+          "ci_lo": 2.6033,
+          "ci_hi": 2.7975,
+          "rate_drop_pct": 0.3133,
+          "rate_cont_pct": 0.1161
+        },
+        "any_care": {
+          "rr": 1.7586,
+          "ci_lo": 1.727,
+          "ci_hi": 1.7909,
+          "rate_drop_pct": 1.0157,
+          "rate_cont_pct": 0.5775
+        },
+        "severe_symptom": {
+          "rr": 1.5902,
+          "ci_lo": 1.5798,
+          "ci_hi": 1.6007,
+          "rate_drop_pct": 7.0805,
+          "rate_cont_pct": 4.4527
+        },
+        "unable_activities": {
+          "rr": 1.3341,
+          "ci_lo": 1.3284,
+          "ci_hi": 1.3398,
+          "rate_drop_pct": 14.6494,
+          "rate_cont_pct": 10.9806
+        },
+        "felt_poor": {
+          "rr": 1.7046,
+          "ci_lo": 1.6938,
+          "ci_hi": 1.7155,
+          "rate_drop_pct": 7.6961,
+          "rate_cont_pct": 4.5149
+        }
+      },
+      "active_dropout_confound": {
+        "groups": {
+          "disengaged_le21": {
+            "grp": "disengaged_le21",
+            "n_people": 1062021,
+            "n_hosp": 493,
+            "n_er_hosp": 2874,
+            "n_any_care": 9761
+          },
+          "continued": {
+            "grp": "continued",
+            "n_people": 5285269,
+            "n_hosp": 1057,
+            "n_er_hosp": 6135,
+            "n_any_care": 30525
+          },
+          "active_dropout_gt21": {
+            "grp": "active_dropout_gt21",
+            "n_people": 766863,
+            "n_hosp": 501,
+            "n_er_hosp": 2855,
+            "n_any_care": 8815
+          }
+        },
+        "active_dropout_gt21_vs_continued_hosp": {
+          "rr": 3.2667,
+          "ci_lo": 2.9373,
+          "ci_hi": 3.633,
+          "rate_drop_pct": 0.0653,
+          "rate_cont_pct": 0.02
+        },
+        "active_dropout_gt21_vs_continued_er_hosp": {
+          "rr": 3.2073,
+          "ci_lo": 3.0682,
+          "ci_hi": 3.3527,
+          "rate_drop_pct": 0.3723,
+          "rate_cont_pct": 0.1161
+        },
+        "disengaged_le21_vs_continued_hosp": {
+          "rr": 2.3212,
+          "ci_lo": 2.0859,
+          "ci_hi": 2.583,
+          "rate_drop_pct": 0.0464,
+          "rate_cont_pct": 0.02
+        }
+      },
+      "by_manufacturer": {
+        "Moderna": {
+          "dropout": {
+            "n_people": 872396,
+            "n_hosp": 515,
+            "n_er_hosp": 2674,
+            "n_any_care": 9017
+          },
+          "continued": {
+            "n_people": 2516040,
+            "n_hosp": 501,
+            "n_er_hosp": 2881,
+            "n_any_care": 15206
+          },
+          "hosp_rr": {
+            "rr": 2.9646,
+            "ci_lo": 2.6216,
+            "ci_hi": 3.3526,
+            "rate_drop_pct": 0.059,
+            "rate_cont_pct": 0.0199
+          },
+          "er_hosp_rr": {
+            "rr": 2.6768,
+            "ci_lo": 2.5397,
+            "ci_hi": 2.8213,
+            "rate_drop_pct": 0.3065,
+            "rate_cont_pct": 0.1145
+          }
+        },
+        "Pfizer-BioNTech": {
+          "continued": {
+            "n_people": 2769229,
+            "n_hosp": 556,
+            "n_er_hosp": 3254,
+            "n_any_care": 15319
+          },
+          "dropout": {
+            "n_people": 956488,
+            "n_hosp": 479,
+            "n_er_hosp": 3055,
+            "n_any_care": 9559
+          },
+          "hosp_rr": {
+            "rr": 2.4943,
+            "ci_lo": 2.2074,
+            "ci_hi": 2.8184,
+            "rate_drop_pct": 0.0501,
+            "rate_cont_pct": 0.0201
+          },
+          "er_hosp_rr": {
+            "rr": 2.7181,
+            "ci_lo": 2.5873,
+            "ci_hi": 2.8556,
+            "rate_drop_pct": 0.3194,
+            "rate_cont_pct": 0.1175
+          }
+        }
+      }
+    }
+  },
+  "reclassification_matrices": {
+    "cdc_aug2022_vax_date_only_to_jun2023": [
+      {
+        "status_earlier": "continued",
+        "status_jun2023": "continued",
+        "n_people": 7370199
+      },
+      {
+        "status_earlier": "dropout",
+        "status_jun2023": "continued",
+        "n_people": 7638
+      },
+      {
+        "status_earlier": "dropout",
+        "status_jun2023": "dropout",
+        "n_people": 2241988
+      },
+      {
+        "status_earlier": "new_entrant_post_aug2022",
+        "status_jun2023": "continued",
+        "n_people": 3987
+      },
+      {
+        "status_earlier": "new_entrant_post_aug2022",
+        "status_jun2023": "dropout",
+        "n_people": 2794
+      }
+    ],
+    "cdc_aug2022_vax_and_recorded_date_to_jun2023": [
+      {
+        "status_earlier": "continued",
+        "status_jun2023": "continued",
+        "n_people": 7323637
+      },
+      {
+        "status_earlier": "dropout",
+        "status_jun2023": "continued",
+        "n_people": 12739
+      },
+      {
+        "status_earlier": "dropout",
+        "status_jun2023": "dropout",
+        "n_people": 2241640
+      },
+      {
+        "status_earlier": "new_entrant_or_post_aug2022_recorded",
+        "status_jun2023": "continued",
+        "n_people": 45448
+      },
+      {
+        "status_earlier": "new_entrant_or_post_aug2022_recorded",
+        "status_jun2023": "dropout",
+        "n_people": 3142
+      }
+    ],
+    "foia_aug2022_to_cdc_jun2023": [
+      {
+        "status_earlier": "continued",
+        "status_jun2023": "continued",
+        "n_people": 7322989
+      },
+      {
+        "status_earlier": "continued",
+        "status_jun2023": "dropout",
+        "n_people": 1
+      },
+      {
+        "status_earlier": "continued",
+        "status_jun2023": "missing_in_cdc_jun2023",
+        "n_people": 76
+      },
+      {
+        "status_earlier": "dropout",
+        "status_jun2023": "continued",
+        "n_people": 13102
+      },
+      {
+        "status_earlier": "dropout",
+        "status_jun2023": "dropout",
+        "n_people": 2241583
+      },
+      {
+        "status_earlier": "dropout",
+        "status_jun2023": "missing_in_cdc_jun2023",
+        "n_people": 1619
+      },
+      {
+        "status_earlier": "not_in_foia_aug2022",
+        "status_jun2023": "continued",
+        "n_people": 45733
+      },
+      {
+        "status_earlier": "not_in_foia_aug2022",
+        "status_jun2023": "dropout",
+        "n_people": 3198
+      }
+    ],
+    "foia_d07_analytic_to_cdc_jun2023": [
+      {
+        "foia_status": "continued",
+        "cdc_jun2023_status": "continued",
+        "n_d07_people": 5302715,
+        "n_hosp": 1095,
+        "n_er_hosp": 6230
+      },
+      {
+        "foia_status": "continued",
+        "cdc_jun2023_status": "missing_in_cdc",
+        "n_d07_people": 32,
+        "n_hosp": 0,
+        "n_er_hosp": 0
+      },
+      {
+        "foia_status": "dropout",
+        "cdc_jun2023_status": "continued",
+        "n_d07_people": 8344,
+        "n_hosp": 4,
+        "n_er_hosp": 32
+      },
+      {
+        "foia_status": "dropout",
+        "cdc_jun2023_status": "dropout",
+        "n_d07_people": 1827239,
+        "n_hosp": 991,
+        "n_er_hosp": 5717
+      },
+      {
+        "foia_status": "dropout",
+        "cdc_jun2023_status": "missing_in_cdc",
+        "n_d07_people": 937,
+        "n_hosp": 1,
+        "n_er_hosp": 5
+      }
+    ]
+  },
+  "foia_vs_cdc_d07_hosp_record_audit": {
+    "foia_dose1_d07_hosp_people_all_mfr": 2289,
+    "cdc_dose1_d07_hosp_people_all_mfr": 2250,
+    "in_foia_not_cdc_d07": 43,
+    "present_with_dose1_hosp_in_cdc": 43,
+    "both_have_comparable_dose1_date": 42,
+    "dose1_date_agrees": 42,
+    "earliest_started_on_agrees": 38,
+    "cdc_days_since_gt_7": 42,
+    "cdc_days_since_no_numeric_timing_unknown": 1,
+    "cdc_days_since_range": [
+      9,
+      367
+    ],
+    "cdc_updated_date_nonnull_rows_across_all_21m_vax": 0,
+    "note": "All 43 FOIA-only Day 0-7 hospitalized registrants have a Dose-1 hospitalization in CDC dqgu-gg5d: 42 have a recorded minimum DAYS_SINCE from 9 to 367, and the remaining 1 participant has no numeric DAYS_SINCE on any qualifying record (timing unknown). UPDATED_DATE is empty across all 21,066,361 vaccination rows and 42/42 comparable Dose-1 dates agree across both extracts; the upstream reason for the DAYS_SINCE difference is not established in the released tables."
+  },
+  "elapsed_total_sec": 633.8
+}

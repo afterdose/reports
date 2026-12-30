@@ -1,0 +1,1857 @@
+{
+  "phase": "vaers_domestic_refresh_2020_2026_covid19_and_covid19_2",
+  "status": "COMPLETE",
+  "generated_utc": "2026-12-05T16:36:32.920024+00:00",
+  "verification_checks_enforced": {
+    "source_zips_verified_against_manifest_sha256_and_members": true,
+    "prefilter_vax_type_inventory_derived_live_from_zips": true,
+    "supplied_inventory_json_validated": true,
+    "v2_and_v3_bridge_inputs_required_and_loaded": true
+  },
+  "coverage_dates": {
+    "foia_vsafe_structured_checkins_cutoff": "2022-08-01",
+    "cdc_dqgu_gg5d_national_comparison_cutoff": "2023-06-30",
+    "vaers_published_update_date": "2026-12-04",
+    "vaers_processed_as_of_date": "2026-11-27"
+  },
+  "source_manifest": {
+    "source": "HHS/CDC/FDA VAERS Domestic Annual Datasets (2020-2026)",
+    "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+    "published_update_date": "2026-12-04",
+    "processed_as_of_date": "2026-11-27",
+    "year_2026_label": "2026 (through 2026-11-27 processed / 2026-12-04 published update)",
+    "retrieved_utc": "2026-12-05T15:28:08.929976+00:00",
+    "total_zip_bytes": 317217425,
+    "files": [
+      {
+        "year": 2020,
+        "filename": "2020VAERSData.zip",
+        "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+        "index_url": "https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2020VAERSData.zip",
+        "download_post_url": "https://vaers.hhs.gov/eSubDownload/verification",
+        "size_bytes": 12068168,
+        "sha256": "c7249a8f506ea8f565384d80c05f2e6bf272076b2f539be507c466faf74a75a1",
+        "retrieved_utc": "2026-12-05T15:27:55.559735+00:00",
+        "members": {
+          "2020VAERSDATA.csv": {
+            "uncompressed_bytes": 45001488,
+            "compressed_bytes": 10857545
+          },
+          "2020VAERSSYMPTOMS.csv": {
+            "uncompressed_bytes": 4935148,
+            "compressed_bytes": 709671
+          },
+          "2020VAERSVAX.csv": {
+            "uncompressed_bytes": 4808111,
+            "compressed_bytes": 500486
+          }
+        }
+      },
+      {
+        "year": 2021,
+        "filename": "2021VAERSData.zip",
+        "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+        "index_url": "https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2021VAERSData.zip",
+        "download_post_url": "https://vaers.hhs.gov/eSubDownload/verification",
+        "size_bytes": 180005433,
+        "sha256": "20377047772d47e0d5da3b7fc2240cf5c91f57cd89609fcd05378fd4a6652846",
+        "retrieved_utc": "2026-12-05T15:28:01.750830+00:00",
+        "members": {
+          "2021VAERSDATA.csv": {
+            "uncompressed_bytes": 663364628,
+            "compressed_bytes": 162342848
+          },
+          "2021VAERSSYMPTOMS.csv": {
+            "uncompressed_bytes": 83433627,
+            "compressed_bytes": 12333603
+          },
+          "2021VAERSVAX.csv": {
+            "uncompressed_bytes": 61468035,
+            "compressed_bytes": 5328516
+          }
+        }
+      },
+      {
+        "year": 2022,
+        "filename": "2022VAERSData.zip",
+        "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+        "index_url": "https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2022VAERSData.zip",
+        "download_post_url": "https://vaers.hhs.gov/eSubDownload/verification",
+        "size_bytes": 66338335,
+        "sha256": "60436b8b89a0d49c5fafe532c4fcae673bb5d2814b2b8235dba3dbd21f4bc858",
+        "retrieved_utc": "2026-12-05T15:28:04.507711+00:00",
+        "members": {
+          "2022VAERSDATA.csv": {
+            "uncompressed_bytes": 281269053,
+            "compressed_bytes": 59951995
+          },
+          "2022VAERSSYMPTOMS.csv": {
+            "uncompressed_bytes": 28506363,
+            "compressed_bytes": 4219570
+          },
+          "2022VAERSVAX.csv": {
+            "uncompressed_bytes": 22463240,
+            "compressed_bytes": 2166304
+          }
+        }
+      },
+      {
+        "year": 2023,
+        "filename": "2023VAERSData.zip",
+        "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+        "index_url": "https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2023VAERSData.zip",
+        "download_post_url": "https://vaers.hhs.gov/eSubDownload/verification",
+        "size_bytes": 26357012,
+        "sha256": "692c3675b9a20fb0d4ad122e2bb2821adcd09f26776b4af0bc2b167b9daae133",
+        "retrieved_utc": "2026-12-05T15:28:06.000050+00:00",
+        "members": {
+          "2023VAERSDATA.csv": {
+            "uncompressed_bytes": 104737307,
+            "compressed_bytes": 23510251
+          },
+          "2023VAERSSYMPTOMS.csv": {
+            "uncompressed_bytes": 11661176,
+            "compressed_bytes": 1726926
+          },
+          "2023VAERSVAX.csv": {
+            "uncompressed_bytes": 10384986,
+            "compressed_bytes": 1119369
+          }
+        }
+      },
+      {
+        "year": 2024,
+        "filename": "2024VAERSData.zip",
+        "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+        "index_url": "https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2024VAERSData.zip",
+        "download_post_url": "https://vaers.hhs.gov/eSubDownload/verification",
+        "size_bytes": 13924121,
+        "sha256": "49313012652e2179e9fb5bd5eebdbf0eaba62a6f2504ef0150eab6146bcee689",
+        "retrieved_utc": "2026-12-05T15:28:07.676180+00:00",
+        "members": {
+          "2024VAERSDATA.csv": {
+            "uncompressed_bytes": 51763135,
+            "compressed_bytes": 12514937
+          },
+          "2024VAERSSYMPTOMS.csv": {
+            "uncompressed_bytes": 5310689,
+            "compressed_bytes": 776576
+          },
+          "2024VAERSVAX.csv": {
+            "uncompressed_bytes": 5245446,
+            "compressed_bytes": 632142
+          }
+        }
+      },
+      {
+        "year": 2025,
+        "filename": "2025VAERSData.zip",
+        "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+        "index_url": "https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2025VAERSData.zip",
+        "download_post_url": "https://vaers.hhs.gov/eSubDownload/verification",
+        "size_bytes": 11029516,
+        "sha256": "f8b8fc229f7c1c6aebd6debadc0d668b8904323e58ccdde5deb43bd51ab9b77e",
+        "retrieved_utc": "2026-12-05T15:28:08.920714+00:00",
+        "members": {
+          "2025VAERSDATA.csv": {
+            "uncompressed_bytes": 39991997,
+            "compressed_bytes": 9947243
+          },
+          "2025VAERSSYMPTOMS.csv": {
+            "uncompressed_bytes": 3906865,
+            "compressed_bytes": 578619
+          },
+          "2025VAERSVAX.csv": {
+            "uncompressed_bytes": 4092240,
+            "compressed_bytes": 503188
+          }
+        }
+      },
+      {
+        "year": 2026,
+        "filename": "2026VAERSData.zip",
+        "dataset_page_url": "https://vaers.hhs.gov/data/datasets.html",
+        "index_url": "https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2026VAERSData.zip",
+        "download_post_url": "https://vaers.hhs.gov/eSubDownload/verification",
+        "size_bytes": 7494840,
+        "sha256": "5584062f2c315508078543bdbf730d0bd94a72096a8f5e29a89e0e3ad7917b50",
+        "retrieved_utc": "2026-12-05T15:28:08.929846+00:00",
+        "members": {
+          "2026VAERSDATA.csv": {
+            "uncompressed_bytes": 28834945,
+            "compressed_bytes": 6748612
+          },
+          "2026VAERSSYMPTOMS.csv": {
+            "uncompressed_bytes": 2676197,
+            "compressed_bytes": 387283
+          },
+          "2026VAERSVAX.csv": {
+            "uncompressed_bytes": 2967375,
+            "compressed_bytes": 358479
+          }
+        }
+      }
+    ]
+  },
+  "prefilter_vax_type_inventory": {
+    "total_vax_rows": 1456585,
+    "total_distinct_vaers_ids": 1276443,
+    "n_distinct_vax_types": 87,
+    "covid19_distinct_vaers_ids": 997437,
+    "covid19_2_distinct_vaers_ids": 41851,
+    "covid19_and_covid19_2_overlap_ids": 990,
+    "covid19_or_covid19_2_union_ids": 1038298,
+    "vax_types": [
+      {
+        "vax_type": "COVID19",
+        "rows": 1082278,
+        "distinct_vaers_ids": 997437
+      },
+      {
+        "vax_type": "VARZOS",
+        "rows": 63743,
+        "distinct_vaers_ids": 59353
+      },
+      {
+        "vax_type": "COVID19-2",
+        "rows": 42302,
+        "distinct_vaers_ids": 41851
+      },
+      {
+        "vax_type": "FLU4",
+        "rows": 26640,
+        "distinct_vaers_ids": 26270
+      },
+      {
+        "vax_type": "UNK",
+        "rows": 24231,
+        "distinct_vaers_ids": 22340
+      },
+      {
+        "vax_type": "FLU3",
+        "rows": 16786,
+        "distinct_vaers_ids": 16425
+      },
+      {
+        "vax_type": "TDAP",
+        "rows": 13763,
+        "distinct_vaers_ids": 13567
+      },
+      {
+        "vax_type": "HPV9",
+        "rows": 12904,
+        "distinct_vaers_ids": 11506
+      },
+      {
+        "vax_type": "VARCEL",
+        "rows": 11070,
+        "distinct_vaers_ids": 10809
+      },
+      {
+        "vax_type": "HEP",
+        "rows": 10702,
+        "distinct_vaers_ids": 10109
+      },
+      {
+        "vax_type": "HEPA",
+        "rows": 10265,
+        "distinct_vaers_ids": 9963
+      },
+      {
+        "vax_type": "MNQ",
+        "rows": 9888,
+        "distinct_vaers_ids": 9731
+      },
+      {
+        "vax_type": "RSV",
+        "rows": 9736,
+        "distinct_vaers_ids": 9396
+      },
+      {
+        "vax_type": "MMR",
+        "rows": 9687,
+        "distinct_vaers_ids": 9447
+      },
+      {
+        "vax_type": "MMRV",
+        "rows": 8784,
+        "distinct_vaers_ids": 8579
+      },
+      {
+        "vax_type": "PNC20",
+        "rows": 8434,
+        "distinct_vaers_ids": 8277
+      },
+      {
+        "vax_type": "FLUX",
+        "rows": 8214,
+        "distinct_vaers_ids": 8162
+      },
+      {
+        "vax_type": "PPV",
+        "rows": 7493,
+        "distinct_vaers_ids": 7262
+      },
+      {
+        "vax_type": "HIBV",
+        "rows": 6340,
+        "distinct_vaers_ids": 6216
+      },
+      {
+        "vax_type": "DTAPIPV",
+        "rows": 6244,
+        "distinct_vaers_ids": 6172
+      },
+      {
+        "vax_type": "MENB",
+        "rows": 5989,
+        "distinct_vaers_ids": 5815
+      },
+      {
+        "vax_type": "DTAP",
+        "rows": 5332,
+        "distinct_vaers_ids": 5257
+      },
+      {
+        "vax_type": "PNC13",
+        "rows": 5139,
+        "distinct_vaers_ids": 4999
+      },
+      {
+        "vax_type": "RV5",
+        "rows": 4793,
+        "distinct_vaers_ids": 4653
+      },
+      {
+        "vax_type": "FLUC4",
+        "rows": 4682,
+        "distinct_vaers_ids": 4626
+      },
+      {
+        "vax_type": "FLUA4",
+        "rows": 4110,
+        "distinct_vaers_ids": 4052
+      },
+      {
+        "vax_type": "IPV",
+        "rows": 3539,
+        "distinct_vaers_ids": 3509
+      },
+      {
+        "vax_type": "DTAPIPVHIB",
+        "rows": 3405,
+        "distinct_vaers_ids": 3359
+      },
+      {
+        "vax_type": "DTAPHEPBIP",
+        "rows": 2966,
+        "distinct_vaers_ids": 2907
+      },
+      {
+        "vax_type": "TYP",
+        "rows": 2491,
+        "distinct_vaers_ids": 2450
+      },
+      {
+        "vax_type": "FLUR4",
+        "rows": 2464,
+        "distinct_vaers_ids": 2433
+      },
+      {
+        "vax_type": "PNC21",
+        "rows": 2460,
+        "distinct_vaers_ids": 2387
+      },
+      {
+        "vax_type": "DTPPVHBHPB",
+        "rows": 2445,
+        "distinct_vaers_ids": 2182
+      },
+      {
+        "vax_type": "SMALLMNK",
+        "rows": 2373,
+        "distinct_vaers_ids": 2336
+      },
+      {
+        "vax_type": "HEPAB",
+        "rows": 2194,
+        "distinct_vaers_ids": 2063
+      },
+      {
+        "vax_type": "RV1",
+        "rows": 1507,
+        "distinct_vaers_ids": 1462
+      },
+      {
+        "vax_type": "RAB",
+        "rows": 1420,
+        "distinct_vaers_ids": 1316
+      },
+      {
+        "vax_type": "TD",
+        "rows": 1225,
+        "distinct_vaers_ids": 1216
+      },
+      {
+        "vax_type": "PNC15",
+        "rows": 1201,
+        "distinct_vaers_ids": 1106
+      },
+      {
+        "vax_type": "HPV4",
+        "rows": 1015,
+        "distinct_vaers_ids": 968
+      },
+      {
+        "vax_type": "YF",
+        "rows": 921,
+        "distinct_vaers_ids": 907
+      },
+      {
+        "vax_type": "RVX",
+        "rows": 685,
+        "distinct_vaers_ids": 659
+      },
+      {
+        "vax_type": "MEN",
+        "rows": 669,
+        "distinct_vaers_ids": 660
+      },
+      {
+        "vax_type": "ANTH",
+        "rows": 554,
+        "distinct_vaers_ids": 518
+      },
+      {
+        "vax_type": "FLUA3",
+        "rows": 525,
+        "distinct_vaers_ids": 518
+      },
+      {
+        "vax_type": "MNP",
+        "rows": 454,
+        "distinct_vaers_ids": 448
+      },
+      {
+        "vax_type": "FLUN4",
+        "rows": 303,
+        "distinct_vaers_ids": 295
+      },
+      {
+        "vax_type": "FLUC3",
+        "rows": 301,
+        "distinct_vaers_ids": 297
+      },
+      {
+        "vax_type": "PNC",
+        "rows": 259,
+        "distinct_vaers_ids": 253
+      },
+      {
+        "vax_type": "FLUN3",
+        "rows": 197,
+        "distinct_vaers_ids": 194
+      },
+      {
+        "vax_type": "JEV1",
+        "rows": 194,
+        "distinct_vaers_ids": 184
+      },
+      {
+        "vax_type": "TTOX",
+        "rows": 159,
+        "distinct_vaers_ids": 158
+      },
+      {
+        "vax_type": "SMALL",
+        "rows": 147,
+        "distinct_vaers_ids": 144
+      },
+      {
+        "vax_type": "ADEN_4_7",
+        "rows": 122,
+        "distinct_vaers_ids": 121
+      },
+      {
+        "vax_type": "FLUR3",
+        "rows": 105,
+        "distinct_vaers_ids": 104
+      },
+      {
+        "vax_type": "HPVX",
+        "rows": 104,
+        "distinct_vaers_ids": 95
+      },
+      {
+        "vax_type": "CHIK",
+        "rows": 103,
+        "distinct_vaers_ids": 93
+      },
+      {
+        "vax_type": "CHOL",
+        "rows": 97,
+        "distinct_vaers_ids": 97
+      },
+      {
+        "vax_type": "DT",
+        "rows": 86,
+        "distinct_vaers_ids": 83
+      },
+      {
+        "vax_type": "DF",
+        "rows": 70,
+        "distinct_vaers_ids": 70
+      },
+      {
+        "vax_type": "EBZR",
+        "rows": 66,
+        "distinct_vaers_ids": 65
+      },
+      {
+        "vax_type": "DTP",
+        "rows": 53,
+        "distinct_vaers_ids": 52
+      },
+      {
+        "vax_type": "HBHEPB",
+        "rows": 35,
+        "distinct_vaers_ids": 31
+      },
+      {
+        "vax_type": "BCG",
+        "rows": 33,
+        "distinct_vaers_ids": 31
+      },
+      {
+        "vax_type": "FLUX(H1N1)",
+        "rows": 16,
+        "distinct_vaers_ids": 16
+      },
+      {
+        "vax_type": "6VAX-F",
+        "rows": 13,
+        "distinct_vaers_ids": 13
+      },
+      {
+        "vax_type": "TBE",
+        "rows": 12,
+        "distinct_vaers_ids": 12
+      },
+      {
+        "vax_type": "HPV2",
+        "rows": 7,
+        "distinct_vaers_ids": 7
+      },
+      {
+        "vax_type": "DTOX",
+        "rows": 5,
+        "distinct_vaers_ids": 5
+      },
+      {
+        "vax_type": "MEA",
+        "rows": 5,
+        "distinct_vaers_ids": 4
+      },
+      {
+        "vax_type": "JEVX",
+        "rows": 4,
+        "distinct_vaers_ids": 4
+      },
+      {
+        "vax_type": "OPV",
+        "rows": 4,
+        "distinct_vaers_ids": 4
+      },
+      {
+        "vax_type": "PNC10",
+        "rows": 4,
+        "distinct_vaers_ids": 4
+      },
+      {
+        "vax_type": "DTIPV",
+        "rows": 2,
+        "distinct_vaers_ids": 2
+      },
+      {
+        "vax_type": "DTPIHI",
+        "rows": 2,
+        "distinct_vaers_ids": 2
+      },
+      {
+        "vax_type": "FLU(H1N1)",
+        "rows": 2,
+        "distinct_vaers_ids": 2
+      },
+      {
+        "vax_type": "MENHIB",
+        "rows": 2,
+        "distinct_vaers_ids": 2
+      },
+      {
+        "vax_type": "MU",
+        "rows": 2,
+        "distinct_vaers_ids": 2
+      },
+      {
+        "vax_type": "DTAPH",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "DTPHEP",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "H5N1",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "HEPATYP",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "LYME",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "MNQHIB",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "PER",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "RUB",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      },
+      {
+        "vax_type": "TDAPIPV",
+        "rows": 1,
+        "distinct_vaers_ids": 1
+      }
+    ]
+  },
+  "schema_and_join_cardinality": {
+    "file_schemas_2020_2026": {
+      "DATA": {
+        "n_columns": 36,
+        "has_order_column": true,
+        "columns": [
+          "VAERS_ID",
+          "RECVDATE",
+          "STATE",
+          "AGE_YRS",
+          "CAGE_YR",
+          "CAGE_MO",
+          "SEX",
+          "RPT_DATE",
+          "SYMPTOM_TEXT",
+          "DIED",
+          "DATEDIED",
+          "L_THREAT",
+          "ER_VISIT",
+          "HOSPITAL",
+          "HOSPDAYS",
+          "X_STAY",
+          "DISABLE",
+          "RECOVD",
+          "VAX_DATE",
+          "ONSET_DATE",
+          "NUMDAYS",
+          "LAB_DATA",
+          "V_ADMINBY",
+          "V_FUNDBY",
+          "OTHER_MEDS",
+          "CUR_ILL",
+          "HISTORY",
+          "PRIOR_VAX",
+          "SPLTTYPE",
+          "FORM_VERS",
+          "TODAYS_DATE",
+          "BIRTH_DEFECT",
+          "OFC_VISIT",
+          "ER_ED_VISIT",
+          "ALLERGIES",
+          "ORDER"
+        ]
+      },
+      "VAX": {
+        "n_columns": 9,
+        "has_order_column": true,
+        "columns": [
+          "VAERS_ID",
+          "VAX_TYPE",
+          "VAX_MANU",
+          "VAX_LOT",
+          "VAX_DOSE_SERIES",
+          "VAX_ROUTE",
+          "VAX_SITE",
+          "VAX_NAME",
+          "ORDER"
+        ]
+      },
+      "SYMPTOMS": {
+        "n_columns": 12,
+        "has_order_column": true,
+        "columns": [
+          "VAERS_ID",
+          "SYMPTOM1",
+          "SYMPTOMVERSION1",
+          "SYMPTOM2",
+          "SYMPTOMVERSION2",
+          "SYMPTOM3",
+          "SYMPTOMVERSION3",
+          "SYMPTOM4",
+          "SYMPTOMVERSION4",
+          "SYMPTOM5",
+          "SYMPTOMVERSION5",
+          "ORDER"
+        ]
+      }
+    },
+    "join_key_cardinality": {
+      "all_data_rows": 1302639,
+      "all_data_unique_vaers_id_order": 1302639,
+      "all_data_duplicate_vaers_id_order": 0,
+      "covid_data_rows": 1061454,
+      "covid_data_unique_vaers_id_order": 1061454,
+      "covid_data_duplicate_vaers_id_order": 0,
+      "covid_vax_rows": 1124580,
+      "covid_vax_unique_vaers_id_order": 1061093,
+      "covid_symptoms_rows": 1434319,
+      "covid_symptoms_unique_vaers_id_order": 1061447,
+      "covid_vax_pairs_missing_from_data": 0,
+      "covid_data_pairs_missing_from_covid_vax": 361,
+      "covid_data_pairs_missing_from_covid_vax_by_order": {
+        "1": 203,
+        "2": 141,
+        "3": 16,
+        "4": 1
+      },
+      "covid_data_order1_missing_from_covid_vax_with_serious_flag": 56,
+      "covid_symptoms_pairs_missing_from_data": 0,
+      "covid_data_pairs_missing_from_symptoms": 7,
+      "covid_data_pairs_missing_from_symptoms_by_order": {
+        "1": 5,
+        "2": 1,
+        "3": 1
+      },
+      "join_grain_note": "All three annual files (DATA, VAX, SYMPTOMS) carry ORDER across 2020-2026 and (VAERS_ID, ORDER) is 100% unique in DATA (0 duplicates). Zero COVID VAX or SYMPTOMS (VAERS_ID, ORDER) pairs are orphaned from DATA. Report eligibility is defined at the VAERS_ID level (at least one COVID19 or COVID19-2 VAX row on any submission of that ID). Among the 361 eligible DATA (VAERS_ID, ORDER) rows lacking a COVID VAX row at that exact ORDER, the ORDER breakdown is {'1': 203, '2': 141, '3': 16, '4': 1} (including 203 primary ORDER=1 rows, of which 56 carry a serious outcome flag); among the 7 eligible DATA rows lacking a matching SYMPTOMS row at that exact ORDER, the ORDER breakdown is {'1': 5, '2': 1, '3': 1}. Published primary-only counts therefore describe primary headers (ORDER=1) for COVID-eligible VAERS_IDs, while cross-file aggregation operates at the VAERS_ID report-ID level."
+    }
+  },
+  "sequential_three_input_vsafe_tag_comparison": {
+    "1_frozen_v2_covid19_only": {
+      "submission_rows": 1019289,
+      "distinct_vaers_ids": 996393,
+      "literal_splt_rows": 33406,
+      "literal_splt_ids_any_order": 33389,
+      "literal_splt_ids_order1": 32921,
+      "normalized_splt_rows": 33406,
+      "normalized_splt_ids_any_order": 33389,
+      "normalized_splt_ids_order1": 32921,
+      "narrative_only_rows_strict": 985,
+      "narrative_only_ids_strict": 983,
+      "narrative_only_ids_broad_incl_space": 1016
+    },
+    "2_new_snapshot_covid19_only": {
+      "submission_rows": 1020356,
+      "distinct_vaers_ids": 997437,
+      "literal_splt_rows": 33406,
+      "literal_splt_ids_any_order": 33389,
+      "literal_splt_ids_order1": 32921,
+      "normalized_splt_rows": 33406,
+      "normalized_splt_ids_any_order": 33389,
+      "normalized_splt_ids_order1": 32921,
+      "narrative_only_rows_strict": 985,
+      "narrative_only_ids_strict": 983,
+      "narrative_only_ids_broad_incl_space": 1016
+    },
+    "3_new_snapshot_covid19_2_only": {
+      "submission_rows": 42440,
+      "distinct_vaers_ids": 41851,
+      "literal_splt_rows": 7292,
+      "literal_splt_ids_any_order": 7291,
+      "literal_splt_ids_order1": 7272,
+      "normalized_splt_rows": 7292,
+      "normalized_splt_ids_any_order": 7291,
+      "normalized_splt_ids_order1": 7272,
+      "narrative_only_rows_strict": 27,
+      "narrative_only_ids_strict": 27,
+      "narrative_only_ids_broad_incl_space": 27
+    },
+    "3_overlap_covid19_and_covid19_2_vsafe_splt_ids": {
+      "any_order": 28,
+      "order1_only": 15
+    },
+    "3_new_snapshot_covid19_and_covid19_2_union": {
+      "submission_rows": 1061454,
+      "distinct_vaers_ids": 1038298,
+      "literal_splt_rows": 40670,
+      "literal_splt_ids_any_order": 40652,
+      "literal_splt_ids_order1": 40178,
+      "normalized_splt_rows": 40670,
+      "normalized_splt_ids_any_order": 40652,
+      "normalized_splt_ids_order1": 40178,
+      "narrative_only_rows_strict": 1010,
+      "narrative_only_ids_strict": 1008,
+      "narrative_only_ids_broad_incl_space": 1041
+    },
+    "4_unfiltered_all_vaers_2020_2026_vsafe_splt": {
+      "distinct_vaers_ids_order1": 40212,
+      "distinct_vaers_ids_any_order": 40686,
+      "order1_by_file_year": {
+        "2020": 354,
+        "2021": 15359,
+        "2022": 16867,
+        "2023": 7627,
+        "2026": 5
+      },
+      "non_covid_distinct_vaers_ids": 34,
+      "non_covid_vax_type_breakdown": {
+        "UNK": 28,
+        "CHOL": 1,
+        "FLUA3": 1,
+        "DT": 1,
+        "DF": 1,
+        "EBZR": 1,
+        "SMALLMNK": 1
+      }
+    }
+  },
+  "reconciliation_33389_vs_40209": {
+    "historical_v2_covid19_only_any_order_ids": 33389,
+    "openvsafe_reported_domestic_tagged_reports": 40209,
+    "raw_historical_gap": 6820,
+    "measured_change_from_snapshot_update_on_covid19_only": 0,
+    "measured_change_from_adding_covid19_2_product_scope_any_order": 7263,
+    "refreshed_covid19_and_covid19_2_any_order_ids": 40652,
+    "refreshed_covid19_and_covid19_2_order1_ids": 40178,
+    "measured_change_from_any_order_to_order1_on_covid_both": -474,
+    "unfiltered_all_vaers_order1_ids_2020_2026": 40212,
+    "unfiltered_all_vaers_order1_ids_2020_2025": 40207,
+    "residual_vs_40209": {
+      "covid_both_any_order_minus_40209": 443,
+      "covid_both_order1_minus_40209": -31,
+      "all_vaers_order1_2020_2026_minus_40209": 3,
+      "all_vaers_order1_2020_2025_minus_40209": -2
+    },
+    "residual_attribution_status": "UNRESOLVED",
+    "summary": "Measured changes from our pinned inputs: updating the snapshot on COVID19-only moved distinct SPLTTYPE='vsafe' IDs by +0 (33,389 -> 33,389); adding COVID19-2 bivalent reports adds +7,263 net distinct IDs (7,291 COVID19-2 minus 28 overlap -> 40,652 any-order, or 40,178 primary ORDER=1 headers on COVID-eligible IDs). Including all domestic vaccine types on ORDER=1 gives 40,212 IDs through 2026 (40,207 through 2025 plus 5 in 2026). The exact residual versus OpenVSafe's published 40,209 (+443 vs COVID19+COVID19-2 any-order; -31 vs COVID19+COVID19-2 ORDER=1; +3 vs all domestic ORDER=1 through 2026; -2 through 2025) remains UNRESOLVED because OpenVSafe's published FAQ (https://openvsafe.org/faq) does not specify the exact VAERS snapshot date, product filter, and submission-order rule required to attribute the final difference."
+  },
+  "order_primary_vs_union_comparison": {
+    "v2_frozen_control_covid19_only": {
+      "primary_only_definition": "Primary submission headers (ORDER = 1) among COVID-eligible VAERS_IDs (where eligibility requires >=1 COVID19 or COVID19-2 VAX row on any submission of that VAERS_ID).",
+      "total_header_rows": 1019289,
+      "distinct_vaers_ids": 996393,
+      "singleton_ids": 975383,
+      "repeated_ids": 21010,
+      "total_ids_lacking_order1": 76,
+      "repeated_ids_lacking_order1": 18,
+      "singleton_ids_lacking_order1": 58,
+      "ids_with_order1": 996317,
+      "any_serious_order1_only": 116778,
+      "any_serious_union_all_orders": 118276,
+      "any_serious_followup_only_delta": 1498,
+      "any_serious_conflicting_ids": 2403,
+      "any_serious_order1_yes_later_no": 924,
+      "any_serious_order1_no_later_yes": 1476,
+      "died_order1_only": 19417,
+      "died_union_all_orders": 19699,
+      "died_followup_only_delta": 282,
+      "died_conflicting_ids": 303,
+      "died_order1_yes_later_no": 29,
+      "died_order1_no_later_yes": 274,
+      "hosp_order1_only": 88355,
+      "hosp_union_all_orders": 89414,
+      "hosp_followup_only_delta": 1059,
+      "hosp_conflicting_ids": 1713,
+      "hosp_order1_yes_later_no": 663,
+      "hosp_order1_no_later_yes": 1047,
+      "l_threat_order1_only": 15570,
+      "l_threat_union_all_orders": 16358,
+      "l_threat_followup_only_delta": 788,
+      "l_threat_conflicting_ids": 1496,
+      "disable_order1_only": 19453,
+      "disable_union_all_orders": 20276,
+      "disable_followup_only_delta": 823,
+      "disable_conflicting_ids": 1432,
+      "vsafe_splt_order1_only": 32921,
+      "vsafe_splt_union_all_orders": 33389,
+      "vsafe_splt_followup_only_delta": 468,
+      "vsafe_splt_conflicting_ids": 693
+    },
+    "v3_refreshed_covid19_and_covid19_2": {
+      "primary_only_definition": "Primary submission headers (ORDER = 1) among COVID-eligible VAERS_IDs (where eligibility requires >=1 COVID19 or COVID19-2 VAX row on any submission of that VAERS_ID).",
+      "total_header_rows": 1061454,
+      "distinct_vaers_ids": 1038298,
+      "singleton_ids": 1017032,
+      "repeated_ids": 21266,
+      "total_ids_lacking_order1": 77,
+      "repeated_ids_lacking_order1": 18,
+      "singleton_ids_lacking_order1": 59,
+      "ids_with_order1": 1038221,
+      "any_serious_order1_only": 121347,
+      "any_serious_union_all_orders": 122853,
+      "any_serious_followup_only_delta": 1506,
+      "any_serious_conflicting_ids": 2420,
+      "any_serious_order1_yes_later_no": 933,
+      "any_serious_order1_no_later_yes": 1484,
+      "died_order1_only": 19798,
+      "died_union_all_orders": 20084,
+      "died_followup_only_delta": 286,
+      "died_conflicting_ids": 308,
+      "died_order1_yes_later_no": 30,
+      "died_order1_no_later_yes": 278,
+      "hosp_order1_only": 92234,
+      "hosp_union_all_orders": 93300,
+      "hosp_followup_only_delta": 1066,
+      "hosp_conflicting_ids": 1725,
+      "hosp_order1_yes_later_no": 668,
+      "hosp_order1_no_later_yes": 1054,
+      "l_threat_order1_only": 16074,
+      "l_threat_union_all_orders": 16868,
+      "l_threat_followup_only_delta": 794,
+      "l_threat_conflicting_ids": 1508,
+      "disable_order1_only": 19983,
+      "disable_union_all_orders": 20811,
+      "disable_followup_only_delta": 828,
+      "disable_conflicting_ids": 1448,
+      "vsafe_splt_order1_only": 40178,
+      "vsafe_splt_union_all_orders": 40652,
+      "vsafe_splt_followup_only_delta": 474,
+      "vsafe_splt_conflicting_ids": 703
+    }
+  },
+  "lot_concentration_comparison": {
+    "v2_frozen_covid19_only": {
+      "raw_vax_lot": {
+        "min_1_reports": {
+          "n_lots": 37404,
+          "total_reports": 733413,
+          "top_1pct_lot_count": 374,
+          "top_1pct_share_pct": 80.98,
+          "top_5pct_share_pct": 92.26,
+          "top_10pct_share_pct": 94.0,
+          "gini": 0.9325
+        },
+        "min_10_reports": {
+          "n_lots": 2065,
+          "total_reports": 678644,
+          "top_1pct_lot_count": 21,
+          "top_1pct_share_pct": 12.53,
+          "top_5pct_share_pct": 42.95,
+          "top_10pct_share_pct": 67.53,
+          "gini": 0.8049
+        },
+        "min_50_reports": {
+          "n_lots": 745,
+          "total_reports": 651438,
+          "top_1pct_lot_count": 7,
+          "top_1pct_share_pct": 5.37,
+          "top_5pct_share_pct": 20.78,
+          "top_10pct_share_pct": 35.4,
+          "gini": 0.574
+        }
+      },
+      "canonical_vax_lot": {
+        "min_1_reports": {
+          "n_lots": 11787,
+          "total_reports": 674179,
+          "top_1pct_lot_count": 118,
+          "top_1pct_share_pct": 48.59,
+          "top_5pct_share_pct": 95.86,
+          "top_10pct_share_pct": 97.34,
+          "gini": 0.9525,
+          "total_deaths": 16733,
+          "top_1pct_deaths_share_pct": 58.94
+        },
+        "min_10_reports": {
+          "n_lots": 1011,
+          "total_reports": 654834,
+          "top_1pct_lot_count": 10,
+          "top_1pct_share_pct": 7.25,
+          "top_5pct_share_pct": 27.38,
+          "top_10pct_share_pct": 44.99,
+          "gini": 0.6939,
+          "total_deaths": 16429,
+          "top_1pct_deaths_share_pct": 6.82
+        },
+        "min_50_reports": {
+          "n_lots": 611,
+          "total_reports": 647479,
+          "top_1pct_lot_count": 6,
+          "top_1pct_share_pct": 4.84,
+          "top_5pct_share_pct": 18.53,
+          "top_10pct_share_pct": 31.76,
+          "gini": 0.516,
+          "total_deaths": 16298,
+          "top_1pct_deaths_share_pct": 2.96
+        }
+      },
+      "three_step_lot_cleaning_decomposition_ge1": {
+        "steps": [
+          {
+            "step": "1_raw_usable_lot_strings",
+            "n_lots": 37404,
+            "report_lot_pairs": 733413,
+            "top_1pct_lot_count": 374,
+            "top_1pct_share_pct": 80.98
+          },
+          {
+            "step": "2_raw_spellings_restricted_to_canonical_set",
+            "n_lots": 18233,
+            "report_lot_pairs": 674548,
+            "top_1pct_lot_count": 182,
+            "top_1pct_share_pct": 62.82
+          },
+          {
+            "step": "3_canonical_spellings_consolidated_same_set",
+            "n_lots": 11787,
+            "report_lot_pairs": 674179,
+            "top_1pct_lot_count": 118,
+            "top_1pct_share_pct": 48.59
+          }
+        ],
+        "delta_exclusion_pp": -18.16,
+        "delta_spelling_consolidation_pp": -14.23
+      }
+    },
+    "v3_refreshed_full_2020_2026_covid19_and_covid19_2": {
+      "raw_vax_lot": {
+        "min_1_reports": {
+          "n_lots": 38976,
+          "total_reports": 769670,
+          "top_1pct_lot_count": 390,
+          "top_1pct_share_pct": 79.75,
+          "top_5pct_share_pct": 92.34,
+          "top_10pct_share_pct": 94.06,
+          "gini": 0.9327
+        },
+        "min_10_reports": {
+          "n_lots": 2147,
+          "total_reports": 712778,
+          "top_1pct_lot_count": 21,
+          "top_1pct_share_pct": 11.93,
+          "top_5pct_share_pct": 42.06,
+          "top_10pct_share_pct": 66.4,
+          "gini": 0.798
+        },
+        "min_50_reports": {
+          "n_lots": 827,
+          "total_reports": 685636,
+          "top_1pct_lot_count": 8,
+          "top_1pct_share_pct": 5.68,
+          "top_5pct_share_pct": 21.43,
+          "top_10pct_share_pct": 36.55,
+          "gini": 0.58
+        }
+      },
+      "canonical_vax_lot": {
+        "min_1_reports": {
+          "n_lots": 12393,
+          "total_reports": 707471,
+          "top_1pct_lot_count": 124,
+          "top_1pct_share_pct": 47.97,
+          "top_5pct_share_pct": 95.62,
+          "top_10pct_share_pct": 97.36,
+          "gini": 0.9518,
+          "total_deaths": 17056,
+          "top_1pct_deaths_share_pct": 58.99
+        },
+        "min_10_reports": {
+          "n_lots": 1053,
+          "total_reports": 687233,
+          "top_1pct_lot_count": 11,
+          "top_1pct_share_pct": 7.48,
+          "top_5pct_share_pct": 26.89,
+          "top_10pct_share_pct": 44.1,
+          "gini": 0.6817,
+          "total_deaths": 16744,
+          "top_1pct_deaths_share_pct": 7.41
+        },
+        "min_50_reports": {
+          "n_lots": 676,
+          "total_reports": 680559,
+          "top_1pct_lot_count": 7,
+          "top_1pct_share_pct": 5.23,
+          "top_5pct_share_pct": 19.02,
+          "top_10pct_share_pct": 32.74,
+          "gini": 0.5229,
+          "total_deaths": 16619,
+          "top_1pct_deaths_share_pct": 3.56
+        }
+      },
+      "three_step_lot_cleaning_decomposition_ge1": {
+        "steps": [
+          {
+            "step": "1_raw_usable_lot_strings",
+            "n_lots": 38976,
+            "report_lot_pairs": 769670,
+            "top_1pct_lot_count": 390,
+            "top_1pct_share_pct": 79.75
+          },
+          {
+            "step": "2_raw_spellings_restricted_to_canonical_set",
+            "n_lots": 19006,
+            "report_lot_pairs": 707848,
+            "top_1pct_lot_count": 190,
+            "top_1pct_share_pct": 61.83
+          },
+          {
+            "step": "3_canonical_spellings_consolidated_same_set",
+            "n_lots": 12393,
+            "report_lot_pairs": 707471,
+            "top_1pct_lot_count": 124,
+            "top_1pct_share_pct": 47.97
+          }
+        ],
+        "delta_exclusion_pp": -17.92,
+        "delta_spelling_consolidation_pp": -13.86
+      }
+    },
+    "v3_refreshed_shipment_aligned_pfizer_moderna_through_2022_10_13": {
+      "raw_vax_lot": {
+        "min_1_reports": {
+          "n_lots": 33354,
+          "total_reports": 664162,
+          "top_1pct_lot_count": 334,
+          "top_1pct_share_pct": 82.65,
+          "top_5pct_share_pct": 92.71,
+          "top_10pct_share_pct": 94.18,
+          "gini": 0.9346
+        },
+        "min_10_reports": {
+          "n_lots": 1545,
+          "total_reports": 614616,
+          "top_1pct_lot_count": 15,
+          "top_1pct_share_pct": 10.48,
+          "top_5pct_share_pct": 38.15,
+          "top_10pct_share_pct": 61.04,
+          "gini": 0.7902
+        },
+        "min_50_reports": {
+          "n_lots": 581,
+          "total_reports": 596472,
+          "top_1pct_lot_count": 6,
+          "top_1pct_share_pct": 5.14,
+          "top_5pct_share_pct": 18.49,
+          "top_10pct_share_pct": 31.96,
+          "gini": 0.5233
+        }
+      },
+      "canonical_vax_lot": {
+        "min_1_reports": {
+          "n_lots": 10645,
+          "total_reports": 617625,
+          "top_1pct_lot_count": 106,
+          "top_1pct_share_pct": 48.69,
+          "top_5pct_share_pct": 96.63,
+          "top_10pct_share_pct": 97.48,
+          "gini": 0.9539,
+          "total_deaths": 15363,
+          "top_1pct_deaths_share_pct": 59.1
+        },
+        "min_10_reports": {
+          "n_lots": 753,
+          "total_reports": 599651,
+          "top_1pct_lot_count": 8,
+          "top_1pct_share_pct": 6.56,
+          "top_5pct_share_pct": 23.49,
+          "top_10pct_share_pct": 39.45,
+          "gini": 0.6442,
+          "total_deaths": 15092,
+          "top_1pct_deaths_share_pct": 4.13
+        },
+        "min_50_reports": {
+          "n_lots": 474,
+          "total_reports": 595214,
+          "top_1pct_lot_count": 5,
+          "top_1pct_share_pct": 4.51,
+          "top_5pct_share_pct": 16.2,
+          "top_10pct_share_pct": 28.04,
+          "gini": 0.4489,
+          "total_deaths": 15015,
+          "top_1pct_deaths_share_pct": 3.02
+        }
+      },
+      "three_step_lot_cleaning_decomposition_ge1": {
+        "steps": [
+          {
+            "step": "1_raw_usable_lot_strings",
+            "n_lots": 33354,
+            "report_lot_pairs": 664162,
+            "top_1pct_lot_count": 334,
+            "top_1pct_share_pct": 82.65
+          },
+          {
+            "step": "2_raw_spellings_restricted_to_canonical_set",
+            "n_lots": 16688,
+            "report_lot_pairs": 617982,
+            "top_1pct_lot_count": 167,
+            "top_1pct_share_pct": 63.77
+          },
+          {
+            "step": "3_canonical_spellings_consolidated_same_set",
+            "n_lots": 10645,
+            "report_lot_pairs": 617625,
+            "top_1pct_lot_count": 106,
+            "top_1pct_share_pct": 48.69
+          }
+        ],
+        "delta_exclusion_pp": -18.88,
+        "delta_spelling_consolidation_pp": -15.08
+      }
+    }
+  },
+  "moderna_foia_cohort_decomposition": {
+    "v3_minus_v2_all_319_moderna_foia_lots": {
+      "n_lots": 319,
+      "delta_report_lot_pairs": 7083,
+      "delta_serious_pairs": 789,
+      "delta_death_pairs": 58
+    },
+    "v3_minus_v2_305_large_moderna_headline_lots_ge_50k": {
+      "n_lots": 305,
+      "delta_report_lot_pairs": 6918,
+      "delta_serious_pairs": 764,
+      "delta_death_pairs": 57
+    },
+    "v3_minus_v2_all_moderna_lots_first_shipped_sep_oct_2022": {
+      "n_lots": 27,
+      "delta_report_lot_pairs": 5882,
+      "delta_serious_pairs": 664,
+      "delta_death_pairs": 50
+    },
+    "v3_minus_v2_305_cohort_lots_first_shipped_sep_oct_2022": {
+      "n_lots": 25,
+      "delta_report_lot_pairs": 5725,
+      "delta_serious_pairs": 640,
+      "delta_death_pairs": 49
+    },
+    "fixed_v3_snapshot_adding_covid19_2_on_305_headline_lots": {
+      "n_lots": 305,
+      "delta_report_lot_pairs": 6907,
+      "delta_serious_pairs": 759,
+      "delta_death_pairs": 57
+    },
+    "implied_snapshot_update_effect_on_305_headline_lots": {
+      "n_lots": 305,
+      "delta_report_lot_pairs": 11,
+      "delta_serious_pairs": 5,
+      "delta_death_pairs": 0
+    }
+  },
+  "old_to_new_bridge_comparison": {
+    "v2_frozen_covid19_only": {
+      "bridge_a": {
+        "total_linked_pairs": 19702,
+        "tiers": {
+          "age_missing_in_vsafe": 3036,
+          "exact_0yr": 10487,
+          "within_1yr": 6179
+        },
+        "linked_people_with_canon_lot": 15939,
+        "distinct_canon_lots": 1333,
+        "naive_matcher_collision_audit": {
+          "unique_matches_under_5yr_band_and_state_tiebreak_only": 17016,
+          "state_mismatches_in_unique_matches": 2280,
+          "state_mismatch_pct": 13.4,
+          "unique_matches_with_exact_age_at_vx": 15004,
+          "exact_age_mismatches_ge_2yrs": 896,
+          "exact_age_mismatch_pct": 5.97,
+          "multi_candidate_ambiguous_rows": 23424
+        },
+        "followup_cohort_n": 13003,
+        "all_exact_age_impact": {
+          "raw_r": 0.0577,
+          "raw_p": 0.0,
+          "adj_r": -0.001,
+          "adj_p": 0.9158
+        },
+        "all_exact_age_care": {
+          "raw_r": 0.0361,
+          "raw_p": 0.000119,
+          "adj_r": -0.002,
+          "adj_p": 0.834
+        },
+        "all_exact_age_n": 11355,
+        "strict_0yr_impact": {
+          "raw_r": 0.0263,
+          "raw_p": 0.021176,
+          "adj_r": -0.0073,
+          "adj_p": 0.5213
+        },
+        "strict_0yr_care": {
+          "raw_r": 0.017,
+          "raw_p": 0.13688,
+          "adj_r": -0.0021,
+          "adj_p": 0.8524
+        },
+        "strict_0yr_n": 7657
+      },
+      "bridge_b": {
+        "Pfizer-BioNTech": {
+          "n_state_week_cells": 1109,
+          "total_vsafe_dose1_people_in_cells": 3439628,
+          "raw_spearman_er_plus": {
+            "rho": -0.2929,
+            "p": 0.0
+          },
+          "raw_spearman_hosp": {
+            "rho": 0.1473,
+            "p": 1e-06
+          },
+          "two_way_fe_state_and_week_adjusted_er_plus": {
+            "r": 0.0041,
+            "p": 0.891848
+          },
+          "two_way_fe_state_and_week_adjusted_hosp": {
+            "r": -0.0336,
+            "p": 0.264152
+          }
+        },
+        "Moderna": {
+          "n_state_week_cells": 968,
+          "total_vsafe_dose1_people_in_cells": 3271649,
+          "raw_spearman_er_plus": {
+            "rho": -0.1639,
+            "p": 0.0
+          },
+          "raw_spearman_hosp": {
+            "rho": 0.0661,
+            "p": 0.039756
+          },
+          "two_way_fe_state_and_week_adjusted_er_plus": {
+            "r": 0.0161,
+            "p": 0.615839
+          },
+          "two_way_fe_state_and_week_adjusted_hosp": {
+            "r": -0.0283,
+            "p": 0.37994
+          }
+        }
+      },
+      "bridge_c_denominators": {
+        "PFIZER\\BIONTECH": {
+          "n_lots_ge_50k_doses": 152,
+          "total_doses_ge_50k": 410208020,
+          "overall_reports_per_100k": 70.37,
+          "overall_serious_per_100k": 12.19,
+          "overall_deaths_per_100k": 1.84,
+          "dispersion_before_vs_after_adjustment": {
+            "reports_per_100k": {
+              "r2_explained_by_age_sex_month": 0.9055,
+              "raw_p90_to_p10_ratio": 7.15,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 1.65
+            },
+            "serious_per_100k": {
+              "r2_explained_by_age_sex_month": 0.9459,
+              "raw_p90_to_p10_ratio": 9.75,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 1.88
+            },
+            "deaths_per_100k": {
+              "r2_explained_by_age_sex_month": 0.9395,
+              "raw_p90_to_p10_ratio": 33.03,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 2.4
+            }
+          }
+        },
+        "MODERNA": {
+          "n_lots_ge_50k_doses": 305,
+          "total_doses_ge_50k": 304910090,
+          "overall_reports_per_100k": 96.08,
+          "overall_serious_per_100k": 12.59,
+          "overall_deaths_per_100k": 2.46,
+          "dispersion_before_vs_after_adjustment": {
+            "reports_per_100k": {
+              "r2_explained_by_age_sex_month": 0.8858,
+              "raw_p90_to_p10_ratio": 13.38,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 2.24
+            },
+            "serious_per_100k": {
+              "r2_explained_by_age_sex_month": 0.9128,
+              "raw_p90_to_p10_ratio": 34.55,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 2.35
+            },
+            "deaths_per_100k": {
+              "r2_explained_by_age_sex_month": 0.8726,
+              "raw_p90_to_p10_ratio": 132.88,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 3.79
+            }
+          }
+        }
+      },
+      "bridge_c_manufacturer_matched_sensitivity": null,
+      "bridge_c_moderna_zip3_week": {
+        "n_zip3_week_cells": 10637,
+        "total_vsafe_people": 3128311,
+        "raw_spearman_er": {
+          "rho": 0.0276,
+          "p": 0.004484
+        },
+        "raw_spearman_hosp": {
+          "rho": 0.0351,
+          "p": 0.000291
+        },
+        "zip3_plus_week_fe_er": {
+          "r": -0.0112,
+          "p": 0.249807
+        },
+        "zip3_plus_week_fe_hosp": {
+          "r": -0.0162,
+          "p": 0.095155
+        }
+      },
+      "vaers_aesi_clustering": {
+        "myo_pericarditis": {
+          "n_lots_tested_exp_ge_1_5": 337,
+          "total_obs_cases": 2989,
+          "chi2_overdispersion_ratio": 1.361,
+          "global_homogeneity_p": 1.156e-05,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "pulmonary_embolism": {
+          "n_lots_tested_exp_ge_1_5": 347,
+          "total_obs_cases": 2996,
+          "chi2_overdispersion_ratio": 1.466,
+          "global_homogeneity_p": 3.425e-08,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "deep_vein_thrombosis": {
+          "n_lots_tested_exp_ge_1_5": 306,
+          "total_obs_cases": 1817,
+          "chi2_overdispersion_ratio": 1.435,
+          "global_homogeneity_p": 8.964e-07,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "stroke_tia": {
+          "n_lots_tested_exp_ge_1_5": 369,
+          "total_obs_cases": 4068,
+          "chi2_overdispersion_ratio": 1.406,
+          "global_homogeneity_p": 4.348e-07,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "guillain_barre": {
+          "n_lots_tested_exp_ge_1_5": 149,
+          "total_obs_cases": 317,
+          "chi2_overdispersion_ratio": 1.026,
+          "global_homogeneity_p": 0.3964,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "bells_palsy": {
+          "n_lots_tested_exp_ge_1_5": 338,
+          "total_obs_cases": 3630,
+          "chi2_overdispersion_ratio": 1.192,
+          "global_homogeneity_p": 0.008672,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "tinnitus": {
+          "n_lots_tested_exp_ge_1_5": 385,
+          "total_obs_cases": 10141,
+          "chi2_overdispersion_ratio": 1.894,
+          "global_homogeneity_p": 1.608e-23,
+          "n_bonferroni_outliers_p01_smr2": 1
+        },
+        "anaphylaxis": {
+          "n_lots_tested_exp_ge_1_5": 264,
+          "total_obs_cases": 1599,
+          "chi2_overdispersion_ratio": 1.187,
+          "global_homogeneity_p": 0.01997,
+          "n_bonferroni_outliers_p01_smr2": 0
+        }
+      }
+    },
+    "v3_refreshed_covid19_and_covid19_2": {
+      "bridge_a": {
+        "total_linked_pairs": 19716,
+        "tiers": {
+          "age_missing_in_vsafe": 3036,
+          "exact_0yr": 10493,
+          "within_1yr": 6187
+        },
+        "linked_people_with_canon_lot": 15951,
+        "distinct_canon_lots": 1333,
+        "naive_matcher_collision_audit": {
+          "unique_matches_under_5yr_band_and_state_tiebreak_only": 17040,
+          "state_mismatches_in_unique_matches": 2289,
+          "state_mismatch_pct": 13.43,
+          "unique_matches_with_exact_age_at_vx": 15028,
+          "exact_age_mismatches_ge_2yrs": 901,
+          "exact_age_mismatch_pct": 6.0,
+          "multi_candidate_ambiguous_rows": 23424
+        },
+        "followup_cohort_n": 13015,
+        "all_exact_age_impact": {
+          "raw_r": 0.0571,
+          "raw_p": 1.0785623774261631e-09,
+          "adj_r": -0.0005371567078329487,
+          "adj_p": 0.9543816546057134,
+          "df": 11342,
+          "rank": 24,
+          "beta": -0.00488764228816425,
+          "n_clusters": 434,
+          "cluster_se": 0.08790625135414346,
+          "cluster_p": 0.9556856143983314
+        },
+        "all_exact_age_care": {
+          "raw_r": 0.0356,
+          "raw_p": 0.00014540643596575362,
+          "adj_r": -0.0017643387610330491,
+          "adj_p": 0.8509581691766118,
+          "df": 11342,
+          "rank": 24,
+          "beta": -0.018186744612488457,
+          "n_clusters": 434,
+          "cluster_se": 0.09757744653675808,
+          "cluster_p": 0.8522319732052552
+        },
+        "all_exact_age_n": 11367,
+        "strict_0yr_impact": {
+          "raw_r": 0.0264,
+          "raw_p": 0.020971909194778836,
+          "adj_r": -0.006660907372643864,
+          "adj_p": 0.5604846780964746,
+          "df": 7638,
+          "rank": 23,
+          "beta": -0.059065172422506994,
+          "n_clusters": 404,
+          "cluster_se": 0.11823228996277976,
+          "cluster_p": 0.6176513044632632
+        },
+        "strict_0yr_care": {
+          "raw_r": 0.0169,
+          "raw_p": 0.13986485069097565,
+          "adj_r": -0.001830823134893723,
+          "adj_p": 0.8728803820432491,
+          "df": 7638,
+          "rank": 23,
+          "beta": -0.019639830948063777,
+          "n_clusters": 404,
+          "cluster_se": 0.1323012059034438,
+          "cluster_p": 0.8820635807094082
+        },
+        "strict_0yr_n": 7662
+      },
+      "bridge_b": {
+        "Pfizer-BioNTech": {
+          "n_state_week_cells": 1109,
+          "total_vsafe_dose1_people_in_cells": 3439628,
+          "raw_spearman_er_plus": {
+            "rho": -0.2926,
+            "p": 0.0
+          },
+          "raw_spearman_hosp": {
+            "rho": 0.147,
+            "p": 1e-06
+          },
+          "two_way_fe_state_and_week_adjusted_er_plus": {
+            "r": 0.016177572276580048,
+            "p": 0.6061596433102744,
+            "df": 1016,
+            "rank": 92,
+            "beta": 0.0016429571893858714,
+            "n_clusters": 51,
+            "cluster_se": 0.002793487612603852,
+            "cluster_p": 0.5590867514002046
+          },
+          "two_way_fe_state_and_week_adjusted_hosp": {
+            "r": -0.011015280511831286,
+            "p": 0.7255631174946403,
+            "df": 1016,
+            "rank": 92,
+            "beta": -0.0004268847230436837,
+            "n_clusters": 51,
+            "cluster_se": 0.0010856167316463958,
+            "cluster_p": 0.6958296825681562
+          }
+        },
+        "Moderna": {
+          "n_state_week_cells": 968,
+          "total_vsafe_dose1_people_in_cells": 3271649,
+          "raw_spearman_er_plus": {
+            "rho": -0.164,
+            "p": 0.0
+          },
+          "raw_spearman_hosp": {
+            "rho": 0.0665,
+            "p": 0.03872
+          },
+          "two_way_fe_state_and_week_adjusted_er_plus": {
+            "r": 0.017124294649928033,
+            "p": 0.611738939332649,
+            "df": 879,
+            "rank": 88,
+            "beta": 0.0026574750850959887,
+            "n_clusters": 52,
+            "cluster_se": 0.004706907320552953,
+            "cluster_p": 0.5748273004169537
+          },
+          "two_way_fe_state_and_week_adjusted_hosp": {
+            "r": 0.0005383596814021021,
+            "p": 0.9872689240501393,
+            "df": 879,
+            "rank": 88,
+            "beta": 3.668517142960657e-05,
+            "n_clusters": 52,
+            "cluster_se": 0.0019231079642456914,
+            "cluster_p": 0.9848549282705759
+          }
+        }
+      },
+      "bridge_c_denominators": {
+        "PFIZER\\BIONTECH": {
+          "n_lots_ge_50k_doses": 152,
+          "total_doses_ge_50k": 410208020,
+          "overall_reports_per_100k": 70.42,
+          "overall_serious_per_100k": 12.22,
+          "overall_deaths_per_100k": 1.84,
+          "dispersion_before_vs_after_adjustment": {
+            "reports_per_100k": {
+              "log_rate_offset_per_100k": 0.5,
+              "r2_explained_by_age_sex_month": 0.9055,
+              "adjusted_r2": 0.8911,
+              "raw_p90_to_p10_ratio": 7.14,
+              "raw_p90_to_p10_ratio_unshifted": 7.26,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 1.65
+            },
+            "serious_per_100k": {
+              "log_rate_offset_per_100k": 0.1,
+              "r2_explained_by_age_sex_month": 0.9461,
+              "adjusted_r2": 0.9379,
+              "raw_p90_to_p10_ratio": 9.76,
+              "raw_p90_to_p10_ratio_unshifted": 9.99,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 1.84
+            },
+            "deaths_per_100k": {
+              "log_rate_offset_per_100k": 0.05,
+              "r2_explained_by_age_sex_month": 0.939,
+              "adjusted_r2": 0.9297,
+              "raw_p90_to_p10_ratio": 33.03,
+              "raw_p90_to_p10_ratio_unshifted": 40.08,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 2.44
+            }
+          }
+        },
+        "MODERNA": {
+          "n_lots_ge_50k_doses": 305,
+          "total_doses_ge_50k": 304910090,
+          "overall_reports_per_100k": 98.35,
+          "overall_serious_per_100k": 12.84,
+          "overall_deaths_per_100k": 2.48,
+          "dispersion_before_vs_after_adjustment": {
+            "reports_per_100k": {
+              "log_rate_offset_per_100k": 0.5,
+              "r2_explained_by_age_sex_month": 0.8483,
+              "adjusted_r2": 0.8336,
+              "raw_p90_to_p10_ratio": 8.52,
+              "raw_p90_to_p10_ratio_unshifted": 8.67,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 2.24
+            },
+            "serious_per_100k": {
+              "log_rate_offset_per_100k": 0.1,
+              "r2_explained_by_age_sex_month": 0.8298,
+              "adjusted_r2": 0.8132,
+              "raw_p90_to_p10_ratio": 13.26,
+              "raw_p90_to_p10_ratio_unshifted": 13.81,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 2.58
+            },
+            "deaths_per_100k": {
+              "log_rate_offset_per_100k": 0.05,
+              "r2_explained_by_age_sex_month": 0.8327,
+              "adjusted_r2": 0.8164,
+              "raw_p90_to_p10_ratio": 35.21,
+              "raw_p90_to_p10_ratio_unshifted": 47.55,
+              "age_sex_month_adjusted_p90_to_p10_ratio": 4.37
+            }
+          }
+        }
+      },
+      "bridge_c_manufacturer_matched_sensitivity": {
+        "manufacturer_mismatch_audit_ge_50k_lots": {
+          "PFIZER\\BIONTECH": {
+            "non_matching_mfr_pairs": 0,
+            "lots_affected": 0,
+            "all_janssen_pairs": 0,
+            "all_janssen_lots": 0,
+            "all_janssen_serious_pairs": 0,
+            "all_janssen_death_pairs": 0
+          },
+          "MODERNA": {
+            "non_matching_mfr_pairs": 213,
+            "lots_affected": 111,
+            "all_janssen_pairs": 213,
+            "all_janssen_lots": 111,
+            "all_janssen_serious_pairs": 39,
+            "all_janssen_death_pairs": 6
+          }
+        },
+        "by_manufacturer": {
+          "PFIZER\\BIONTECH": {
+            "n_lots_ge_50k_doses": 152,
+            "total_doses_ge_50k": 410208020,
+            "overall_reports_per_100k": 70.42,
+            "overall_serious_per_100k": 12.22,
+            "overall_deaths_per_100k": 1.84,
+            "dispersion_before_vs_after_adjustment": {
+              "reports_per_100k": {
+                "log_rate_offset_per_100k": 0.5,
+                "r2_explained_by_age_sex_month": 0.9055,
+                "adjusted_r2": 0.8911,
+                "raw_p90_to_p10_ratio": 7.14,
+                "raw_p90_to_p10_ratio_unshifted": 7.26,
+                "age_sex_month_adjusted_p90_to_p10_ratio": 1.65
+              },
+              "serious_per_100k": {
+                "log_rate_offset_per_100k": 0.1,
+                "r2_explained_by_age_sex_month": 0.9461,
+                "adjusted_r2": 0.9379,
+                "raw_p90_to_p10_ratio": 9.76,
+                "raw_p90_to_p10_ratio_unshifted": 9.99,
+                "age_sex_month_adjusted_p90_to_p10_ratio": 1.84
+              },
+              "deaths_per_100k": {
+                "log_rate_offset_per_100k": 0.05,
+                "r2_explained_by_age_sex_month": 0.939,
+                "adjusted_r2": 0.9297,
+                "raw_p90_to_p10_ratio": 33.03,
+                "raw_p90_to_p10_ratio_unshifted": 40.08,
+                "age_sex_month_adjusted_p90_to_p10_ratio": 2.44
+              }
+            }
+          },
+          "MODERNA": {
+            "n_lots_ge_50k_doses": 305,
+            "total_doses_ge_50k": 304910090,
+            "overall_reports_per_100k": 98.28,
+            "overall_serious_per_100k": 12.83,
+            "overall_deaths_per_100k": 2.48,
+            "dispersion_before_vs_after_adjustment": {
+              "reports_per_100k": {
+                "log_rate_offset_per_100k": 0.5,
+                "r2_explained_by_age_sex_month": 0.848,
+                "adjusted_r2": 0.8332,
+                "raw_p90_to_p10_ratio": 8.52,
+                "raw_p90_to_p10_ratio_unshifted": 8.67,
+                "age_sex_month_adjusted_p90_to_p10_ratio": 2.24
+              },
+              "serious_per_100k": {
+                "log_rate_offset_per_100k": 0.1,
+                "r2_explained_by_age_sex_month": 0.8299,
+                "adjusted_r2": 0.8133,
+                "raw_p90_to_p10_ratio": 13.24,
+                "raw_p90_to_p10_ratio_unshifted": 13.78,
+                "age_sex_month_adjusted_p90_to_p10_ratio": 2.57
+              },
+              "deaths_per_100k": {
+                "log_rate_offset_per_100k": 0.05,
+                "r2_explained_by_age_sex_month": 0.8333,
+                "adjusted_r2": 0.8171,
+                "raw_p90_to_p10_ratio": 35.21,
+                "raw_p90_to_p10_ratio_unshifted": 47.55,
+                "age_sex_month_adjusted_p90_to_p10_ratio": 4.36
+              }
+            }
+          }
+        }
+      },
+      "bridge_c_moderna_zip3_week": {
+        "n_zip3_week_cells": 10637,
+        "total_vsafe_people": 3128311,
+        "raw_spearman_er": {
+          "rho": 0.0275,
+          "p": 0.004611
+        },
+        "raw_spearman_hosp": {
+          "rho": 0.0351,
+          "p": 0.000293
+        },
+        "zip3_plus_week_fe_er": {
+          "r": -0.009152184705121587,
+          "p": 0.3650742722036908,
+          "df": 9794,
+          "rank": 842,
+          "beta": -7.460808494600122e-06,
+          "n_clusters": 814,
+          "cluster_se": 8.893565290447974e-06,
+          "cluster_p": 0.40177223171113097
+        },
+        "zip3_plus_week_fe_hosp": {
+          "r": -0.01942105280917685,
+          "p": 0.05458943853321891,
+          "df": 9794,
+          "rank": 842,
+          "beta": -6.8199015520048715e-06,
+          "n_clusters": 814,
+          "cluster_se": 3.4902471110138646e-06,
+          "cluster_p": 0.05104514630989669
+        }
+      },
+      "vaers_aesi_clustering": {
+        "myo_pericarditis": {
+          "n_lots_tested_exp_ge_1_5": 337,
+          "total_obs_cases": 2989,
+          "chi2_overdispersion_ratio": 1.36,
+          "global_homogeneity_p": 1.205e-05,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "pulmonary_embolism": {
+          "n_lots_tested_exp_ge_1_5": 347,
+          "total_obs_cases": 2997,
+          "chi2_overdispersion_ratio": 1.464,
+          "global_homogeneity_p": 3.67e-08,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "deep_vein_thrombosis": {
+          "n_lots_tested_exp_ge_1_5": 306,
+          "total_obs_cases": 1819,
+          "chi2_overdispersion_ratio": 1.443,
+          "global_homogeneity_p": 6.241e-07,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "stroke_tia": {
+          "n_lots_tested_exp_ge_1_5": 369,
+          "total_obs_cases": 4075,
+          "chi2_overdispersion_ratio": 1.393,
+          "global_homogeneity_p": 8.436e-07,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "guillain_barre": {
+          "n_lots_tested_exp_ge_1_5": 149,
+          "total_obs_cases": 317,
+          "chi2_overdispersion_ratio": 1.026,
+          "global_homogeneity_p": 0.3964,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "bells_palsy": {
+          "n_lots_tested_exp_ge_1_5": 339,
+          "total_obs_cases": 3635,
+          "chi2_overdispersion_ratio": 1.193,
+          "global_homogeneity_p": 0.008561,
+          "n_bonferroni_outliers_p01_smr2": 0
+        },
+        "tinnitus": {
+          "n_lots_tested_exp_ge_1_5": 386,
+          "total_obs_cases": 10165,
+          "chi2_overdispersion_ratio": 1.897,
+          "global_homogeneity_p": 1.114e-23,
+          "n_bonferroni_outliers_p01_smr2": 1
+        },
+        "anaphylaxis": {
+          "n_lots_tested_exp_ge_1_5": 264,
+          "total_obs_cases": 1599,
+          "chi2_overdispersion_ratio": 1.187,
+          "global_homogeneity_p": 0.01996,
+          "n_bonferroni_outliers_p01_smr2": 0
+        }
+      }
+    }
+  }
+}

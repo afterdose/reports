@@ -1,0 +1,630 @@
+{
+  "generated_at": "2026-12-30T13:43:36Z",
+  "call_center_and_exact_age": {
+    "rows_with_exact_integer_age": 1907685,
+    "distinct_registrants_with_exact_integer_age": 795381,
+    "exact_age_range": [
+      0,
+      108
+    ],
+    "exact_age_source_note": "Union of FOIA call-center tables 23-00926 (call_center_reports) and 23-00925 (call_center_gdit) contains digit-only integer AGE_AT_VX (0-108) across 1,907,685 rows (795,381 distinct registrants).",
+    "gdit_total_cases": 1605019,
+    "gdit_distinct_people": 1127849,
+    "gdit_blank_all_report_outcomes_cases": 1092087,
+    "gdit_blank_all_report_outcomes_pct": 68.04,
+    "gdit_completed_vaers_by_phone_cases": 50670,
+    "gdit_completed_vaers_by_phone_people": 35292,
+    "gdit_completed_vaers_by_phone_pct": 3.16,
+    "gdit_referred_online_cases": 109535,
+    "gdit_already_self_reported_cases": 17053,
+    "gdit_dismissed_not_applicable_cases": 261296,
+    "gdit_declined_vaers_cases": 67913,
+    "cdc_foia_shifted_rows_23_00925": 4,
+    "cdc_foia_malformed_zip_rows_23_00926": 32
+  },
+  "meddra_deactivations_and_aesi_overlap": {
+    "release_totals": [
+      {
+        "release": "2021-09",
+        "total_codes": 8815237,
+        "active_codes": 8658674,
+        "inactive_codes": 156563,
+        "active_people": 2720431,
+        "inactive_people": 120173
+      },
+      {
+        "release": "2023-04",
+        "total_codes": 8037844,
+        "active_codes": 7956497,
+        "inactive_codes": 81347,
+        "active_people": 2576202,
+        "inactive_people": 66233
+      },
+      {
+        "release": "2024-11",
+        "total_codes": 14134779,
+        "active_codes": 13911745,
+        "inactive_codes": 223034,
+        "active_people": 3532230,
+        "inactive_people": 169889
+      }
+    ],
+    "top_deactivated_pts_202411": [
+      {
+        "pt_name": "Unevaluable event",
+        "active_people": 193572,
+        "net_lost_people": 20527,
+        "pct_deactivated": 9.59
+      },
+      {
+        "pt_name": "Pain in extremity",
+        "active_people": 191521,
+        "net_lost_people": 2292,
+        "pct_deactivated": 1.18
+      },
+      {
+        "pt_name": "Injection site pain",
+        "active_people": 152273,
+        "net_lost_people": 2008,
+        "pct_deactivated": 1.3
+      },
+      {
+        "pt_name": "Pain",
+        "active_people": 280434,
+        "net_lost_people": 1817,
+        "pct_deactivated": 0.64
+      },
+      {
+        "pt_name": "Feeling abnormal",
+        "active_people": 64597,
+        "net_lost_people": 1756,
+        "pct_deactivated": 2.65
+      },
+      {
+        "pt_name": "Hypersensitivity",
+        "active_people": 26219,
+        "net_lost_people": 1688,
+        "pct_deactivated": 6.05
+      },
+      {
+        "pt_name": "No adverse event",
+        "active_people": 275381,
+        "net_lost_people": 1672,
+        "pct_deactivated": 0.6
+      },
+      {
+        "pt_name": "COVID-19",
+        "active_people": 260735,
+        "net_lost_people": 1503,
+        "pct_deactivated": 0.57
+      },
+      {
+        "pt_name": "Pre-existing disease",
+        "active_people": 193459,
+        "net_lost_people": 1432,
+        "pct_deactivated": 0.73
+      },
+      {
+        "pt_name": "Lymphadenopathy",
+        "active_people": 162121,
+        "net_lost_people": 1348,
+        "pct_deactivated": 0.82
+      },
+      {
+        "pt_name": "Condition aggravated",
+        "active_people": 32798,
+        "net_lost_people": 1344,
+        "pct_deactivated": 3.94
+      },
+      {
+        "pt_name": "Specialist consultation",
+        "active_people": 2428,
+        "net_lost_people": 1249,
+        "pct_deactivated": 33.97
+      },
+      {
+        "pt_name": "Pyrexia",
+        "active_people": 273057,
+        "net_lost_people": 1219,
+        "pct_deactivated": 0.44
+      },
+      {
+        "pt_name": "Pruritus",
+        "active_people": 71331,
+        "net_lost_people": 1087,
+        "pct_deactivated": 1.5
+      },
+      {
+        "pt_name": "Nasal congestion",
+        "active_people": 127287,
+        "net_lost_people": 1071,
+        "pct_deactivated": 0.83
+      },
+      {
+        "pt_name": "Axillary pain",
+        "active_people": 56025,
+        "net_lost_people": 1051,
+        "pct_deactivated": 1.84
+      },
+      {
+        "pt_name": "Limb discomfort",
+        "active_people": 14589,
+        "net_lost_people": 1026,
+        "pct_deactivated": 6.57
+      },
+      {
+        "pt_name": "Adverse reaction",
+        "active_people": 63214,
+        "net_lost_people": 1020,
+        "pct_deactivated": 1.59
+      },
+      {
+        "pt_name": "Swelling",
+        "active_people": 21325,
+        "net_lost_people": 1008,
+        "pct_deactivated": 4.51
+      },
+      {
+        "pt_name": "Arthralgia",
+        "active_people": 167082,
+        "net_lost_people": 944,
+        "pct_deactivated": 0.56
+      },
+      {
+        "pt_name": "Medical observation",
+        "active_people": 2748,
+        "net_lost_people": 899,
+        "pct_deactivated": 24.65
+      },
+      {
+        "pt_name": "Myalgia",
+        "active_people": 100962,
+        "net_lost_people": 836,
+        "pct_deactivated": 0.82
+      },
+      {
+        "pt_name": "Headache",
+        "active_people": 488168,
+        "net_lost_people": 793,
+        "pct_deactivated": 0.16
+      },
+      {
+        "pt_name": "Medical counselling",
+        "active_people": 33676,
+        "net_lost_people": 728,
+        "pct_deactivated": 2.12
+      },
+      {
+        "pt_name": "Erythema",
+        "active_people": 31490,
+        "net_lost_people": 690,
+        "pct_deactivated": 2.14
+      },
+      {
+        "pt_name": "Rash",
+        "active_people": 86566,
+        "net_lost_people": 673,
+        "pct_deactivated": 0.77
+      },
+      {
+        "pt_name": "Taste disorder",
+        "active_people": 10420,
+        "net_lost_people": 668,
+        "pct_deactivated": 6.02
+      },
+      {
+        "pt_name": "Nasopharyngitis",
+        "active_people": 230059,
+        "net_lost_people": 602,
+        "pct_deactivated": 0.26
+      },
+      {
+        "pt_name": "Abdominal discomfort",
+        "active_people": 41041,
+        "net_lost_people": 596,
+        "pct_deactivated": 1.43
+      },
+      {
+        "pt_name": "Injection site discomfort",
+        "active_people": 8174,
+        "net_lost_people": 595,
+        "pct_deactivated": 6.79
+      }
+    ],
+    "serious_pts_net_lost_to_inactive_202411": [
+      {
+        "pt_name": "Thrombosis",
+        "active_people": 5435,
+        "net_lost_people": 108
+      },
+      {
+        "pt_name": "Blindness",
+        "active_people": 878,
+        "net_lost_people": 48
+      },
+      {
+        "pt_name": "Cerebrovascular accident",
+        "active_people": 4111,
+        "net_lost_people": 43
+      },
+      {
+        "pt_name": "Seizure",
+        "active_people": 2904,
+        "net_lost_people": 39
+      },
+      {
+        "pt_name": "Deep vein thrombosis",
+        "active_people": 2025,
+        "net_lost_people": 21
+      },
+      {
+        "pt_name": "Bell's palsy",
+        "active_people": 2802,
+        "net_lost_people": 20
+      },
+      {
+        "pt_name": "Pulmonary embolism",
+        "active_people": 2433,
+        "net_lost_people": 16
+      },
+      {
+        "pt_name": "Guillain-Barre syndrome",
+        "active_people": 299,
+        "net_lost_people": 12
+      },
+      {
+        "pt_name": "Anaphylactic reaction",
+        "active_people": 1347,
+        "net_lost_people": 12
+      },
+      {
+        "pt_name": "Myocardial infarction",
+        "active_people": 3745,
+        "net_lost_people": 11
+      },
+      {
+        "pt_name": "Death",
+        "active_people": 1722,
+        "net_lost_people": 9
+      },
+      {
+        "pt_name": "Transient ischaemic attack",
+        "active_people": 2026,
+        "net_lost_people": 9
+      },
+      {
+        "pt_name": "Abortion spontaneous",
+        "active_people": 4126,
+        "net_lost_people": 9
+      },
+      {
+        "pt_name": "Facial paralysis",
+        "active_people": 905,
+        "net_lost_people": 7
+      },
+      {
+        "pt_name": "Blindness unilateral",
+        "active_people": 347,
+        "net_lost_people": 7
+      },
+      {
+        "pt_name": "Acute myocardial infarction",
+        "active_people": 234,
+        "net_lost_people": 5
+      },
+      {
+        "pt_name": "Foetal death",
+        "active_people": 39,
+        "net_lost_people": 2
+      },
+      {
+        "pt_name": "Pericarditis",
+        "active_people": 1152,
+        "net_lost_people": 2
+      },
+      {
+        "pt_name": "Myocarditis",
+        "active_people": 583,
+        "net_lost_people": 2
+      },
+      {
+        "pt_name": "Suicidal ideation",
+        "active_people": 341,
+        "net_lost_people": 1
+      },
+      {
+        "pt_name": "Cardiac arrest",
+        "active_people": 235,
+        "net_lost_people": 1
+      }
+    ],
+    "cross_release_early_active_missing_in_202411": [
+      {
+        "pt_name": "Thrombosis",
+        "early_active_people": 3241,
+        "missing_in_202411_active": 99
+      },
+      {
+        "pt_name": "Cerebrovascular accident",
+        "early_active_people": 1835,
+        "missing_in_202411_active": 37
+      },
+      {
+        "pt_name": "Seizure",
+        "early_active_people": 1823,
+        "missing_in_202411_active": 37
+      },
+      {
+        "pt_name": "Deep vein thrombosis",
+        "early_active_people": 893,
+        "missing_in_202411_active": 16
+      },
+      {
+        "pt_name": "Pulmonary embolism",
+        "early_active_people": 965,
+        "missing_in_202411_active": 12
+      },
+      {
+        "pt_name": "Bell's palsy",
+        "early_active_people": 1822,
+        "missing_in_202411_active": 11
+      },
+      {
+        "pt_name": "Guillain-Barre syndrome",
+        "early_active_people": 159,
+        "missing_in_202411_active": 10
+      },
+      {
+        "pt_name": "Abortion spontaneous",
+        "early_active_people": 2413,
+        "missing_in_202411_active": 8
+      },
+      {
+        "pt_name": "Myocardial infarction",
+        "early_active_people": 1537,
+        "missing_in_202411_active": 7
+      },
+      {
+        "pt_name": "Death",
+        "early_active_people": 663,
+        "missing_in_202411_active": 7
+      },
+      {
+        "pt_name": "Anaphylactic reaction",
+        "early_active_people": 993,
+        "missing_in_202411_active": 7
+      },
+      {
+        "pt_name": "Myocarditis",
+        "early_active_people": 200,
+        "missing_in_202411_active": 2
+      },
+      {
+        "pt_name": "Pericarditis",
+        "early_active_people": 451,
+        "missing_in_202411_active": 2
+      }
+    ],
+    "aesi_vs_meddra_registrant_overlap": [
+      {
+        "term": "death",
+        "aesi_strict_people": 1383,
+        "meddra_2024_active_people": 1739,
+        "in_both_people": 1327,
+        "aesi_only_missed_by_meddra": 56,
+        "deactivated_by_cdc_confirmed_by_aesi": 0
+      },
+      {
+        "term": "myocarditis",
+        "aesi_strict_people": 782,
+        "meddra_2024_active_people": 583,
+        "in_both_people": 529,
+        "aesi_only_missed_by_meddra": 253,
+        "deactivated_by_cdc_confirmed_by_aesi": 0
+      },
+      {
+        "term": "pericarditis",
+        "aesi_strict_people": 1571,
+        "meddra_2024_active_people": 1152,
+        "in_both_people": 1085,
+        "aesi_only_missed_by_meddra": 486,
+        "deactivated_by_cdc_confirmed_by_aesi": 1
+      },
+      {
+        "term": "pulmonary_embolism",
+        "aesi_strict_people": 3267,
+        "meddra_2024_active_people": 3202,
+        "in_both_people": 2915,
+        "aesi_only_missed_by_meddra": 352,
+        "deactivated_by_cdc_confirmed_by_aesi": 1
+      },
+      {
+        "term": "deep_vein_thrombosis",
+        "aesi_strict_people": 1636,
+        "meddra_2024_active_people": 2025,
+        "in_both_people": 1214,
+        "aesi_only_missed_by_meddra": 422,
+        "deactivated_by_cdc_confirmed_by_aesi": 4
+      },
+      {
+        "term": "guillain_barre",
+        "aesi_strict_people": 323,
+        "meddra_2024_active_people": 299,
+        "in_both_people": 235,
+        "aesi_only_missed_by_meddra": 88,
+        "deactivated_by_cdc_confirmed_by_aesi": 2
+      },
+      {
+        "term": "miscarriage",
+        "aesi_strict_people": 4154,
+        "meddra_2024_active_people": 4150,
+        "in_both_people": 3930,
+        "aesi_only_missed_by_meddra": 224,
+        "deactivated_by_cdc_confirmed_by_aesi": 4
+      },
+      {
+        "term": "heart_attack",
+        "aesi_strict_people": 3644,
+        "meddra_2024_active_people": 3952,
+        "in_both_people": 3321,
+        "aesi_only_missed_by_meddra": 323,
+        "deactivated_by_cdc_confirmed_by_aesi": 4
+      },
+      {
+        "term": "stroke",
+        "aesi_strict_people": 6092,
+        "meddra_2024_active_people": 6402,
+        "in_both_people": 5236,
+        "aesi_only_missed_by_meddra": 856,
+        "deactivated_by_cdc_confirmed_by_aesi": 18
+      },
+      {
+        "term": "anaphylaxis",
+        "aesi_strict_people": 1625,
+        "meddra_2024_active_people": 1493,
+        "in_both_people": 1433,
+        "aesi_only_missed_by_meddra": 192,
+        "deactivated_by_cdc_confirmed_by_aesi": 6
+      },
+      {
+        "term": "seizure",
+        "aesi_strict_people": 3423,
+        "meddra_2024_active_people": 3243,
+        "in_both_people": 2943,
+        "aesi_only_missed_by_meddra": 480,
+        "deactivated_by_cdc_confirmed_by_aesi": 14
+      },
+      {
+        "term": "facial_paralysis",
+        "aesi_strict_people": 3537,
+        "meddra_2024_active_people": 3547,
+        "in_both_people": 3224,
+        "aesi_only_missed_by_meddra": 313,
+        "deactivated_by_cdc_confirmed_by_aesi": 13
+      },
+      {
+        "term": "syncope",
+        "aesi_strict_people": 12798,
+        "meddra_2024_active_people": 14360,
+        "in_both_people": 11528,
+        "aesi_only_missed_by_meddra": 1270,
+        "deactivated_by_cdc_confirmed_by_aesi": 43
+      }
+    ],
+    "distinct_registrants": 110
+  },
+  "bridge_a_vaers_lot_linkage": {
+    "vaers_splttype_vsafe_reports": 40652,
+    "vaers_splttype_with_raw_lot": 35313,
+    "vaers_splttype_with_canonical_lot": 32343,
+    "vaers_splttype_distinct_canonical_lots": 2292,
+    "vaers_additional_symptom_text_vsafe_mentions": 1008,
+    "openvsafe_matcher_collision_audit": {
+      "unique_matches_under_5yr_band_and_state_tiebreak_only": 17040,
+      "state_mismatches_in_unique_matches": 2289,
+      "state_mismatch_pct": 13.43,
+      "unique_matches_with_exact_age_at_vx": 15028,
+      "exact_age_mismatches_ge_2yrs": 901,
+      "exact_age_mismatch_pct": 6.0,
+      "multi_candidate_ambiguous_rows": 23424
+    },
+    "bridge_a_strict_1to1": {
+      "linked_pairs": 19716,
+      "linked_people": 19488,
+      "linked_people_with_canonical_lot": 15951,
+      "distinct_canonical_lots": 1333,
+      "longitudinal_3_6_12m_by_out_of_sample_lot_severity_quartile": [
+        {
+          "quartile": 1,
+          "n_people": 3254,
+          "pct_3_12m_health_impact": 57.68,
+          "pct_3_12m_medical_care": 44.81
+        },
+        {
+          "quartile": 2,
+          "n_people": 3254,
+          "pct_3_12m_health_impact": 66.47,
+          "pct_3_12m_medical_care": 52.3
+        },
+        {
+          "quartile": 3,
+          "n_people": 3254,
+          "pct_3_12m_health_impact": 69.05,
+          "pct_3_12m_medical_care": 53.17
+        },
+        {
+          "quartile": 4,
+          "n_people": 3253,
+          "pct_3_12m_health_impact": 72.24,
+          "pct_3_12m_medical_care": 57.02
+        }
+      ]
+    }
+  },
+  "bridge_b_leave_one_state_out_spatiotemporal": {
+    "Pfizer-BioNTech": {
+      "n_state_week_cells": 1109,
+      "total_vsafe_dose1_people_in_cells": 3439628,
+      "raw_spearman_er_plus": {
+        "rho": -0.2926,
+        "p": 0.0
+      },
+      "raw_spearman_hosp": {
+        "rho": 0.147,
+        "p": 1e-06
+      },
+      "two_way_fe_state_and_week_adjusted_er_plus": {
+        "r": 0.016177572276580048,
+        "p": 0.6061596433102744,
+        "df": 1016,
+        "rank": 92,
+        "beta": 0.0016429571893858714,
+        "n_clusters": 51,
+        "cluster_se": 0.002793487612603852,
+        "cluster_p": 0.5590867514002046
+      },
+      "two_way_fe_state_and_week_adjusted_hosp": {
+        "r": -0.011015280511831286,
+        "p": 0.7255631174946403,
+        "df": 1016,
+        "rank": 92,
+        "beta": -0.0004268847230436837,
+        "n_clusters": 51,
+        "cluster_se": 0.0010856167316463958,
+        "cluster_p": 0.6958296825681562
+      }
+    },
+    "Moderna": {
+      "n_state_week_cells": 968,
+      "total_vsafe_dose1_people_in_cells": 3271649,
+      "raw_spearman_er_plus": {
+        "rho": -0.164,
+        "p": 0.0
+      },
+      "raw_spearman_hosp": {
+        "rho": 0.0665,
+        "p": 0.03872
+      },
+      "two_way_fe_state_and_week_adjusted_er_plus": {
+        "r": 0.017124294649928033,
+        "p": 0.611738939332649,
+        "df": 879,
+        "rank": 88,
+        "beta": 0.0026574750850959887,
+        "n_clusters": 52,
+        "cluster_se": 0.004706907320552953,
+        "cluster_p": 0.5748273004169537
+      },
+      "two_way_fe_state_and_week_adjusted_hosp": {
+        "r": 0.0005383596814021021,
+        "p": 0.9872689240501393,
+        "df": 879,
+        "rank": 88,
+        "beta": 3.668517142960657e-05,
+        "n_clusters": 52,
+        "cluster_se": 0.0019231079642456914,
+        "cluster_p": 0.9848549282705759
+      }
+    }
+  }
+}
