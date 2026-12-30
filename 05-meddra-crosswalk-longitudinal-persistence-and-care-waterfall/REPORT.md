@@ -70,7 +70,7 @@ For example, 117 of the 253 myocarditis gaps included Carditis and 21 included M
 
 We use the exact standard `vsafe-3-month-dose2`, `vsafe-6-month-dose2` and `vsafe-12-month-dose2` forms. We exclude separate dependent and under-three forms. Eligibility requires numeric days since vaccination in the inclusive ranges 80–120, 160–210 and 330–400 respectively. We exclude a person's wave if there is more than one in-window row. This affects 30 people at three months, 56 at six and 14 at twelve before restricting to the baseline cohort. We require an eligible three-month baseline and strictly increasing survey dates. People can return at twelve months after missing six months.
 
-The CDC v-safe questionnaire asks respondents who report worse health at the three-, six- and twelve-month check-ins whether they believe their health problems might be related to their COVID-19 vaccination. The field `VACCINE_CAUSED_HEALTH_ISSUES` records their answer.
+The CDC v-safe questionnaire asks respondents who report worse health at the three-, six- and twelve-month check-ins whether they believe their health problems might be related to their COVID-19 vaccination (CDC v-safe protocol v3, pp. 52–53). The field `VACCINE_CAUSED_HEALTH_ISSUES` records their answer.
 
 **Yes** and **No** are recorded responses. **Blank** means the survey exists but this field is empty, potentially because of questionnaire branching. **Missing** means there is no unique eligible survey in sequence. Neither absence establishes recovery. We can follow the recorded answers over time, but the released forms do not let us verify who reported worse health or who saw the question.
 
