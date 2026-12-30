@@ -1,0 +1,1614 @@
+{
+  "crosswalk": {
+    "anaphylaxis": {
+      "any": {
+        "active": 192,
+        "markers": {
+          "adjacent": 36,
+          "history": 52,
+          "symptom": 86
+        },
+        "priority": {
+          "adjacent": 36,
+          "history": 43,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 64,
+          "symptom": 49
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            52
+          ],
+          [
+            "Unevaluable event",
+            43
+          ],
+          [
+            "Hypersensitivity",
+            36
+          ],
+          [
+            "Fatigue",
+            31
+          ],
+          [
+            "Headache",
+            29
+          ]
+        ]
+      },
+      "gap": 192,
+      "inactive_target": 6,
+      "same": {
+        "active": 192,
+        "markers": {
+          "adjacent": 27,
+          "history": 40,
+          "symptom": 32
+        },
+        "priority": {
+          "adjacent": 27,
+          "history": 36,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 105,
+          "symptom": 24
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            40
+          ],
+          [
+            "Unevaluable event",
+            30
+          ],
+          [
+            "Hypersensitivity",
+            27
+          ],
+          [
+            "Immediate post-injection reaction",
+            23
+          ],
+          [
+            "Anaphylaxis treatment",
+            21
+          ]
+        ]
+      },
+      "strict": 1625
+    },
+    "death": {
+      "any": {
+        "active": 56,
+        "markers": {
+          "adjacent": 0,
+          "history": 7,
+          "symptom": 3
+        },
+        "priority": {
+          "adjacent": 0,
+          "history": 7,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 48,
+          "symptom": 1
+        },
+        "top": [
+          [
+            "Unevaluable event",
+            31
+          ],
+          [
+            "Pre-existing disease",
+            7
+          ],
+          [
+            "Hospitalisation",
+            5
+          ],
+          [
+            "Pneumonia",
+            5
+          ],
+          [
+            "Cerebrovascular accident",
+            3
+          ]
+        ]
+      },
+      "gap": 56,
+      "inactive_target": 0,
+      "same": {
+        "active": 56,
+        "markers": {
+          "adjacent": 0,
+          "history": 5,
+          "symptom": 3
+        },
+        "priority": {
+          "adjacent": 0,
+          "history": 5,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 50,
+          "symptom": 1
+        },
+        "top": [
+          [
+            "Unevaluable event",
+            28
+          ],
+          [
+            "Pre-existing disease",
+            5
+          ],
+          [
+            "Pneumonia",
+            3
+          ],
+          [
+            "Cardiac failure",
+            2
+          ],
+          [
+            "Cerebrovascular accident",
+            2
+          ]
+        ]
+      },
+      "strict": 1383
+    },
+    "deep_vein_thrombosis": {
+      "any": {
+        "active": 421,
+        "markers": {
+          "adjacent": 261,
+          "history": 108,
+          "symptom": 171
+        },
+        "priority": {
+          "adjacent": 261,
+          "history": 67,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 52,
+          "symptom": 41
+        },
+        "top": [
+          [
+            "Thrombosis",
+            261
+          ],
+          [
+            "Office visit",
+            113
+          ],
+          [
+            "Pre-existing disease",
+            107
+          ],
+          [
+            "Pain in extremity",
+            81
+          ],
+          [
+            "Unevaluable event",
+            78
+          ]
+        ]
+      },
+      "gap": 422,
+      "inactive_target": 4,
+      "same": {
+        "active": 421,
+        "markers": {
+          "adjacent": 248,
+          "history": 71,
+          "symptom": 47
+        },
+        "priority": {
+          "adjacent": 248,
+          "history": 62,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 97,
+          "symptom": 14
+        },
+        "top": [
+          [
+            "Thrombosis",
+            248
+          ],
+          [
+            "Office visit",
+            72
+          ],
+          [
+            "Pre-existing disease",
+            70
+          ],
+          [
+            "Pain in extremity",
+            46
+          ],
+          [
+            "Unevaluable event",
+            44
+          ]
+        ]
+      },
+      "strict": 1636
+    },
+    "facial_paralysis": {
+      "any": {
+        "active": 312,
+        "markers": {
+          "adjacent": 8,
+          "history": 121,
+          "symptom": 186
+        },
+        "priority": {
+          "adjacent": 8,
+          "history": 120,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 69,
+          "symptom": 115
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            121
+          ],
+          [
+            "Hypoaesthesia",
+            74
+          ],
+          [
+            "Headache",
+            57
+          ],
+          [
+            "Office visit",
+            52
+          ],
+          [
+            "Eyelid ptosis",
+            47
+          ]
+        ]
+      },
+      "gap": 313,
+      "inactive_target": 13,
+      "same": {
+        "active": 310,
+        "markers": {
+          "adjacent": 7,
+          "history": 96,
+          "symptom": 108
+        },
+        "priority": {
+          "adjacent": 7,
+          "history": 96,
+          "inactive_only": 0,
+          "none": 3,
+          "other": 122,
+          "symptom": 85
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            96
+          ],
+          [
+            "Hypoaesthesia",
+            54
+          ],
+          [
+            "Eyelid ptosis",
+            42
+          ],
+          [
+            "Condition aggravated",
+            39
+          ],
+          [
+            "Office visit",
+            24
+          ]
+        ]
+      },
+      "strict": 3537
+    },
+    "guillain_barre": {
+      "any": {
+        "active": 88,
+        "markers": {
+          "adjacent": 7,
+          "history": 71,
+          "symptom": 52
+        },
+        "priority": {
+          "adjacent": 7,
+          "history": 65,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 11,
+          "symptom": 5
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            71
+          ],
+          [
+            "Condition aggravated",
+            23
+          ],
+          [
+            "Fatigue",
+            20
+          ],
+          [
+            "Unevaluable event",
+            20
+          ],
+          [
+            "Paraesthesia",
+            18
+          ]
+        ]
+      },
+      "gap": 88,
+      "inactive_target": 2,
+      "same": {
+        "active": 88,
+        "markers": {
+          "adjacent": 5,
+          "history": 68,
+          "symptom": 27
+        },
+        "priority": {
+          "adjacent": 5,
+          "history": 63,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 15,
+          "symptom": 5
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            68
+          ],
+          [
+            "Condition aggravated",
+            18
+          ],
+          [
+            "Unevaluable event",
+            14
+          ],
+          [
+            "Paraesthesia",
+            9
+          ],
+          [
+            "Hypoaesthesia",
+            8
+          ]
+        ]
+      },
+      "strict": 323
+    },
+    "heart_attack": {
+      "any": {
+        "active": 323,
+        "markers": {
+          "adjacent": 1,
+          "history": 97,
+          "symptom": 200
+        },
+        "priority": {
+          "adjacent": 1,
+          "history": 97,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 80,
+          "symptom": 145
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            96
+          ],
+          [
+            "Cardiovascular symptom",
+            89
+          ],
+          [
+            "Chest pain",
+            89
+          ],
+          [
+            "Emergency care",
+            81
+          ],
+          [
+            "Fatigue",
+            74
+          ]
+        ]
+      },
+      "gap": 323,
+      "inactive_target": 4,
+      "same": {
+        "active": 323,
+        "markers": {
+          "adjacent": 1,
+          "history": 67,
+          "symptom": 116
+        },
+        "priority": {
+          "adjacent": 1,
+          "history": 67,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 148,
+          "symptom": 107
+        },
+        "top": [
+          [
+            "Cardiovascular symptom",
+            89
+          ],
+          [
+            "Chest pain",
+            74
+          ],
+          [
+            "Emergency care",
+            68
+          ],
+          [
+            "Pre-existing disease",
+            66
+          ],
+          [
+            "Office visit",
+            31
+          ]
+        ]
+      },
+      "strict": 3644
+    },
+    "miscarriage": {
+      "any": {
+        "active": 224,
+        "markers": {
+          "adjacent": 29,
+          "history": 29,
+          "symptom": 71
+        },
+        "priority": {
+          "adjacent": 29,
+          "history": 29,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 118,
+          "symptom": 48
+        },
+        "top": [
+          [
+            "Stillbirth",
+            76
+          ],
+          [
+            "Pregnancy",
+            64
+          ],
+          [
+            "Unevaluable event",
+            45
+          ],
+          [
+            "Headache",
+            29
+          ],
+          [
+            "Pre-existing disease",
+            29
+          ]
+        ]
+      },
+      "gap": 224,
+      "inactive_target": 4,
+      "same": {
+        "active": 224,
+        "markers": {
+          "adjacent": 29,
+          "history": 20,
+          "symptom": 8
+        },
+        "priority": {
+          "adjacent": 29,
+          "history": 20,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 168,
+          "symptom": 7
+        },
+        "top": [
+          [
+            "Stillbirth",
+            76
+          ],
+          [
+            "Pregnancy",
+            38
+          ],
+          [
+            "Unevaluable event",
+            35
+          ],
+          [
+            "Foetal death",
+            21
+          ],
+          [
+            "Pre-existing disease",
+            20
+          ]
+        ]
+      },
+      "strict": 4154
+    },
+    "myocarditis": {
+      "any": {
+        "active": 253,
+        "markers": {
+          "adjacent": 138,
+          "history": 45,
+          "symptom": 145
+        },
+        "priority": {
+          "adjacent": 138,
+          "history": 32,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 34,
+          "symptom": 49
+        },
+        "top": [
+          [
+            "Carditis",
+            117
+          ],
+          [
+            "Chest pain",
+            76
+          ],
+          [
+            "Office visit",
+            56
+          ],
+          [
+            "Fatigue",
+            48
+          ],
+          [
+            "Pre-existing disease",
+            45
+          ]
+        ]
+      },
+      "gap": 253,
+      "inactive_target": 0,
+      "same": {
+        "active": 253,
+        "markers": {
+          "adjacent": 138,
+          "history": 22,
+          "symptom": 81
+        },
+        "priority": {
+          "adjacent": 138,
+          "history": 21,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 53,
+          "symptom": 41
+        },
+        "top": [
+          [
+            "Carditis",
+            117
+          ],
+          [
+            "Chest pain",
+            51
+          ],
+          [
+            "Office visit",
+            33
+          ],
+          [
+            "Dyspnoea",
+            24
+          ],
+          [
+            "Pre-existing disease",
+            22
+          ]
+        ]
+      },
+      "strict": 782
+    },
+    "pericarditis": {
+      "any": {
+        "active": 485,
+        "markers": {
+          "adjacent": 328,
+          "history": 131,
+          "symptom": 263
+        },
+        "priority": {
+          "adjacent": 328,
+          "history": 81,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 29,
+          "symptom": 47
+        },
+        "top": [
+          [
+            "Pericardial effusion",
+            302
+          ],
+          [
+            "Pre-existing disease",
+            131
+          ],
+          [
+            "Fatigue",
+            111
+          ],
+          [
+            "Office visit",
+            95
+          ],
+          [
+            "Chest pain",
+            94
+          ]
+        ]
+      },
+      "gap": 486,
+      "inactive_target": 1,
+      "same": {
+        "active": 485,
+        "markers": {
+          "adjacent": 324,
+          "history": 81,
+          "symptom": 112
+        },
+        "priority": {
+          "adjacent": 324,
+          "history": 67,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 55,
+          "symptom": 39
+        },
+        "top": [
+          [
+            "Pericardial effusion",
+            298
+          ],
+          [
+            "Pre-existing disease",
+            81
+          ],
+          [
+            "Chest pain",
+            62
+          ],
+          [
+            "Office visit",
+            61
+          ],
+          [
+            "Hospitalisation",
+            45
+          ]
+        ]
+      },
+      "strict": 1571
+    },
+    "pulmonary_embolism": {
+      "any": {
+        "active": 352,
+        "markers": {
+          "adjacent": 172,
+          "history": 101,
+          "symptom": 152
+        },
+        "priority": {
+          "adjacent": 172,
+          "history": 79,
+          "inactive_only": 0,
+          "none": 0,
+          "other": 62,
+          "symptom": 39
+        },
+        "top": [
+          [
+            "Thrombosis",
+            171
+          ],
+          [
+            "Pre-existing disease",
+            100
+          ],
+          [
+            "Unevaluable event",
+            84
+          ],
+          [
+            "Dyspnoea",
+            74
+          ],
+          [
+            "Hospitalisation",
+            65
+          ]
+        ]
+      },
+      "gap": 352,
+      "inactive_target": 1,
+      "same": {
+        "active": 351,
+        "markers": {
+          "adjacent": 163,
+          "history": 68,
+          "symptom": 69
+        },
+        "priority": {
+          "adjacent": 163,
+          "history": 65,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 94,
+          "symptom": 29
+        },
+        "top": [
+          [
+            "Thrombosis",
+            162
+          ],
+          [
+            "Pre-existing disease",
+            67
+          ],
+          [
+            "Hospitalisation",
+            58
+          ],
+          [
+            "Unevaluable event",
+            55
+          ],
+          [
+            "Dyspnoea",
+            47
+          ]
+        ]
+      },
+      "strict": 3267
+    },
+    "seizure": {
+      "any": {
+        "active": 479,
+        "markers": {
+          "adjacent": 24,
+          "history": 185,
+          "symptom": 212
+        },
+        "priority": {
+          "adjacent": 24,
+          "history": 184,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 158,
+          "symptom": 113
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            184
+          ],
+          [
+            "Fatigue",
+            102
+          ],
+          [
+            "Unevaluable event",
+            86
+          ],
+          [
+            "Condition aggravated",
+            78
+          ],
+          [
+            "Headache",
+            73
+          ]
+        ]
+      },
+      "gap": 480,
+      "inactive_target": 14,
+      "same": {
+        "active": 479,
+        "markers": {
+          "adjacent": 24,
+          "history": 160,
+          "symptom": 82
+        },
+        "priority": {
+          "adjacent": 24,
+          "history": 160,
+          "inactive_only": 0,
+          "none": 1,
+          "other": 230,
+          "symptom": 65
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            159
+          ],
+          [
+            "Seizure like phenomena",
+            68
+          ],
+          [
+            "Condition aggravated",
+            66
+          ],
+          [
+            "Unevaluable event",
+            35
+          ],
+          [
+            "Chills",
+            34
+          ]
+        ]
+      },
+      "strict": 3423
+    },
+    "stroke": {
+      "any": {
+        "active": 853,
+        "markers": {
+          "adjacent": 12,
+          "history": 240,
+          "symptom": 422
+        },
+        "priority": {
+          "adjacent": 12,
+          "history": 238,
+          "inactive_only": 0,
+          "none": 3,
+          "other": 314,
+          "symptom": 289
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            240
+          ],
+          [
+            "Office visit",
+            182
+          ],
+          [
+            "Headache",
+            164
+          ],
+          [
+            "Fatigue",
+            161
+          ],
+          [
+            "Unevaluable event",
+            161
+          ]
+        ]
+      },
+      "gap": 856,
+      "inactive_target": 18,
+      "same": {
+        "active": 852,
+        "markers": {
+          "adjacent": 7,
+          "history": 180,
+          "symptom": 204
+        },
+        "priority": {
+          "adjacent": 7,
+          "history": 180,
+          "inactive_only": 0,
+          "none": 4,
+          "other": 493,
+          "symptom": 172
+        },
+        "top": [
+          [
+            "Pre-existing disease",
+            180
+          ],
+          [
+            "Neurological symptom",
+            130
+          ],
+          [
+            "Emergency care",
+            93
+          ],
+          [
+            "Office visit",
+            93
+          ],
+          [
+            "Unevaluable event",
+            81
+          ]
+        ]
+      },
+      "strict": 6092
+    },
+    "syncope": {
+      "any": {
+        "active": 1267,
+        "markers": {
+          "adjacent": 676,
+          "history": 174,
+          "symptom": 921
+        },
+        "priority": {
+          "adjacent": 676,
+          "history": 90,
+          "inactive_only": 0,
+          "none": 3,
+          "other": 113,
+          "symptom": 388
+        },
+        "top": [
+          [
+            "Presyncope",
+            676
+          ],
+          [
+            "Dizziness",
+            620
+          ],
+          [
+            "Fatigue",
+            311
+          ],
+          [
+            "Headache",
+            242
+          ],
+          [
+            "Pre-existing disease",
+            170
+          ]
+        ]
+      },
+      "gap": 1270,
+      "inactive_target": 43,
+      "same": {
+        "active": 1261,
+        "markers": {
+          "adjacent": 670,
+          "history": 66,
+          "symptom": 683
+        },
+        "priority": {
+          "adjacent": 670,
+          "history": 42,
+          "inactive_only": 0,
+          "none": 9,
+          "other": 188,
+          "symptom": 361
+        },
+        "top": [
+          [
+            "Presyncope",
+            670
+          ],
+          [
+            "Dizziness",
+            497
+          ],
+          [
+            "Fatigue",
+            106
+          ],
+          [
+            "Nausea",
+            84
+          ],
+          [
+            "Emergency care",
+            70
+          ]
+        ]
+      },
+      "strict": 12798
+    }
+  },
+  "longitudinal": {
+    "fields": {
+      "12": {
+        "blank": 2711635,
+        "health_now": 0,
+        "health_now_if_blank": 0,
+        "rows": 2803504
+      },
+      "3": {
+        "blank": 4427887,
+        "health_now": 0,
+        "health_now_if_blank": 0,
+        "rows": 4509746
+      },
+      "6": {
+        "blank": 4506497,
+        "health_now": 0,
+        "health_now_if_blank": 0,
+        "rows": 4603784
+      },
+      "health_now_comparison": "absent"
+    },
+    "primary": {
+      "duplicate_people": {
+        "12": 14,
+        "3": 30,
+        "6": 56
+      },
+      "full_opportunity_paths": {
+        "Blank/Blank/Blank": 1994737,
+        "Blank/Blank/Missing": 1588505,
+        "Blank/Blank/No": 26429,
+        "Blank/Blank/Yes": 18811,
+        "Blank/Missing/Blank": 148904,
+        "Blank/Missing/Missing": 461082,
+        "Blank/Missing/No": 3035,
+        "Blank/Missing/Yes": 3171,
+        "Blank/No/Blank": 14032,
+        "Blank/No/Missing": 14404,
+        "Blank/No/No": 1885,
+        "Blank/No/Yes": 979,
+        "Blank/Yes/Blank": 6994,
+        "Blank/Yes/Missing": 9740,
+        "Blank/Yes/No": 620,
+        "Blank/Yes/Yes": 3820,
+        "No/Blank/Blank": 9321,
+        "No/Blank/Missing": 9295,
+        "No/Blank/No": 814,
+        "No/Blank/Yes": 406,
+        "No/Missing/Blank": 1299,
+        "No/Missing/Missing": 5087,
+        "No/Missing/No": 188,
+        "No/Missing/Yes": 149,
+        "No/No/Blank": 1065,
+        "No/No/Missing": 1607,
+        "No/No/No": 408,
+        "No/No/Yes": 161,
+        "No/Yes/Blank": 363,
+        "No/Yes/Missing": 672,
+        "No/Yes/No": 92,
+        "No/Yes/Yes": 331,
+        "Yes/Blank/Blank": 7285,
+        "Yes/Blank/Missing": 8248,
+        "Yes/Blank/No": 442,
+        "Yes/Blank/Yes": 1776,
+        "Yes/Missing/Blank": 1574,
+        "Yes/Missing/Missing": 8830,
+        "Yes/Missing/No": 108,
+        "Yes/Missing/Yes": 1147,
+        "Yes/No/Blank": 376,
+        "Yes/No/Missing": 607,
+        "Yes/No/No": 105,
+        "Yes/No/Yes": 167,
+        "Yes/Yes/Blank": 2515,
+        "Yes/Yes/Missing": 5723,
+        "Yes/Yes/No": 256,
+        "Yes/Yes/Yes": 4864
+      },
+      "paths": {
+        "Blank/Blank/Blank": 2000884,
+        "Blank/Blank/Missing": 1663642,
+        "Blank/Blank/No": 26544,
+        "Blank/Blank/Yes": 18910,
+        "Blank/Missing/Blank": 149923,
+        "Blank/Missing/Missing": 506044,
+        "Blank/Missing/No": 3063,
+        "Blank/Missing/Yes": 3207,
+        "Blank/No/Blank": 14152,
+        "Blank/No/Missing": 15699,
+        "Blank/No/No": 1897,
+        "Blank/No/Yes": 985,
+        "Blank/Yes/Blank": 7065,
+        "Blank/Yes/Missing": 11155,
+        "Blank/Yes/No": 624,
+        "Blank/Yes/Yes": 3855,
+        "No/Blank/Blank": 9363,
+        "No/Blank/Missing": 10303,
+        "No/Blank/No": 817,
+        "No/Blank/Yes": 412,
+        "No/Missing/Blank": 1313,
+        "No/Missing/Missing": 5981,
+        "No/Missing/No": 191,
+        "No/Missing/Yes": 151,
+        "No/No/Blank": 1075,
+        "No/No/Missing": 1748,
+        "No/No/No": 411,
+        "No/No/Yes": 162,
+        "No/Yes/Blank": 364,
+        "No/Yes/Missing": 751,
+        "No/Yes/No": 95,
+        "No/Yes/Yes": 335,
+        "Yes/Blank/Blank": 7344,
+        "Yes/Blank/Missing": 9095,
+        "Yes/Blank/No": 450,
+        "Yes/Blank/Yes": 1796,
+        "Yes/Missing/Blank": 1596,
+        "Yes/Missing/Missing": 10858,
+        "Yes/Missing/No": 111,
+        "Yes/Missing/Yes": 1173,
+        "Yes/No/Blank": 379,
+        "Yes/No/Missing": 684,
+        "Yes/No/No": 105,
+        "Yes/No/Yes": 167,
+        "Yes/Yes/Blank": 2543,
+        "Yes/Yes/Missing": 6878,
+        "Yes/Yes/No": 262,
+        "Yes/Yes/Yes": 4930
+      },
+      "repeat": {
+        "pair": {
+          "age": {
+            "18-44": {
+              "care": 728,
+              "n": 2660,
+              "unable": 789,
+              "visit": 635
+            },
+            "45-64": {
+              "care": 1270,
+              "n": 4946,
+              "unable": 1444,
+              "visit": 930
+            },
+            "65+": {
+              "care": 657,
+              "n": 2220,
+              "unable": 610,
+              "visit": 400
+            },
+            "<18": {
+              "care": 6,
+              "n": 15,
+              "unable": 6,
+              "visit": 6
+            },
+            "Unknown/mixed": {
+              "care": 1,
+              "n": 4772,
+              "unable": 668,
+              "visit": 1
+            }
+          },
+          "manufacturer": {
+            "Janssen": {
+              "care": 10,
+              "n": 54,
+              "unable": 17,
+              "visit": 9
+            },
+            "Moderna": {
+              "care": 1367,
+              "n": 7283,
+              "unable": 1716,
+              "visit": 992
+            },
+            "Pfizer": {
+              "care": 1285,
+              "n": 7276,
+              "unable": 1784,
+              "visit": 971
+            }
+          },
+          "overall": {
+            "care": 2662,
+            "n": 14613,
+            "unable": 3517,
+            "visit": 1972
+          },
+          "sex": {
+            "Female": {
+              "care": 2139,
+              "n": 11129,
+              "unable": 2752,
+              "visit": 1558
+            },
+            "Male": {
+              "care": 499,
+              "n": 3337,
+              "unable": 735,
+              "visit": 392
+            },
+            "Other/unknown": {
+              "care": 24,
+              "n": 147,
+              "unable": 30,
+              "visit": 22
+            }
+          }
+        },
+        "triple": {
+          "age": {
+            "18-44": {
+              "care": 143,
+              "n": 910,
+              "unable": 188,
+              "visit": 127
+            },
+            "45-64": {
+              "care": 293,
+              "n": 1858,
+              "unable": 403,
+              "visit": 206
+            },
+            "65+": {
+              "care": 134,
+              "n": 769,
+              "unable": 143,
+              "visit": 67
+            },
+            "<18": {
+              "care": 1,
+              "n": 5,
+              "unable": 1,
+              "visit": 1
+            },
+            "Unknown/mixed": {
+              "care": 0,
+              "n": 1388,
+              "unable": 116,
+              "visit": 0
+            }
+          },
+          "manufacturer": {
+            "Janssen": {
+              "care": 0,
+              "n": 7,
+              "unable": 1,
+              "visit": 0
+            },
+            "Moderna": {
+              "care": 278,
+              "n": 2431,
+              "unable": 399,
+              "visit": 185
+            },
+            "Pfizer": {
+              "care": 293,
+              "n": 2492,
+              "unable": 451,
+              "visit": 216
+            }
+          },
+          "overall": {
+            "care": 571,
+            "n": 4930,
+            "unable": 851,
+            "visit": 401
+          },
+          "sex": {
+            "Female": {
+              "care": 475,
+              "n": 3812,
+              "unable": 670,
+              "visit": 326
+            },
+            "Male": {
+              "care": 94,
+              "n": 1073,
+              "unable": 174,
+              "visit": 73
+            },
+            "Other/unknown": {
+              "care": 2,
+              "n": 45,
+              "unable": 7,
+              "visit": 2
+            }
+          }
+        }
+      }
+    },
+    "wider": {
+      "duplicate_people": {
+        "12": 14,
+        "3": 30,
+        "6": 56
+      },
+      "paths": {
+        "Blank/Blank/Blank": 2000918,
+        "Blank/Blank/Missing": 1663618,
+        "Blank/Blank/No": 26545,
+        "Blank/Blank/Yes": 18910,
+        "Blank/Missing/Blank": 149927,
+        "Blank/Missing/Missing": 506029,
+        "Blank/Missing/No": 3063,
+        "Blank/Missing/Yes": 3208,
+        "Blank/No/Blank": 14153,
+        "Blank/No/Missing": 15698,
+        "Blank/No/No": 1897,
+        "Blank/No/Yes": 985,
+        "Blank/Yes/Blank": 7065,
+        "Blank/Yes/Missing": 11155,
+        "Blank/Yes/No": 624,
+        "Blank/Yes/Yes": 3855,
+        "No/Blank/Blank": 9363,
+        "No/Blank/Missing": 10303,
+        "No/Blank/No": 817,
+        "No/Blank/Yes": 412,
+        "No/Missing/Blank": 1313,
+        "No/Missing/Missing": 5981,
+        "No/Missing/No": 191,
+        "No/Missing/Yes": 151,
+        "No/No/Blank": 1075,
+        "No/No/Missing": 1748,
+        "No/No/No": 411,
+        "No/No/Yes": 162,
+        "No/Yes/Blank": 364,
+        "No/Yes/Missing": 751,
+        "No/Yes/No": 95,
+        "No/Yes/Yes": 335,
+        "Yes/Blank/Blank": 7344,
+        "Yes/Blank/Missing": 9095,
+        "Yes/Blank/No": 450,
+        "Yes/Blank/Yes": 1796,
+        "Yes/Missing/Blank": 1596,
+        "Yes/Missing/Missing": 10858,
+        "Yes/Missing/No": 111,
+        "Yes/Missing/Yes": 1173,
+        "Yes/No/Blank": 379,
+        "Yes/No/Missing": 684,
+        "Yes/No/No": 105,
+        "Yes/No/Yes": 167,
+        "Yes/Yes/Blank": 2543,
+        "Yes/Yes/Missing": 6878,
+        "Yes/Yes/No": 262,
+        "Yes/Yes/Yes": 4930
+      }
+    }
+  },
+  "waterfall": {
+    "main": {
+      "age": {
+        "18-44": {
+          "care": 209963,
+          "repeat": 42236
+        },
+        "45-64": {
+          "care": 274893,
+          "repeat": 61260
+        },
+        "65+": {
+          "care": 187134,
+          "repeat": 44110
+        },
+        "<18": {
+          "care": 11536,
+          "repeat": 1604
+        },
+        "Unknown/mixed": {
+          "care": 113870,
+          "repeat": 22982
+        }
+      },
+      "care": 797396,
+      "care_rows": 1060209,
+      "elapsed_days_0_7_rows": 170703,
+      "horizons": {
+        "12m": {
+          "care_rows": 157048,
+          "people": 157029
+        },
+        "3m": {
+          "care_rows": 167173,
+          "people": 163574
+        },
+        "6m": {
+          "care_rows": 221806,
+          "people": 217742
+        },
+        "other": {
+          "care_rows": 0,
+          "people": 0
+        },
+        "week1": {
+          "care_rows": 187212,
+          "people": 152134
+        },
+        "weeks2_6": {
+          "care_rows": 326970,
+          "people": 264806
+        }
+      },
+      "inclusive": {
+        "emergency": {
+          "people": 155362,
+          "rows": 179393
+        },
+        "hospital": {
+          "people": 71911,
+          "rows": 83690
+        },
+        "outpatient": {
+          "people": 397745,
+          "rows": 476200
+        },
+        "telehealth": {
+          "people": 264324,
+          "rows": 314193
+        }
+      },
+      "manufacturer": {
+        "Janssen": {
+          "care": 39634,
+          "repeat": 8573
+        },
+        "Moderna": {
+          "care": 374358,
+          "repeat": 81899
+        },
+        "Other/unknown": {
+          "care": 79,
+          "repeat": 10
+        },
+        "Pfizer": {
+          "care": 383325,
+          "repeat": 81710
+        }
+      },
+      "registered": 10094310,
+      "repeat": 172192,
+      "respondents": 9552126,
+      "specified": 679277,
+      "through_2021": 584970,
+      "through_june_2022": 782444,
+      "tiers": {
+        "emergency": 107112,
+        "hospital": 71911,
+        "outpatient": 336947,
+        "telehealth": 163307,
+        "unspecified": 118119
+      },
+      "visit_without_care_rows": 0
+    },
+    "with_u3": {
+      "age": {
+        "18-44": {
+          "care": 209963,
+          "repeat": 42236
+        },
+        "45-64": {
+          "care": 274893,
+          "repeat": 61260
+        },
+        "65+": {
+          "care": 187134,
+          "repeat": 44110
+        },
+        "<18": {
+          "care": 12545,
+          "repeat": 1711
+        },
+        "Unknown/mixed": {
+          "care": 113870,
+          "repeat": 22982
+        }
+      },
+      "care": 798405,
+      "care_rows": 1061344,
+      "elapsed_days_0_7_rows": 171196,
+      "horizons": {
+        "12m": {
+          "care_rows": 157048,
+          "people": 157029
+        },
+        "3m": {
+          "care_rows": 167173,
+          "people": 163574
+        },
+        "6m": {
+          "care_rows": 221806,
+          "people": 217742
+        },
+        "other": {
+          "care_rows": 0,
+          "people": 0
+        },
+        "week1": {
+          "care_rows": 187738,
+          "people": 152610
+        },
+        "weeks2_6": {
+          "care_rows": 327579,
+          "people": 265387
+        }
+      },
+      "inclusive": {
+        "emergency": {
+          "people": 155462,
+          "rows": 179496
+        },
+        "hospital": {
+          "people": 71928,
+          "rows": 83709
+        },
+        "outpatient": {
+          "people": 398397,
+          "rows": 476907
+        },
+        "telehealth": {
+          "people": 264588,
+          "rows": 314478
+        }
+      },
+      "manufacturer": {
+        "Janssen": {
+          "care": 39635,
+          "repeat": 8573
+        },
+        "Moderna": {
+          "care": 375024,
+          "repeat": 81973
+        },
+        "Other/unknown": {
+          "care": 80,
+          "repeat": 10
+        },
+        "Pfizer": {
+          "care": 383666,
+          "repeat": 81743
+        }
+      },
+      "registered": 10094310,
+      "repeat": 172299,
+      "respondents": 9565928,
+      "specified": 680210,
+      "through_2021": 584970,
+      "through_june_2022": 782592,
+      "tiers": {
+        "emergency": 107199,
+        "hospital": 71928,
+        "outpatient": 337572,
+        "telehealth": 163511,
+        "unspecified": 118195
+      },
+      "visit_without_care_rows": 0
+    }
+  }
+}
